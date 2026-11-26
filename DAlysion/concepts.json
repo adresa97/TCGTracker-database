@@ -10,11 +10,21 @@
     },
     "rarities": {
         "COMMON": "C",
+        "COMMON_FOIL": "C-F",
         "UNCOMMON": "U",
+        "UNCOMMON_FOIL": "U-F",
         "RARE": "R",
+        "RARE_FOIL": "R-F",
         "SUPER_RARE": "SR",
-        "ULTIMATE_RARE": "UR",
+        "SUPER_RARE_FOIL": "SR-F",
         "SECRET_RARE": "SEC",
+        "SECRET_RARE_FOIL": "SEC-F",
+        "ALT_ART": "AA",
+        "ALT_ART_FOIL": "AA-F",
+        "DELUXE_ALT_ART": "DAA",
+        "DELUXE_ALT_ART_FOIL": "DAA-F",
+        "PREMIUM_ALT_ART": "PAA",
+        "PREMIUM_ALT_ART_FOIL": "PAA-F",
         "PROMO": "P"
     },
     "common": [
@@ -24,11 +34,20 @@
         "SUPER_RARE"
     ],
     "uncommon": [
-        "ULTIMATE_RARE",
-        "SECRET_RARE"
+        "SECRET_RARE",
+        "ALT_ART",
+        "DELUXE_ALT_ART",
+        "PREMIUM_ALT_ART"
     ],
     "rare": [
     ],
     "parallel": {
+        "COMMON": "COMMON_FOIL",
+        "UNCOMMON": "UNCOMMON_FOIL",
+        "RARE": "RARE_FOIL",
+        "SUPER_RARE": "SUPER_RARE_FOIL",
+        "ALT_ART": "ALT_ART_FOIL",
+        "DELUXE_ALT_ART": "DELUXE_ALT_ART_FOIL",
+        "PREMIUM_ALT_ART": "PREMIUM_ALT_ART_FOIL"
     }
 }

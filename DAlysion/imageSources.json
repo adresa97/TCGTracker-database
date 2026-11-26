@@ -1,8 +1,8 @@
 [
     {
         "code": "v1",
-        "host": "https://world.digimoncard.com",
-        "folder": "/images/cardlist/card/",
-        "file": "#set2#-#number2#.png"
+        "host": "https://images.digimoncard.io",
+        "folder": "/images/cards/",
+        "file": "#set2#-#number2#.webp"
     }
 ]

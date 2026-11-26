@@ -1,5 +1,239 @@
 [
   {
+    "set": "SHOP",
+    "expansion": "PROMO",
+    "series": "PROMO",
+    "name": {
+      "en": "Shop",
+      "es": "Shop"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/shop_en.png",
+    "color": [],
+    "cardCount": 0,
+    "origins": ["SHOP"]
+  },
+  {
+    "set": "SD-01",
+    "expansion": "SD-01-03",
+    "series": "SD",
+    "name": {
+      "en": "Gemmon",
+      "es": "Gemmon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/sd1_gemmon_en.png",
+    "color": [231.0, 1.0, 45.0],
+    "cardCount": 18,
+    "origins": ["SD-01"]
+  },
+  {
+    "set": "SD-02",
+    "expansion": "SD-01-03",
+    "series": "SD",
+    "name": {
+      "en": "Renamon",
+      "es": "Renamon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/sd2_renamon_en.png",
+    "color": [0.0, 150.0, 227.0],
+    "cardCount": 18,
+    "origins": ["SD-02"]
+  },
+  {
+    "set": "ST-01",
+    "expansion": "ST-01-03",
+    "series": "ST",
+    "name": {
+      "en": "Gaia Red",
+      "es": "Gaia Red"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/st1_gaia_red_en.png",
+    "color": [231.0, 1.0, 45.0],
+    "cardCount": 16,
+    "origins": ["ST-01"]
+  },
+  {
+    "set": "ST-02",
+    "expansion": "ST-01-03",
+    "series": "ST",
+    "name": {
+      "en": "Cocytus Blue",
+      "es": "Cocytus Blue"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/st2_cocytus_blue_en.png",
+    "color": [0.0, 150.0, 227.0],
+    "cardCount": 16,
+    "origins": ["ST-02"]
+  },
+  {
+    "set": "ST-03",
+    "expansion": "ST-01-03",
+    "series": "ST",
+    "name": {
+      "en": "Heaven's Yellow",
+      "es": "Heaven's Yellow"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/st3_heaven_yellow_en.png",
+    "color": [247.0, 217.0, 0.0],
+    "cardCount": 16,
+    "origins": ["ST-03"]
+  },
+  {
+    "set": "ST-04",
+    "expansion": "ST-04-06",
+    "series": "ST",
+    "name": {
+      "en": "Giga Green",
+      "es": "Giga Green"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/st4_giga_green_en.png",
+    "color": [0.0, 150.0, 104.0],
+    "cardCount": 16,
+    "origins": ["ST-04"]
+  },
+  {
+    "set": "ST-05",
+    "expansion": "ST-04-06",
+    "series": "ST",
+    "name": {
+      "en": "Mugen Black",
+      "es": "Mugen Black"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/st5_mugen_black_en.png",
+    "color": [32.0, 21.0, 21.0],
+    "cardCount": 16,
+    "origins": ["ST-05"]
+  },
+  {
+    "set": "ST-06",
+    "expansion": "ST-04-06",
+    "series": "ST",
+    "name": {
+      "en": "Venom Violet",
+      "es": "Venom Violet"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/st6_venom_violet_en.png",
+    "color": [95.0, 84.0, 157.0],
+    "cardCount": 16,
+    "origins": ["ST-06"]
+  },
+  {
+    "set": "EN-01",
+    "expansion": "EN-01-03",
+    "series": "EN",
+    "name": {
+      "en": "Gallantmon",
+      "es": "Gallantmon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en1_gallantmon_en.png",
+    "color": [231.0, 1.0, 45.0],
+    "cardCount": 23,
+    "origins": ["EN-01"]
+  },
+  {
+    "set": "EN-02",
+    "expansion": "EN-01-03",
+    "series": "EN",
+    "name": {
+      "en": "Biyomon",
+      "es": "Biyomon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en2_biyomon_en.png",
+    "color": [231.0, 1.0, 45.0],
+    "cardCount": 18,
+    "origins": ["EN-02"]
+  },
+  {
+    "set": "EN-03",
+    "expansion": "EN-01-03",
+    "series": "EN",
+    "name": {
+      "en": "UlforceVeedramon",
+      "es": "UlforceVeedramon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en3_ulforce_veedramon_en.png",
+    "color": [0.0, 150.0, 227.0],
+    "cardCount": 18,
+    "origins": ["EN-03"]
+  },
+  {
+    "set": "EN-04",
+    "expansion": "EN-04-06",
+    "series": "EN",
+    "name": {
+      "en": "Imperialdramon",
+      "es": "Imperialdramon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en4_imperialdramon_en.png",
+    "color": [0.0, 150.0, 104.0],
+    "cardCount": 23,
+    "origins": ["EN-04"]
+  },
+  {
+    "set": "EN-05",
+    "expansion": "EN-04-06",
+    "series": "EN",
+    "name": {
+      "en": "Gomamon",
+      "es": "Gomamon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en5_gomamon_en.png",
+    "color": [0.0, 150.0, 227.0],
+    "cardCount": 20,
+    "origins": ["EN-05"]
+  },
+  {
+    "set": "EN-06",
+    "expansion": "EN-04-06",
+    "series": "EN",
+    "name": {
+      "en": "ShineGreymon",
+      "es": "ShineGreymon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en6_shine_greymon_en.png",
+    "color": [231.0, 1.0, 45.0],
+    "cardCount": 18,
+    "origins": ["EN-06"]
+  },
+  {
+    "set": "EN-07",
+    "expansion": "EN-07-09",
+    "series": "EN",
+    "name": {
+      "en": "Palmon",
+      "es": "Palmon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en7_palmon_en.png",
+    "color": [0.0, 150.0, 104.0],
+    "cardCount": 20,
+    "origins": ["EN-07"]
+  },
+  {
+    "set": "EN-08",
+    "expansion": "EN-07-09",
+    "series": "EN",
+    "name": {
+      "en": "Devimon & Myotismon",
+      "es": "Devimon & Myotismon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en8_devimon_en.png",
+    "color": [95.0, 84.0, 157.0],
+    "cardCount": 19,
+    "origins": ["EN-08"]
+  },
+  {
+    "set": "EN-09",
+    "expansion": "EN-07-09",
+    "series": "EN",
+    "name": {
+      "en": "Diaboromon",
+      "es": "Diaboromon"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/en9_diaboromon_en.png",
+    "color": [32.0, 21.0, 21.0],
+    "cardCount": 20,
+    "origins": ["EN-09"]
+  },
+  {
     "set": "BD-01",
     "expansion": "BD-01-03",
     "series": "BD",

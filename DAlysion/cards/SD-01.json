@@ -1,0 +1,254 @@
+[
+    {
+        "id": "BT1-010",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-010"
+    },
+    {
+        "id": "BT1-019",
+        "name": {
+            "en": "DarkTyrannomon",
+            "es": "DarkTyrannomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-019"
+    },
+    {
+        "id": "BT1-023",
+        "name": {
+            "en": "SkullGreymon",
+            "es": "SkullGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-023"
+    },
+    {
+        "id": "BT1-025",
+        "name": {
+            "en": "WarGreymon",
+            "es": "WarGreymon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-025"
+    },
+    {
+        "id": "BT1-025-A1",
+        "name": {
+            "en": "WarGreymon",
+            "es": "WarGreymon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-025-A1"
+    },
+    {
+        "id": "BT1-091",
+        "name": {
+            "en": "Scrap Claw",
+            "es": "Scrap Claw"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-091"
+    },
+    {
+        "id": "BT2-091",
+        "name": {
+            "en": "Volcanic Flare",
+            "es": "Volcanic Flare"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-091"
+    },
+    {
+        "id": "BT3-007",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT3-007"
+    },
+    {
+        "id": "SD1-01",
+        "name": {
+            "en": "Tokomon",
+            "es": "Tokomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD1-01"
+    },
+    {
+        "id": "SD1-02",
+        "name": {
+            "en": "Gemmon",
+            "es": "Gemmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD2-02"
+    },
+    {
+        "id": "SD1-03",
+        "name": {
+            "en": "Liskmon",
+            "es": "Liskmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD1-03"
+    },
+    {
+        "id": "SD1-04",
+        "name": {
+            "en": "Reptilimon",
+            "es": "Reptilimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD1-04"
+    },
+    {
+        "id": "SD1-05",
+        "name": {
+            "en": "Rubeusdramon",
+            "es": "Rubeusdramon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD1-05"
+    },
+    {
+        "id": "SD1-06",
+        "name": {
+            "en": "Kanata Hondo",
+            "es": "Kanata Hondo"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD1-06"
+    },
+    {
+        "id": "SD1-07",
+        "name": {
+            "en": "Crimson Impale",
+            "es": "Crimson Impale"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "SD1-07"
+    },
+    {
+        "id": "ST1-03",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-03"
+    },
+    {
+        "id": "ST1-07",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-07"
+    },
+    {
+        "id": "ST1-09",
+        "name": {
+            "en": "MetalGreymon",
+            "es": "MetalGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "SD-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-09"
+    }
+]
