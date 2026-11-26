@@ -8,7 +8,7 @@
       "es": "Shop"
     },
     "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/shop_en.png",
-    "color": [],
+    "color": [47.0, 110.0, 255.0],
     "cardCount": 0,
     "origins": ["SHOP"]
   },

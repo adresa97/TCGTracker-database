@@ -7,7 +7,7 @@
     },
     "type": "PROMO",
     "color": [239.0, 239.0, 239.0],
-    "cardCount": 0
+    "cardCount": 10
   },
   {
     "id": "PREMIUM",
@@ -17,7 +17,7 @@
     },
     "type": "PROMO",
     "color": [255.0, 229.0, 153.0],
-    "cardCount": 0
+    "cardCount": 10
   },
   {
     "id": "EVENT",
@@ -27,7 +27,7 @@
     },
     "type": "PROMO",
     "color": [255.0, 173.0, 143.0],
-    "cardCount": 0
+    "cardCount": 10
   },
   {
     "id": "SD-01",
