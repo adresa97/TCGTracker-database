@@ -15,7 +15,7 @@
       "en": "Premium",
       "es": "Premium"
     },
-    "typ": "PROMO",
+    "type": "PROMO",
     "color": [255.0, 229.0, 153.0],
     "cardCount": 0
   },
