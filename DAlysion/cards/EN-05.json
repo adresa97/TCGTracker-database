@@ -1,0 +1,282 @@
+[
+    {
+        "id": "BT1-030",
+        "name": {
+            "en": "Gomamon",
+            "es": "Gomamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-030"
+    },
+    {
+        "id": "BT1-034",
+        "name": {
+            "en": "Ikkakumon",
+            "es": "Ikkakumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-034"
+    },
+    {
+        "id": "BT1-037",
+        "name": {
+            "en": "Gorillamon",
+            "es": "Gorillamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-037"
+    },
+    {
+        "id": "BT1-041",
+        "name": {
+            "en": "Zudomon",
+            "es": "Zudomon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-041"
+    },
+    {
+        "id": "BT1-086",
+        "name": {
+            "en": "Matt Ishida",
+            "es": "Matt Ishida"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-086"
+    },
+    {
+        "id": "BT2-023",
+        "name": {
+            "en": "Gomamon",
+            "es": "Gomamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-023"
+    },
+    {
+        "id": "BT2-025",
+        "name": {
+            "en": "Ikkakumon",
+            "es": "Ikkakumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-025"
+    },
+    {
+        "id": "BT2-027",
+        "name": {
+            "en": "Zudomon",
+            "es": "Zudomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-027"
+    },
+    {
+        "id": "BT2-031",
+        "name": {
+            "en": "Vikemon",
+            "es": "Vikemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-031"
+    },
+    {
+        "id": "BT2-085",
+        "name": {
+            "en": "Joe Kido",
+            "es": "Joe Kido"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-085"
+    },
+    {
+        "id": "BT2-094",
+        "name": {
+            "en": "Arctic Blizzard",
+            "es": "Arctic Blizzard"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-094"
+    },
+    {
+        "id": "BT4-002",
+        "name": {
+            "en": "Bukamon",
+            "es": "Bukamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-002"
+    },
+    {
+        "id": "BT4-034",
+        "name": {
+            "en": "Regalecusmon",
+            "es": "Regalecusmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-034"
+    },
+    {
+        "id": "P-004",
+        "name": {
+            "en": "Gomamon",
+            "es": "Gomamon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-004"
+    },
+    {
+        "id": "ST2-02",
+        "name": {
+            "en": "Gomamon",
+            "es": "Gomamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-02"
+    },
+    {
+        "id": "ST2-07",
+        "name": {
+            "en": "Grizzlymon",
+            "es": "Grizzlymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-07"
+    },
+    {
+        "id": "ST2-09",
+        "name": {
+            "en": "Zudomon",
+            "es": "Zudomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-09"
+    },
+    {
+        "id": "ST2-10",
+        "name": {
+            "en": "Plesiomon",
+            "es": "Plesiomon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-10"
+    },
+    {
+        "id": "ST2-13",
+        "name": {
+            "en": "Hammer Spark",
+            "es": "Hammer Spark"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-13"
+    },
+    {
+        "id": "ST2-14",
+        "name": {
+            "en": "Sorrow Blue",
+            "es": "Sorrow Blue"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-05"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-14"
+    }
+]

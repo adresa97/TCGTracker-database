@@ -1,0 +1,226 @@
+[
+    {
+        "id": "ST4-01",
+        "name": {
+            "en": "Motimon",
+            "es": "Motimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-01"
+    },
+    {
+        "id": "ST4-02",
+        "name": {
+            "en": "Floramon",
+            "es": "Floramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-02"
+    },
+    {
+        "id": "ST4-03",
+        "name": {
+            "en": "Tentomon",
+            "es": "Tentomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-03"
+    },
+    {
+        "id": "ST4-04",
+        "name": {
+            "en": "Palmon",
+            "es": "Palmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-04"
+    },
+    {
+        "id": "ST4-05",
+        "name": {
+            "en": "Kunemon",
+            "es": "Kunemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-05"
+    },
+    {
+        "id": "ST4-06",
+        "name": {
+            "en": "Togemon",
+            "es": "Togemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-06"
+    },
+    {
+        "id": "ST4-07",
+        "name": {
+            "en": "Kuwagamon",
+            "es": "Kuwagamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-07"
+    },
+    {
+        "id": "ST4-08",
+        "name": {
+            "en": "Kabuterimon",
+            "es": "Kabuterimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-08"
+    },
+    {
+        "id": "ST4-09",
+        "name": {
+            "en": "Okuwamon",
+            "es": "Okuwamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-09"
+    },
+    {
+        "id": "ST4-10",
+        "name": {
+            "en": "Lillymon",
+            "es": "Lillymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-10"
+    },
+    {
+        "id": "ST4-11",
+        "name": {
+            "en": "MegaKabuterimon",
+            "es": "MegaKabuterimon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-11"
+    },
+    {
+        "id": "ST4-12",
+        "name": {
+            "en": "Rosemon",
+            "es": "Rosemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-12"
+    },
+    {
+        "id": "ST4-13",
+        "name": {
+            "en": "HerculesKabuterimon",
+            "es": "HerculesKabuterimon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-13"
+    },
+    {
+        "id": "ST4-14",
+        "name": {
+            "en": "Izzy Izumi",
+            "es": "Izzy Izumi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-14"
+    },
+    {
+        "id": "ST4-15",
+        "name": {
+            "en": "Needle Spray",
+            "es": "Needle Spray"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-15"
+    },
+    {
+        "id": "ST4-16",
+        "name": {
+            "en": "Electro Shocker",
+            "es": "Electro Shocker"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-16"
+    }
+]

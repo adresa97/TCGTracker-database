@@ -1,0 +1,226 @@
+[
+    {
+        "id": "ST1-01",
+        "name": {
+            "en": "Koromon",
+            "es": "Koromon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-01"
+    },
+    {
+        "id": "ST1-02",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-02"
+    },
+    {
+        "id": "ST1-03",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-03"
+    },
+    {
+        "id": "ST1-04",
+        "name": {
+            "en": "Dracomon",
+            "es": "Dracomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-04"
+    },
+    {
+        "id": "ST1-05",
+        "name": {
+            "en": "Birdramon",
+            "es": "Birdramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-05"
+    },
+    {
+        "id": "ST1-06",
+        "name": {
+            "en": "Coredramon",
+            "es": "Coredramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-06"
+    },
+    {
+        "id": "ST1-07",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-07"
+    },
+    {
+        "id": "ST1-08",
+        "name": {
+            "en": "Garudamon",
+            "es": "Garudamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-08"
+    },
+    {
+        "id": "ST1-09",
+        "name": {
+            "en": "MetalGreymon",
+            "es": "MetalGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-09"
+    },
+    {
+        "id": "ST1-10",
+        "name": {
+            "en": "Phoenixmon",
+            "es": "Phoenixmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-10"
+    },
+    {
+        "id": "ST1-11",
+        "name": {
+            "en": "WarGreymon",
+            "es": "WarGreymon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-11"
+    },
+    {
+        "id": "ST1-12",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-12"
+    },
+    {
+        "id": "ST1-13",
+        "name": {
+            "en": "Shadow Wing",
+            "es": "Shadow Wing"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-13"
+    },
+    {
+        "id": "ST1-14",
+        "name": {
+            "en": "Starlight Explosion",
+            "es": "Starlight Explosion"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-14"
+    },
+    {
+        "id": "ST1-15",
+        "name": {
+            "en": "Giga Destroyer",
+            "es": "Giga Destroyer"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-15"
+    },
+    {
+        "id": "ST1-16",
+        "name": {
+            "en": "Gaia Force",
+            "es": "Gaia Force"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-16"
+    }
+]

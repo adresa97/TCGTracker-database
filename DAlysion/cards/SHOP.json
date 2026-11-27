@@ -1,0 +1,408 @@
+[
+    {
+        "id": "P-001",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-001"
+    },
+    {
+        "id": "P-002",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-002"
+    },
+    {
+        "id": "P-003",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-003"
+    },
+    {
+        "id": "P-004",
+        "name": {
+            "en": "Gomamon",
+            "es": "Gomamon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-004"
+    },
+    {
+        "id": "P-005",
+        "name": {
+            "en": "Patamon",
+            "es": "Patamon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "P-005"
+    },
+    {
+        "id": "P-006",
+        "name": {
+            "en": "Gatomon",
+            "es": "Gatomon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "P-006"
+    },
+    {
+        "id": "P-007",
+        "name": {
+            "en": "Garurumon",
+            "es": "Garurumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-007"
+    },
+    {
+        "id": "P-008",
+        "name": {
+            "en": "WereGarurumon",
+            "es": "WereGarurumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-008"
+    },
+    {
+        "id": "P-009",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-009"
+    },
+    {
+        "id": "P-010",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-010"
+    },
+    {
+        "id": "P-011",
+        "name": {
+            "en": "Veedramon Zero",
+            "es": "Veedramon Zero"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-011"
+    },
+    {
+        "id": "P-012",
+        "name": {
+            "en": "Tai Kamiya (V-Tamer)",
+            "es": "Tai Kamiya (V-Tamer)"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-012"
+    },
+    {
+        "id": "P-013",
+        "name": {
+            "en": "Keramon",
+            "es": "Keramon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-013"
+    },
+    {
+        "id": "P-014",
+        "name": {
+            "en": "Kurisarimon",
+            "es": "Kurisarimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-014"
+    },
+    {
+        "id": "P-015",
+        "name": {
+            "en": "Infermon",
+            "es": "Infermon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-015"
+    },
+    {
+        "id": "P-016",
+        "name": {
+            "en": "Diaboromon",
+            "es": "Diaboromon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-016"
+    },
+    {
+        "id": "P-017",
+        "name": {
+            "en": "DemiDevimon",
+            "es": "DemiDevimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-017"
+    },
+    {
+        "id": "P-018",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-018"
+    },
+    {
+        "id": "P-019",
+        "name": {
+            "en": "Myotismon",
+            "es": "Myotismon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-019"
+    },
+    {
+        "id": "P-020",
+        "name": {
+            "en": "VenomMyotismon",
+            "es": "VenomMyotismon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-020"
+    },
+    {
+        "id": "P-021",
+        "name": {
+            "en": "A New World",
+            "es": "A New World"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "P-021"
+    },
+    {
+        "id": "P-022",
+        "name": {
+            "en": "DNA Digivolution - Hearts United",
+            "es": "DNA DIgivolution - Hearts United"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-022"
+    },
+    {
+        "id": "P-023",
+        "name": {
+            "en": "Patamon's Confession",
+            "es": "Patamon's Confession"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "P-023"
+    },
+    {
+        "id": "P-024",
+        "name": {
+            "en": "Tai's Growing Up!",
+            "es": "Tai's Growing Up!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-024"
+    },
+    {
+        "id": "P-025",
+        "name": {
+            "en": "GranKuwagamon",
+            "es": "GranKuwagamon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "P-025"
+    },
+    {
+        "id": "P-026",
+        "name": {
+            "en": "BlackWarGreymon",
+            "es": "BlackWarGreymon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-026"
+    },
+    {
+        "id": "P-027",
+        "name": {
+            "en": "MetalGarurumon",
+            "es": "MetalGarurumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-027"
+    },
+    {
+        "id": "BT2-047",
+        "name": {
+            "en": "Argomon",
+            "es": "Argomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT2-047"
+    },
+    {
+        "id": "BT3-103",
+        "name": {
+            "en": "Hidden Potential Discovered!",
+            "es": "Hidden Potential Discovered!"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT3-103"
+    }
+]

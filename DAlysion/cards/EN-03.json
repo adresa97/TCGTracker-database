@@ -1,0 +1,254 @@
+[
+    {
+        "id": "BT1-028",
+        "name": {
+            "en": "Elecmon",
+            "es": "Elecmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-028"
+    },
+    {
+        "id": "BT1-029",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-029"
+    },
+    {
+        "id": "BT1-086",
+        "name": {
+            "en": "Matt Ishida",
+            "es": "Matt Ishida"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-086"
+    },
+    {
+        "id": "BT1-098",
+        "name": {
+            "en": "V-Nova Blast",
+            "es": "V-Nova Blast"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-098"
+    },
+    {
+        "id": "BT2-002",
+        "name": {
+            "en": "DemiVeemon",
+            "es": "DemiVeemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-002"
+    },
+    {
+        "id": "BT2-021",
+        "name": {
+            "en": "Veemon",
+            "es": "Veemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-021"
+    },
+    {
+        "id": "BT2-026",
+        "name": {
+            "en": "Veedramon",
+            "es": "Veedramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-026"
+    },
+    {
+        "id": "BT2-028",
+        "name": {
+            "en": "AeroVeedramon",
+            "es": "AeroVeedramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-028"
+    },
+    {
+        "id": "BT2-032",
+        "name": {
+            "en": "UlforceVeedramon",
+            "es": "UlforceVeedramon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-032"
+    },
+    {
+        "id": "BT2-086",
+        "name": {
+            "en": "Rina Shinomiya",
+            "es": "Rina Shinomiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-086"
+    },
+    {
+        "id": "BT2-096",
+        "name": {
+            "en": "The Ray of Victory",
+            "es": "The Ray of Victory"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-096"
+    },
+    {
+        "id": "BT3-021",
+        "name": {
+            "en": "Veemon",
+            "es": "Veemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-021"
+    },
+    {
+        "id": "BT3-028",
+        "name": {
+            "en": "Bastemon",
+            "es": "Bastemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-028"
+    },
+    {
+        "id": "BT4-025",
+        "name": {
+            "en": "Lobomon",
+            "es": "Lobomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-025"
+    },
+    {
+        "id": "BT4-032",
+        "name": {
+            "en": "MachGaogamon",
+            "es": "MachGaogamon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-032"
+    },
+    {
+        "id": "BT4-033",
+        "name": {
+            "en": "ZeedGarurumon",
+            "es": "ZeedGarurumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-033"
+    },
+    {
+        "id": "P-011",
+        "name": {
+            "en": "Veedramon Zero",
+            "es": "Veedramon Zero"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-011"
+    },
+    {
+        "id": "P-012",
+        "name": {
+            "en": "Tai Kamiya (V-Tamer)",
+            "es": "Tai Kamiya (V-Tamer)"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-03"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-012"
+    }
+]

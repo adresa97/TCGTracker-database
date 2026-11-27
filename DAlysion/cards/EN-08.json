@@ -1,0 +1,268 @@
+[
+    {
+        "id": "BD2-007",
+        "name": {
+            "en": "Myotismon",
+            "es": "Myotismon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BD2-007"
+    },
+    {
+        "id": "BT2-067",
+        "name": {
+            "en": "DemiDevimon",
+            "es": "DemiDevimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-067"
+    },
+    {
+        "id": "BT2-070",
+        "name": {
+            "en": "Tapirmon",
+            "es": "Tapirmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-070"
+    },
+    {
+        "id": "BT2-072",
+        "name": {
+            "en": "Vilemon",
+            "es": "Vilemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-072"
+    },
+    {
+        "id": "BT2-074",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-074"
+    },
+    {
+        "id": "BT2-075",
+        "name": {
+            "en": "Myotismon",
+            "es": "Myotismon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-075"
+    },
+    {
+        "id": "BT2-079",
+        "name": {
+            "en": "VenomMyotismon",
+            "es": "VenomMyotismon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-079"
+    },
+    {
+        "id": "BT2-080",
+        "name": {
+            "en": "Piedmon",
+            "es": "Piedmon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-080"
+    },
+    {
+        "id": "BT2-090",
+        "name": {
+            "en": "Matt Ishida",
+            "es": "Matt Ishida"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-090"
+    },
+    {
+        "id": "BT2-108",
+        "name": {
+            "en": "Night Raid",
+            "es": "Night Raid"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-108"
+    },
+    {
+        "id": "BT2-110",
+        "name": {
+            "en": "Trump Sword",
+            "es": "Trump Sword"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT2-110"
+    },
+    {
+        "id": "BT3-006",
+        "name": {
+            "en": "DemiMeramon",
+            "es": "DemiMeramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT3-006"
+    },
+    {
+        "id": "BT3-077",
+        "name": {
+            "en": "Gazimon",
+            "es": "Gazimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT3-077"
+    },
+    {
+        "id": "BT3-089",
+        "name": {
+            "en": "Boltmon",
+            "es": "Boltmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT3-089"
+    },
+    {
+        "id": "P-017",
+        "name": {
+            "en": "DemiDevimon",
+            "es": "DemiDevimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-017"
+    },
+    {
+        "id": "P-018",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-018"
+    },
+    {
+        "id": "P-019",
+        "name": {
+            "en": "Myotismon",
+            "es": "Myotismon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-019"
+    },
+    {
+        "id": "P-020",
+        "name": {
+            "en": "VenomMyotismon",
+            "es": "VenomMyotismon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-020"
+    },
+    {
+        "id": "ST6-08",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-08"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-08"
+    }
+]

@@ -1,0 +1,226 @@
+[
+    {
+        "id": "ST5-01",
+        "name": {
+            "en": "Kapurimon",
+            "es": "Kapurimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-01"
+    },
+    {
+        "id": "ST5-02",
+        "name": {
+            "en": "Jazamon",
+            "es": "Jazamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-02"
+    },
+    {
+        "id": "ST5-03",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-03"
+    },
+    {
+        "id": "ST5-04",
+        "name": {
+            "en": "ToyAgumon",
+            "es": "ToyAgumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-04"
+    },
+    {
+        "id": "ST5-05",
+        "name": {
+            "en": "Commandramon",
+            "es": "Commandramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-05"
+    },
+    {
+        "id": "ST5-06",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-06"
+    },
+    {
+        "id": "ST5-07",
+        "name": {
+            "en": "Jazardmon",
+            "es": "Jazardmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-07"
+    },
+    {
+        "id": "ST5-08",
+        "name": {
+            "en": "DarkTyrannomon",
+            "es": "DarkTyrannomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-08"
+    },
+    {
+        "id": "ST5-09",
+        "name": {
+            "en": "MetalGreymon",
+            "es": "MetalGreymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-09"
+    },
+    {
+        "id": "ST5-10",
+        "name": {
+            "en": "MetalTyrannomon",
+            "es": "MetalTyrannomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-10"
+    },
+    {
+        "id": "ST5-11",
+        "name": {
+            "en": "Megadramon",
+            "es": "Megadramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-11"
+    },
+    {
+        "id": "ST5-12",
+        "name": {
+            "en": "Machinedramon",
+            "es": "Machinedramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-12"
+    },
+    {
+        "id": "ST5-13",
+        "name": {
+            "en": "BlitzGreymon",
+            "es": "BlitzGreymon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-13"
+    },
+    {
+        "id": "ST5-14",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-14"
+    },
+    {
+        "id": "ST5-15",
+        "name": {
+            "en": "Laser Eye",
+            "es": "Laser Eye"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-15"
+    },
+    {
+        "id": "ST5-16",
+        "name": {
+            "en": "Dark Side Attack",
+            "es": "Dark Side Attack"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-05"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "ST5-16"
+    }
+]

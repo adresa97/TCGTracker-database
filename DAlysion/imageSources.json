@@ -4,5 +4,11 @@
         "host": "https://images.digimoncard.io",
         "folder": "/images/cards/",
         "file": "#set2#-#number2#.webp"
+    },
+    {
+        "code": "v2",
+        "host": "https://images.digimoncard.io",
+        "folder": "/images/cards/",
+        "file": "#set3#-#number2#.webp"
     }
 ]

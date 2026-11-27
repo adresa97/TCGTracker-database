@@ -1,0 +1,254 @@
+[
+    {
+        "id": "BD3-002",
+        "name": {
+            "en": "MetalGreymon: Alterous Mode",
+            "es": "MetalGreymon: Alterous Mode"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BD3-002"
+    },
+    {
+        "id": "BT1-010",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-010"
+    },
+    {
+        "id": "BT1-015",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-015"
+    },
+    {
+        "id": "BT1-023",
+        "name": {
+            "en": "SkullGreymon",
+            "es": "SkullGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-023"
+    },
+    {
+        "id": "BT2-084",
+        "name": {
+            "en": "Sora Takenouchi",
+            "es": "Sora Takenouchi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-084"
+    },
+    {
+        "id": "BT3-007",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT3-007"
+    },
+    {
+        "id": "BT3-011",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT3-011"
+    },
+    {
+        "id": "BT4-008",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-008"
+    },
+    {
+        "id": "BT4-012",
+        "name": {
+            "en": "GeoGreymon",
+            "es": "GeoGreymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-012"
+    },
+    {
+        "id": "BT4-017",
+        "name": {
+            "en": "RizeGreymon",
+            "es": "RizeGreymon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-017"
+    },
+    {
+        "id": "BT4-019",
+        "name": {
+            "en": "VictoryGreymon",
+            "es": "VictoryGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-019"
+    },
+    {
+        "id": "BT4-020",
+        "name": {
+            "en": "ShineGreymon",
+            "es": "ShineGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-020"
+    },
+    {
+        "id": "BT4-092",
+        "name": {
+            "en": "Marcus Damon",
+            "es": "Marcus Damon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-092"
+    },
+    {
+        "id": "BT4-100",
+        "name": {
+            "en": "Trident Revolver",
+            "es": "Trident Revolver"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-100"
+    },
+    {
+        "id": "P-009",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-009"
+    },
+    {
+        "id": "P-010",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-010"
+    },
+    {
+        "id": "ST1-01",
+        "name": {
+            "en": "Koromon",
+            "es": "Koromon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-01"
+    },
+    {
+        "id": "ST1-13",
+        "name": {
+            "en": "Shadow Wing",
+            "es": "Shadow Wing"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-06"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-13"
+    }
+]

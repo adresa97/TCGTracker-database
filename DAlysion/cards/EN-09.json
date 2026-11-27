@@ -1,0 +1,282 @@
+[
+    {
+        "id": "BD2-010",
+        "name": {
+            "en": "Spreading Despair",
+            "es": "Spreading Despair"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BD2-010"
+    },
+    {
+        "id": "BT2-006",
+        "name": {
+            "en": "Tsumemon",
+            "es": "Tsumemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-006"
+    },
+    {
+        "id": "BT2-053",
+        "name": {
+            "en": "Keramon",
+            "es": "Keramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-053"
+    },
+    {
+        "id": "BT2-054",
+        "name": {
+            "en": "Gotsumon",
+            "es": "Gotsumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-054"
+    },
+    {
+        "id": "BT2-055",
+        "name": {
+            "en": "ToyAgumon",
+            "es": "ToyAgumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-055"
+    },
+    {
+        "id": "BT2-057",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-057"
+    },
+    {
+        "id": "BT2-059",
+        "name": {
+            "en": "Kurisarimon",
+            "es": "Kurisarimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-059"
+    },
+    {
+        "id": "BT2-062",
+        "name": {
+            "en": "Infermon",
+            "es": "Infermon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-062"
+    },
+    {
+        "id": "BT2-063",
+        "name": {
+            "en": "MetalGreymon",
+            "es": "MetalGreymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-063"
+    },
+    {
+        "id": "BT2-064",
+        "name": {
+            "en": "HiAndromon",
+            "es": "HiAndromon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-064"
+    },
+    {
+        "id": "BT2-082",
+        "name": {
+            "en": "Diaboromon",
+            "es": "Diaboromon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "WHITE",
+        "image": "v1",
+        "firstPrint": "BT2-082"
+    },
+    {
+        "id": "BT2-105",
+        "name": {
+            "en": "Spider Shooter",
+            "es": "Spider Shooter"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-105"
+    },
+    {
+        "id": "BT2-106",
+        "name": {
+            "en": "Infinity Cannon",
+            "es": "Infinity Cannon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT2-106"
+    },
+    {
+        "id": "BT3-067",
+        "name": {
+            "en": "Tankmon",
+            "es": "Tankmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT3-067"
+    },
+    {
+        "id": "BT3-105",
+        "name": {
+            "en": "Breath of the Gods",
+            "es": "Breath of the Gods"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT3-105"
+    },
+    {
+        "id": "BT4-096",
+        "name": {
+            "en": "Izzy Izumi",
+            "es": "Izzy Izumi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-096"
+    },
+    {
+        "id": "P-013",
+        "name": {
+            "en": "Keramon",
+            "es": "Keramon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-013"
+    },
+    {
+        "id": "P-014",
+        "name": {
+            "en": "Kurisarimon",
+            "es": "Kurisarimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-014"
+    },
+    {
+        "id": "P-015",
+        "name": {
+            "en": "Infermon",
+            "es": "Infermon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-015"
+    },
+    {
+        "id": "P-016",
+        "name": {
+            "en": "Diaboromon",
+            "es": "Diaboromon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-09"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-016"
+    }
+]

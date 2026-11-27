@@ -1,0 +1,324 @@
+[
+    {
+        "id": "BT1-027",
+        "name": {
+            "en": "Armadillomon",
+            "es": "Armadillomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-027"
+    },
+    {
+        "id": "BT1-028",
+        "name": {
+            "en": "Elecmon",
+            "es": "Elecmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-028"
+    },
+    {
+        "id": "BT1-029",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-029"
+    },
+    {
+        "id": "BT1-032",
+        "name": {
+            "en": "Frigimon",
+            "es": "Frigimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-032"
+    },
+    {
+        "id": "BT1-035",
+        "name": {
+            "en": "Leomon",
+            "es": "Leomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-035"
+    },
+    {
+        "id": "BT1-036",
+        "name": {
+            "en": "Garurumon",
+            "es": "Garurumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-036"
+    },
+    {
+        "id": "BT1-037",
+        "name": {
+            "en": "Gorillamon",
+            "es": "Gorillamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT1-037"
+    },
+    {
+        "id": "BT2-021",
+        "name": {
+            "en": "Veemon",
+            "es": "Veemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-021"
+    },
+    {
+        "id": "BT2-026",
+        "name": {
+            "en": "Veedramon",
+            "es": "Veedramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-026"
+    },
+    {
+        "id": "BT2-027",
+        "name": {
+            "en": "Zudomon",
+            "es": "Zudomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT2-027"
+    },
+    {
+        "id": "BT2-049",
+        "name": {
+            "en": "Puppetmon",
+            "es": "Puppetmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT2-049"
+    },
+    {
+        "id": "BT3-002",
+        "name": {
+            "en": "DemiVeemon",
+            "es": "DemiVeemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-002"
+    },
+    {
+        "id": "BT3-020",
+        "name": {
+            "en": "Patamon",
+            "es": "Patamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-020"
+    },
+    {
+        "id": "BT3-021",
+        "name": {
+            "en": "Veemon",
+            "es": "Veemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-021"
+    },
+    {
+        "id": "BT3-025",
+        "name": {
+            "en": "ExVeemon",
+            "es": "ExVeemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-025"
+    },
+    {
+        "id": "BT3-027",
+        "name": {
+            "en": "Paildramon",
+            "es": "Paildramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-027"
+    },
+    {
+        "id": "BT3-031",
+        "name": {
+            "en": "Imperialdramon Dragon Mode",
+            "es": "Imperialdramon Dragon Mode"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-031"
+    },
+    {
+        "id": "BT3-047",
+        "name": {
+            "en": "Wormmon",
+            "es": "Wormmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT3-047"
+    },
+    {
+        "id": "BT3-055",
+        "name": {
+            "en": "Dinobeemon",
+            "es": "Dinobeemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT3-055"
+    },
+    {
+        "id": "BT3-093",
+        "name": {
+            "en": "Davis Motomiya",
+            "es": "Davis Motomiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-093"
+    },
+    {
+        "id": "BT3-100",
+        "name": {
+            "en": "Death Parade Blaster",
+            "es": "Death Parade Blaster"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT3-100"
+    },
+    {
+        "id": "BT3-104",
+        "name": {
+            "en": "Positron Laser",
+            "es": "Positron Laser"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT3-104"
+    },
+    {
+        "id": "ST2-08",
+        "name": {
+            "en": "WereGarurumon",
+            "es": "WereGarurumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-08"
+    }
+]

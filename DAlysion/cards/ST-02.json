@@ -1,0 +1,226 @@
+[
+    {
+        "id": "ST2-01",
+        "name": {
+            "en": "Tsunomon",
+            "es": "Tsunomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-01"
+    },
+    {
+        "id": "ST2-02",
+        "name": {
+            "en": "Gomamon",
+            "es": "Gomamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-02"
+    },
+    {
+        "id": "ST2-03",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-03"
+    },
+    {
+        "id": "ST2-04",
+        "name": {
+            "en": "Bearmon",
+            "es": "Bearmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-04"
+    },
+    {
+        "id": "ST2-05",
+        "name": {
+            "en": "Ikkakumon",
+            "es": "Ikkakumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-05"
+    },
+    {
+        "id": "ST2-06",
+        "name": {
+            "en": "Garurumon",
+            "es": "Garurumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-06"
+    },
+    {
+        "id": "ST2-07",
+        "name": {
+            "en": "Grizzlymon",
+            "es": "Grizzlymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-07"
+    },
+    {
+        "id": "ST2-08",
+        "name": {
+            "en": "WereGarurumon",
+            "es": "WereGarurumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-08"
+    },
+    {
+        "id": "ST2-09",
+        "name": {
+            "en": "Zudomon",
+            "es": "Zudomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-09"
+    },
+    {
+        "id": "ST2-10",
+        "name": {
+            "en": "Plesiomon",
+            "es": "Plesiomon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-10"
+    },
+    {
+        "id": "ST2-11",
+        "name": {
+            "en": "MetalGarurumon",
+            "es": "MetalGarurumon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-11"
+    },
+    {
+        "id": "ST2-12",
+        "name": {
+            "en": "Matt Ishida",
+            "es": "Matt Ishida"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-12"
+    },
+    {
+        "id": "ST2-13",
+        "name": {
+            "en": "Hammer Spark",
+            "es": "Hammer Spark"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-13"
+    },
+    {
+        "id": "ST2-14",
+        "name": {
+            "en": "Sorrow Blue",
+            "es": "Sorrow Blue"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-14"
+    },
+    {
+        "id": "ST2-15",
+        "name": {
+            "en": "Kaiser Nail",
+            "es": "Kaiser Nail"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-15"
+    },
+    {
+        "id": "ST2-16",
+        "name": {
+            "en": "Cocytus Breath",
+            "es": "Cocytus Breath"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-02"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST2-16"
+    }
+]

@@ -1,0 +1,226 @@
+[
+    {
+        "id": "ST3-01",
+        "name": {
+            "en": "Tokomon",
+            "es": "Tokomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-01"
+    },
+    {
+        "id": "ST3-02",
+        "name": {
+            "en": "Salamon",
+            "es": "Salamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-02"
+    },
+    {
+        "id": "ST3-03",
+        "name": {
+            "en": "Tapirmon",
+            "es": "Tapirmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-03"
+    },
+    {
+        "id": "ST3-04",
+        "name": {
+            "en": "Patamon",
+            "es": "Patamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-04"
+    },
+    {
+        "id": "ST3-05",
+        "name": {
+            "en": "Angemon",
+            "es": "Angemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-05"
+    },
+    {
+        "id": "ST3-06",
+        "name": {
+            "en": "Gatomon",
+            "es": "Gatomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-06"
+    },
+    {
+        "id": "ST3-07",
+        "name": {
+            "en": "Unimon",
+            "es": "Unimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-07"
+    },
+    {
+        "id": "ST3-08",
+        "name": {
+            "en": "MagnaAngemon",
+            "es": "MagnaAngemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-08"
+    },
+    {
+        "id": "ST3-09",
+        "name": {
+            "en": "Angewomon",
+            "es": "Angewomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-09"
+    },
+    {
+        "id": "ST3-10",
+        "name": {
+            "en": "Magnadramon",
+            "es": "Magnadramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-10"
+    },
+    {
+        "id": "ST3-11",
+        "name": {
+            "en": "Seraphimon",
+            "es": "Seraphimon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-11"
+    },
+    {
+        "id": "ST3-12",
+        "name": {
+            "en": "T.K. Takaishi",
+            "es": "T.K. Takaishi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-12"
+    },
+    {
+        "id": "ST3-13",
+        "name": {
+            "en": "Heaven's Gate",
+            "es": "Heaven's Gate"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-13"
+    },
+    {
+        "id": "ST3-14",
+        "name": {
+            "en": "Heaven's Charm",
+            "es": "Heaven's Charm"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-14"
+    },
+    {
+        "id": "ST3-15",
+        "name": {
+            "en": "Holy Flame",
+            "es": "Holy Flame"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-15"
+    },
+    {
+        "id": "ST3-16",
+        "name": {
+            "en": "Seven Heavens",
+            "es": "Seven Heavens"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-03"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "ST3-16"
+    }
+]

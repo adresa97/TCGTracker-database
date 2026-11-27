@@ -1,0 +1,4165 @@
+[
+    {
+        "id": "BD4-001",
+        "name": {
+            "en": "Frimon",
+            "es": "Frimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-001"
+    },
+    {
+        "id": "BD4-001-F",
+        "name": {
+            "en": "Frimon",
+            "es": "Frimon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103101-99898d5441ba5168e9b46b6570f649f0c95a2a5df9c453765f451fb7e9510311.webp",
+        "firstPrint": "BD4-001-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-002",
+        "name": {
+            "en": "Garudamon",
+            "es": "Garudamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BD4-002"
+    },
+    {
+        "id": "BD4-002-F",
+        "name": {
+            "en": "Garudamon",
+            "es": "Garudamon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103201-9e0c39411d04ed9003b720d2783315def80166394c91e947762885eaf4b335df.webp",
+        "firstPrint": "BD4-002-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-003",
+        "name": {
+            "en": "Liollmon",
+            "es": "Liollmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-003"
+    },
+    {
+        "id": "BD4-003-F",
+        "name": {
+            "en": "Liollmon",
+            "es": "Liollmon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103301-c431a8205fcb5ae61d3f2140b5e1d7ae2943f4a680e6b494560eefa102f1c9cc.webp",
+        "firstPrint": "BD4-003-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-003-A1",
+        "name": {
+            "en": "Liollmon",
+            "es": "Liollmon"
+        },
+        "rarity": "PREMIUM_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/180403-7598c0744effcb684a7d665fd668b8ffd7518d13fd16189d4ed07808be6fb369.webp",
+        "firstPrint": "BD4-003-A1"
+    },
+    {
+        "id": "BD4-004",
+        "name": {
+            "en": "Leomon",
+            "es": "Leomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-004"
+    },
+    {
+        "id": "BD4-004-F",
+        "name": {
+            "en": "Leomon",
+            "es": "Leomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103401-4091d6ae91ea0fed7111264d230fb35b0e74a4dbcc6ff1b46aa1a317e0db20e4.webp",
+        "firstPrint": "BD4-004-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-005",
+        "name": {
+            "en": "GrapLeomon",
+            "es": "GrapLeomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-005"
+    },
+    {
+        "id": "BD4-005-F",
+        "name": {
+            "en": "GrapLeomon",
+            "es": "GrapLeomon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103501-fdde6f1d15893ff1daa2a3f1c03b3638e93762580f9a9b95efa5bc5e341b4d0c.webp",
+        "firstPrint": "BD4-005-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-006",
+        "name": {
+            "en": "BanchoLeomon",
+            "es": "BanchoLeomon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-006"
+    },
+    {
+        "id": "BD4-006-F",
+        "name": {
+            "en": "BanchoLeomon",
+            "es": "BanchoLeomon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103601-6433c8bf5d395a337432e41fad04cdc5abd9fcaca588d115cb2894584811b8e3.webp",
+        "firstPrint": "BD4-006-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-006-A1",
+        "name": {
+            "en": "BanchoLeomon",
+            "es": "BanchoLeomon"
+        },
+        "rarity": "PREMIUM_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/180406-a7aba8836f0f5130d182fe851e8e33c78df20d61b48f212c46cbeb59e045cba7.webp",
+        "firstPrint": "BD4-006-A1"
+    },
+    {
+        "id": "BD4-007",
+        "name": {
+            "en": "Digitamamon",
+            "es": "Digitamamon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BD4-007"
+    },
+    {
+        "id": "BD4-007-F",
+        "name": {
+            "en": "Digitamamon",
+            "es": "Digitamamon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103701-e259d01428a751ac67013ecf7e6b8a67405cfd25ea3b3ca480b6e502d95eb212.webp",
+        "firstPrint": "BD4-007-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-008",
+        "name": {
+            "en": "Shishiko Sakigake",
+            "es": "Shishiko Sakigake"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-008"
+    },
+    {
+        "id": "BD4-008-F",
+        "name": {
+            "en": "Shishiko Sakigake",
+            "es": "Shishiko Sakigake"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103801-877021a421945aa6ed7c4cfaf3676391a7679b58d687a29493d6273ce8233c82.webp",
+        "firstPrint": "BD4-008-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-009",
+        "name": {
+            "en": "Bancho's Pride",
+            "es": "Bancho's Pride"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD4-009"
+    },
+    {
+        "id": "BD4-009-F",
+        "name": {
+            "en": "Bancho's Pride",
+            "es": "Bancho's Pride"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15103901-321898f6d789eebc2615fcea904c3c4fcac4281407539a7aca6da5ce2a924942.webp",
+        "firstPrint": "BD4-009-F",
+        "extra": true
+    },
+    {
+        "id": "BD4-010",
+        "name": {
+            "en": "Dark Retribution",
+            "es": "Dark Retribution"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BD4-010"
+    },
+    {
+        "id": "BD4-010-F",
+        "name": {
+            "en": "Dark Retribution",
+            "es": "Dark Retribution"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/15104001-37b0027f39d0b9538796c8714a7ef16e146504a070283e6f828fe18775cf8d49.webp",
+        "firstPrint": "BD4-010-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-001",
+        "name": {
+            "en": "Sakuttomon",
+            "es": "Sakuttomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-001"
+    },
+    {
+        "id": "BT4-001-F",
+        "name": {
+            "en": "Sakuttomon",
+            "es": "Sakuttomon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800101-08fd465fe20f2ad4b8885f706e55d1479759cc6bb89e7aafc066180dcd16ee36.webp",
+        "firstPrint": "BT4-001-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-002",
+        "name": {
+            "en": "Bukamon",
+            "es": "Bukamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-002"
+    },
+    {
+        "id": "BT4-002-F",
+        "name": {
+            "en": "Bukamon",
+            "es": "Bukamon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800201-5b0a049964c2b629011f9b5c76d7c07edb709555945bb647c3aac3d296cae17b.webp",
+        "firstPrint": "BT4-002-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-003",
+        "name": {
+            "en": "Koromon",
+            "es": "Koromon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-003"
+    },
+    {
+        "id": "BT4-003-F",
+        "name": {
+            "en": "Koromon",
+            "es": "Koromon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800301-d03cb30ae23ec77540af65f4a819ed54e9a42cd42336a520854461be10ad8494.webp",
+        "firstPrint": "BT4-003-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-004",
+        "name": {
+            "en": "Budmon",
+            "es": "Budmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-004"
+    },
+    {
+        "id": "BT4-004-F",
+        "name": {
+            "en": "Budmon",
+            "es": "Budmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800401-ce05c36a74a7c28e575f3a32c8c9d1ab25edddeaf8b5533f5ae82fa6bde04e49.webp",
+        "firstPrint": "BT4-004-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-005",
+        "name": {
+            "en": "Missimon",
+            "es": "Missimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-005"
+    },
+    {
+        "id": "BT4-005-F",
+        "name": {
+            "en": "Missimon",
+            "es": "Missimon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800501-9e2d7e6f00d5f059df9c57eef2cd8bac9a9888c3933c4f3a1bcd02b57b146e72.webp",
+        "firstPrint": "BT4-005-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-005-AF1",
+        "name": {
+            "en": "Missimon",
+            "es": "Missimon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800502-06842751f47997d3373fb86e63cadc5cef3bad64d2416a4f23581ed4ac493b9e.webp",
+        "firstPrint": "BT4-005-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-006",
+        "name": {
+            "en": "Xiaomon",
+            "es": "Xiaomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-006"
+    },
+    {
+        "id": "BT4-006-F",
+        "name": {
+            "en": "Xiaomon",
+            "es": "Xiaomon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800601-53cfd708132afdbd42ccc605af13212f927d57f019354e41267355062fc2993f.webp",
+        "firstPrint": "BT4-006-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-007",
+        "name": {
+            "en": "Otamamon",
+            "es": "Otamamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-007"
+    },
+    {
+        "id": "BT4-007-F",
+        "name": {
+            "en": "Otamamon",
+            "es": "Otamamon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800701-374259880c4e1450562bcc35a7ff4f5b0a9556ad525c5629d11cb2189fd51b5a.webp",
+        "firstPrint": "BT4-007-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-008",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-008"
+    },
+    {
+        "id": "BT4-008-F",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800801-1fa71606e6018f23dd490ec386eca4ca6171cb19fdd65ddea0ba2a1a19932e9a.webp",
+        "firstPrint": "BT4-008-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-009",
+        "name": {
+            "en": "Flamemon",
+            "es": "Flamemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-009"
+    },
+    {
+        "id": "BT4-009-F",
+        "name": {
+            "en": "Flamemon",
+            "es": "Flamemon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11800901-a26baced955a195c3380c85260b885ab46911186a05dd83e25cf3af378911144.webp",
+        "firstPrint": "BT4-009-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-010",
+        "name": {
+            "en": "Fugamon",
+            "es": "Fugamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-010"
+    },
+    {
+        "id": "BT4-010-F",
+        "name": {
+            "en": "Fugamon",
+            "es": "Fugamon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801001-18e6f785c9e1429f4b03377544e4f581b7f0807ee24cf1658e2111620042ab77.webp",
+        "firstPrint": "BT4-010-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-011",
+        "name": {
+            "en": "Agunimon",
+            "es": "Agunimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-011"
+    },
+    {
+        "id": "BT4-011-F",
+        "name": {
+            "en": "Agunimon",
+            "es": "Agunimon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801101-745b5bda9252eed966f5c051684b6fa98dffb6bb85985838461380fdd18f09b5.webp",
+        "firstPrint": "BT4-011-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-011-A1",
+        "name": {
+            "en": "Agunimon",
+            "es": "Agunimon"
+        },
+        "rarity": "ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184011-af1fb836e5600578a3b1d681885c94f60ec2f0463df164bc5d34249598166bdb.webp",
+        "firstPrint": "BT4-011-A1"
+    },
+    {
+        "id": "BT4-011-AF1",
+        "name": {
+            "en": "Agunimon",
+            "es": "Agunimon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801102-986ed8d3cb4b002979b77164a94ff12f01de6c4734ad1347317bb73ddd6cf11f.webp",
+        "firstPrint": "BT4-011-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-012",
+        "name": {
+            "en": "GeoGreymon",
+            "es": "GeoGreymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-012"
+    },
+    {
+        "id": "BT4-012-F",
+        "name": {
+            "en": "GeoGreymon",
+            "es": "GeoGreymon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801201-cf47087af6df73dbe7f7d50a19858a01977352ca8df749e8936b1d0dbfbe40b6.webp",
+        "firstPrint": "BT4-012-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-013",
+        "name": {
+            "en": "BurningGreymon",
+            "es": "BurningGreymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-013"
+    },
+    {
+        "id": "BT4-013-F",
+        "name": {
+            "en": "BurningGreymon",
+            "es": "BurningGreymon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801301-f20b3c184c0a6d9672b851509a85dbbbb075a55edca77358d236125aa764c973.webp",
+        "firstPrint": "BT4-013-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-014",
+        "name": {
+            "en": "Vermilimon",
+            "es": "Vermilimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-014"
+    },
+    {
+        "id": "BT4-014-F",
+        "name": {
+            "en": "Vermilimon",
+            "es": "Vermilimon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801401-ae3f040db63c525f38125117b1062a437d93a3be6071ded5b9353e87229277b9.webp",
+        "firstPrint": "BT4-014-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-015",
+        "name": {
+            "en": "Volcdramon",
+            "es": "Volcdramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-015"
+    },
+    {
+        "id": "BT4-015-F",
+        "name": {
+            "en": "Volcdramon",
+            "es": "Volcdramon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801501-26421c083bdc48ee8ec71efc58279f2ef52a2bb3670177a170a49cf2dec8a581.webp",
+        "firstPrint": "BT4-015-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-016-F",
+        "name": {
+            "en": "Aldamon",
+            "es": "Aldamon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801601-4c1e4c390fc97a422a4739d3e01becc198b5b7a541aee8170baddbe0fb18406a.webp",
+        "firstPrint": "BT4-016-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-016-AF1",
+        "name": {
+            "en": "Aldamon",
+            "es": "Aldamon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801602-ce6e841a5456ea2e40b0ef52f6831b6923e86d0884d1c737dbf3152665f8fe24.webp",
+        "firstPrint": "BT4-016-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-016",
+        "name": {
+            "en": "Aldamon",
+            "es": "Aldamon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-016"
+    },
+    {
+        "id": "BT4-017",
+        "name": {
+            "en": "RizeGreymon",
+            "es": "RizeGreymon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-017"
+    },
+    {
+        "id": "BT4-017-F",
+        "name": {
+            "en": "RizeGreymon",
+            "es": "RizeGreymon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801701-063a0af89df79820a1b5560c191f10f6e059ae0cc4192381a3b1bbba9597cbfd.webp",
+        "firstPrint": "BT4-017-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-017-A1",
+        "name": {
+            "en": "RizeGreymon",
+            "es": "RizeGreymon"
+        },
+        "rarity": "ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184017-a330b80f1e605580d0d04a30ebfafa61cbeb44e0175b38a34769a96270a76f2a.webp",
+        "firstPrint": "BT4-017-A1"
+    },
+    {
+        "id": "BT4-018",
+        "name": {
+            "en": "Spinomon",
+            "es": "Spinomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-018"
+    },
+    {
+        "id": "BT4-018-F",
+        "name": {
+            "en": "Spinomon",
+            "es": "Spinomon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801801-933c776d581cd9c87f0cddfd135ac0bc0eadddd84a573666a839bc934c266f9a.webp",
+        "firstPrint": "BT4-018-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-019",
+        "name": {
+            "en": "VictoryGreymon",
+            "es": "VictoryGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-019"
+    },
+    {
+        "id": "BT4-019-F",
+        "name": {
+            "en": "VictoryGreymon",
+            "es": "VictoryGreymon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11801901-4dc63ea2033b8ed1880934e8e065bb3f988407b002f2e5075f7f911ba89993cf.webp",
+        "firstPrint": "BT4-019-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-019-A1",
+        "name": {
+            "en": "VictoryGreymon",
+            "es": "VictoryGreymon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184019-65766ac0526ac90a4addd162e96872dc72e6450479bc18e17ac3008c614ed6d4.webp",
+        "firstPrint": "BT4-019-A1"
+    },
+    {
+        "id": "BT4-020",
+        "name": {
+            "en": "ShineGreymon",
+            "es": "ShineGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-020"
+    },
+    {
+        "id": "BT4-020-F",
+        "name": {
+            "en": "ShineGreymon",
+            "es": "ShineGreymon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802001-cc85a5a55a2bafb6380dce1d87c9ed9931d9e445f9cc123a572e9a415c1d0ccf.webp",
+        "firstPrint": "BT4-020-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-021",
+        "name": {
+            "en": "Gaomon",
+            "es": "Gaomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-021"
+    },
+    {
+        "id": "BT4-021-F",
+        "name": {
+            "en": "Gaomon",
+            "es": "Gaomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802101-f8eee82dfcd23539e85749f87a904ea03ded15e7305a691a7fe618a603560064.webp",
+        "firstPrint": "BT4-021-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-022",
+        "name": {
+            "en": "Sangomon",
+            "es": "Sangomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-022"
+    },
+    {
+        "id": "BT4-022-F",
+        "name": {
+            "en": "Sangomon",
+            "es": "Sangomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802201-4d7539bda0e26c7060b569f91513bc6f6112101c92462b575443e6216b117c97.webp",
+        "firstPrint": "BT4-022-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-023",
+        "name": {
+            "en": "Strabimon",
+            "es": "Strabimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-023"
+    },
+    {
+        "id": "BT4-023-F",
+        "name": {
+            "en": "Strabimon",
+            "es": "Strabimon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802301-9c59c53144443915ebc62d621cbb69efffddff3d001366d67a2d1b5ac3a79f46.webp",
+        "firstPrint": "BT4-023-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-024",
+        "name": {
+            "en": "Tobiumon",
+            "es": "Tobiumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-024"
+    },
+    {
+        "id": "BT4-024-F",
+        "name": {
+            "en": "Tobiumon",
+            "es": "Tobiumon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802401-82bace336488f696b49eada49a21aa69612f3825c12ff5ff098fda97804f91c8.webp",
+        "firstPrint": "BT4-024-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-025",
+        "name": {
+            "en": "Lobomon",
+            "es": "Lobomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-025"
+    },
+    {
+        "id": "BT4-025-F",
+        "name": {
+            "en": "Lobomon",
+            "es": "Lobomon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802501-3fe8548a84dfdf06970fd35569575a1e45f6f43439105bfdcb5685ffc8d2659c.webp",
+        "firstPrint": "BT4-025-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-025-A1",
+        "name": {
+            "en": "Lobomon",
+            "es": "Lobomon"
+        },
+        "rarity": "ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184025-38d781aa31b96ba8669a6e9aa979d5ea8b147aacdcd3fdf8e0a1f5c925b8bb3d.webp",
+        "firstPrint": "BT4-025-A1"
+    },
+    {
+        "id": "BT4-026",
+        "name": {
+            "en": "GaoGamon",
+            "es": "GaoGamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-026"
+    },
+    {
+        "id": "BT4-026-F",
+        "name": {
+            "en": "GaoGamon",
+            "es": "GaoGamon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802601-ab89daaaba4ff8c085e94b8e70ca5e2e56c657cc0c619b493ef52ca73fe824fc.webp",
+        "firstPrint": "BT4-026-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-027",
+        "name": {
+            "en": "KendoGarurumon",
+            "es": "KendoGarurumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-027"
+    },
+    {
+        "id": "BT4-027-F",
+        "name": {
+            "en": "KendoGarurumon",
+            "es": "KendoGarurumon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802701-4bfc9b31697b929042bf7a63e862501c3ccbd4fb70563343f963378863431974.webp",
+        "firstPrint": "BT4-027-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-028",
+        "name": {
+            "en": "Piranimon",
+            "es": "Piranimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-028"
+    },
+    {
+        "id": "BT4-028-F",
+        "name": {
+            "en": "Piranimon",
+            "es": "Piranimon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802801-da845aee7ecc54634107df4c9b1bd612073e150d1ee58ad57f588b882c9a431b.webp",
+        "firstPrint": "BT4-028-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-029",
+        "name": {
+            "en": "Gusokumon",
+            "es": "Gusokumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-029"
+    },
+    {
+        "id": "BT4-029-F",
+        "name": {
+            "en": "Gusokumon",
+            "es": "Gusokumon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11802901-e15f0edbf8c03248e0f05ce3a484d59af5c3268545ef88687a7e16481dc4c817.webp",
+        "firstPrint": "BT4-029-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-030",
+        "name": {
+            "en": "Beowolfmon",
+            "es": "Beowolfmon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-030"
+    },
+    {
+        "id": "BT4-030-F",
+        "name": {
+            "en": "Beowolfmon",
+            "es": "Beowolfmon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803001-d93c5a5b6bcf7d69fc3574d39fed92874de4f38c5492998e0ab9b5ee0ff44cb6.webp",
+        "firstPrint": "BT4-030-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-030-AF1",
+        "name": {
+            "en": "Beowolfmon",
+            "es": "Beowolfmon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803002-7f309e940c0a878ed709baa8c3da11739e7ed420dc63ad7c99b9f90e579b2165.webp",
+        "firstPrint": "BT4-030-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-031",
+        "name": {
+            "en": "MarinChimairamon",
+            "es": "MarinChimairamon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-031"
+    },
+    {
+        "id": "BT4-031-F",
+        "name": {
+            "en": "MarinChimairamon",
+            "es": "MarinChimairamon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803101-083c277a177cb33e8c7718c632464e0c7c53c4c0740c38ca0736123fc85e6ab5.webp",
+        "firstPrint": "BT4-031-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-032",
+        "name": {
+            "en": "MachGaogamon",
+            "es": "MachGaogamon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-032"
+    },
+    {
+        "id": "BT4-032-F",
+        "name": {
+            "en": "MachGaogamon",
+            "es": "MachGaogamon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803201-74d402752312f48a405fcefb5c7c18042759291e4a187e3da1904e4f3cdd0d8a.webp",
+        "firstPrint": "BT4-032-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-033",
+        "name": {
+            "en": "ZeedGarurumon",
+            "es": "ZeedGarurumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-033"
+    },
+    {
+        "id": "BT4-033-F",
+        "name": {
+            "en": "ZeedGarurumon",
+            "es": "ZeedGarurumon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803301-04c57e29b888a1890944ce04e52460395081685b7b11c613a6a58da426638887.webp",
+        "firstPrint": "BT4-033-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-033-A1",
+        "name": {
+            "en": "ZeedGarurumon",
+            "es": "ZeedGarurumon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184033-16618bf1b99ad60d08469c5aff3f82416b355b20c8a90721fb2945a480a6c6c4.webp",
+        "firstPrint": "BT4-033-A1"
+    },
+    {
+        "id": "BT4-034",
+        "name": {
+            "en": "Regalecusmon",
+            "es": "Regalecusmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-034"
+    },
+    {
+        "id": "BT4-034-F",
+        "name": {
+            "en": "Regalecusmon",
+            "es": "Regalecusmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803401-2a9fcc9ba9dba1dbe9d79e437318002ed3aaa0cd2e2a94886c096ffbdc4f9c51.webp",
+        "firstPrint": "BT4-034-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-035",
+        "name": {
+            "en": "MirageGaogamon",
+            "es": "MirageGaogamon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-035"
+    },
+    {
+        "id": "BT4-035-F",
+        "name": {
+            "en": "MirageGaogamon",
+            "es": "MirageGaogamon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803501-7984ad7ecc4e40ae17db1b71ca80003e4b5830418048d0a99842ec20918dd8ca.webp",
+        "firstPrint": "BT4-035-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-035-A1",
+        "name": {
+            "en": "MirageGaogamon",
+            "es": "MirageGaogamon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184035-08c0ed957279419c58336521b4da8494b1c6e7a66c2974c75ee72db057a287c4.webp",
+        "firstPrint": "BT4-035-A1"
+    },
+    {
+        "id": "BT4-036",
+        "name": {
+            "en": "Falcomon",
+            "es": "Falcomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-036"
+    },
+    {
+        "id": "BT4-036-F",
+        "name": {
+            "en": "Falcomon",
+            "es": "Falcomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803601-795b29072a920b22b2cc33cf38b7687fce26efbc80c1f6a5548f46a24ef7e2a7.webp",
+        "firstPrint": "BT4-036-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-037",
+        "name": {
+            "en": "Kudamon",
+            "es": "Kudamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-037"
+    },
+    {
+        "id": "BT4-037-F",
+        "name": {
+            "en": "Kudamon",
+            "es": "Kudamon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803701-9f890fb140f4bd3f092c76fd72a6e65344068a31b81e5972543d344e2a5cc44c.webp",
+        "firstPrint": "BT4-037-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-038",
+        "name": {
+            "en": "BushiAgumon",
+            "es": "BushiAgumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-038"
+    },
+    {
+        "id": "BT4-038-F",
+        "name": {
+            "en": "BushiAgumon",
+            "es": "BushiAgumon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803801-6ad89d09f1c5aebc86a2c0adc3fee4b2a192c808776cb4c099e55e0d678967fb.webp",
+        "firstPrint": "BT4-038-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-038-AF1",
+        "name": {
+            "en": "BushiAgumon",
+            "es": "BushiAgumon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803802-551a34c590641f7418113e64bd897480c8f23fc000dd25e963a743590ebe36f1.webp",
+        "firstPrint": "BT4-038-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-039",
+        "name": {
+            "en": "Growlmon",
+            "es": "Growlmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-039"
+    },
+    {
+        "id": "BT4-039-F",
+        "name": {
+            "en": "Growlmon",
+            "es": "Growlmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11803901-4332b31bfea10a22e766e7d3b67a807eca648796074478f50dcb406af1acd70b.webp",
+        "firstPrint": "BT4-039-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-040",
+        "name": {
+            "en": "Diatrymon",
+            "es": "Diatrymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-040"
+    },
+    {
+        "id": "BT4-040-F",
+        "name": {
+            "en": "Diatrymon",
+            "es": "Diatrymon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804001-5690275b28d53ce276c57972a59ab46747b0eed8f8129161b466a7b9ad6d7899.webp",
+        "firstPrint": "BT4-040-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-041",
+        "name": {
+            "en": "Meicoomon",
+            "es": "Meicoomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-041"
+    },
+    {
+        "id": "BT4-041-F",
+        "name": {
+            "en": "Meicoomon",
+            "es": "Meicoomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804101-c04fe0793c4ae4cc38e8d32c158a92e9f6bd0deb1124028221074cdba833fa11.webp",
+        "firstPrint": "BT4-041-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-042",
+        "name": {
+            "en": "Piddomon",
+            "es": "Piddomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-042"
+    },
+    {
+        "id": "BT4-042-F",
+        "name": {
+            "en": "Piddomon",
+            "es": "Piddomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804201-7f16ab87313bff724314803979d80b7f1d8d7bd4cb56bedf83423c091759bf3c.webp",
+        "firstPrint": "BT4-042-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-042-AF1",
+        "name": {
+            "en": "Piddomon",
+            "es": "Piddomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804202-a598d0d19c4e14bdd73765527fcd0fa464615fed082fc57050e7fe1b8b0838dc.webp",
+        "firstPrint": "BT4-042-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-043",
+        "name": {
+            "en": "Crowmon",
+            "es": "Crowmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-043"
+    },
+    {
+        "id": "BT4-043-F",
+        "name": {
+            "en": "Crowmon",
+            "es": "Crowmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804301-46b752949682c326d2347bd6c3c10f37bba081292830d25b73562888d7c4b8aa.webp",
+        "firstPrint": "BT4-043-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-044",
+        "name": {
+            "en": "HippoGryphonmon",
+            "es": "HippoGryphonmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-044"
+    },
+    {
+        "id": "BT4-044-F",
+        "name": {
+            "en": "HippoGryphonmon",
+            "es": "HippoGryphonmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804401-bca8aafd240203fb41f50097e3c97cf5939a864a9b04381d016a08fb3793c69b.webp",
+        "firstPrint": "BT4-044-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-045",
+        "name": {
+            "en": "Maycrackmon",
+            "es": "Maycrackmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-045"
+    },
+    {
+        "id": "BT4-045-F",
+        "name": {
+            "en": "Maycrackmon",
+            "es": "Maycrackmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804501-c96d356d1fe1de61b6fca7956f322db20ffddf2db9911b62f02694bd5250e504.webp",
+        "firstPrint": "BT4-045-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-046",
+        "name": {
+            "en": "WarGrowlmon",
+            "es": "WarGrowlmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-046"
+    },
+    {
+        "id": "BT4-046-F",
+        "name": {
+            "en": "WarGrowlmon",
+            "es": "WarGrowlmon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804601-a887e77f866b9ee124264c43349877339844d729fc99ae3bfb045afb68fbbe1d.webp",
+        "firstPrint": "BT4-046-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-047",
+        "name": {
+            "en": "Rasielmon",
+            "es": "Rasielmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-047"
+    },
+    {
+        "id": "BT4-047-F",
+        "name": {
+            "en": "Rasielmon",
+            "es": "Rasielmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804701-ea43aeebbfc7cf92eaadd09d7342c6770dc7e1fb33af3114642720c611154196.webp",
+        "firstPrint": "BT4-047-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-048",
+        "name": {
+            "en": "WarGreymon",
+            "es": "WarGreymon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-048"
+    },
+    {
+        "id": "BT4-048-F",
+        "name": {
+            "en": "WarGreymon",
+            "es": "WarGreymon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804801-60b8c3a15d3516f7d8fae4913873d29ea2290557ddf49a17736f64b3a9f5a073.webp",
+        "firstPrint": "BT4-048-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-048-A1",
+        "name": {
+            "en": "WarGreymon",
+            "es": "WarGreymon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184048-6a6dae4a594648a3d57ad32c1c2594867a5d0ef29addf57c7687431df7af2686.webp",
+        "firstPrint": "BT4-048-A1"
+    },
+    {
+        "id": "BT4-049",
+        "name": {
+            "en": "Varodurumon",
+            "es": "Varodurumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-049"
+    },
+    {
+        "id": "BT4-049-F",
+        "name": {
+            "en": "Varodurumon",
+            "es": "Varodurumon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11804901-f248ea58b77403d898961f7566aee1a2761cc5f8fcb41d61f071afff9501e2f0.webp",
+        "firstPrint": "BT4-049-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-050",
+        "name": {
+            "en": "Liollmon",
+            "es": "Liollmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-050"
+    },
+    {
+        "id": "BT4-050-F",
+        "name": {
+            "en": "Liollmon",
+            "es": "Liollmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805001-49d75e71fffe688493a8bd8649934f975031c84fee348144178d4c919bed99eb.webp",
+        "firstPrint": "BT4-050-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-051",
+        "name": {
+            "en": "DoKunemon",
+            "es": "DoKunemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-051"
+    },
+    {
+        "id": "BT4-051-F",
+        "name": {
+            "en": "DoKunemon",
+            "es": "DoKunemon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805101-8fb16e879f4cffd5ebd998c5635e1fb9b94e82d511b5a31ad8a1b155b94e53a3.webp",
+        "firstPrint": "BT4-051-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-052",
+        "name": {
+            "en": "Lalamon",
+            "es": "Lalamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-052"
+    },
+    {
+        "id": "BT4-052-F",
+        "name": {
+            "en": "Lalamon",
+            "es": "Lalamon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805201-d1efbab3a84f7e092fc7d46dc742edcae8496908cd07798b56ca4bf69852ffce.webp",
+        "firstPrint": "BT4-052-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-053",
+        "name": {
+            "en": "Roachmon",
+            "es": "Roachmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-053"
+    },
+    {
+        "id": "BT4-053-F",
+        "name": {
+            "en": "Roachmon",
+            "es": "Roachmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805301-569159c3d750fccdf0a2c2602fb52d858db464b1e6ba5f91f5c63a9e54faa2f7.webp",
+        "firstPrint": "BT4-053-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-054",
+        "name": {
+            "en": "Sunflowmon",
+            "es": "Sunflowmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-054"
+    },
+    {
+        "id": "BT4-054-F",
+        "name": {
+            "en": "Sunflowmon",
+            "es": "Sunflowmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805401-2d43edfb578d4b500f9ec9b6d2c16ca0f21bfbfd438bddc61499bd42cff14102.webp",
+        "firstPrint": "BT4-054-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-055",
+        "name": {
+            "en": "Leomon",
+            "es": "Leomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-055"
+    },
+    {
+        "id": "BT4-055-F",
+        "name": {
+            "en": "Leomon",
+            "es": "Leomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805501-92259a1d3a7f38510b3d258f1707493756565bbc789d12322f184d9cc8208a74.webp",
+        "firstPrint": "BT4-055-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-056",
+        "name": {
+            "en": "SkullScorpiomon",
+            "es": "SkullScorpiomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-056"
+    },
+    {
+        "id": "BT4-056-F",
+        "name": {
+            "en": "SkullScorpiomon",
+            "es": "SkullScorpiomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805601-afb1f66b1f5e12307fad7acdfe9d3877e53046522a5d286ab0309a22d0314f28.webp",
+        "firstPrint": "BT4-056-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-057",
+        "name": {
+            "en": "GrapLeomon",
+            "es": "GrapLeomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-057"
+    },
+    {
+        "id": "BT4-057-F",
+        "name": {
+            "en": "GrapLeomon",
+            "es": "GrapLeomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805701-adccaf1c2dac6018f594e05e307056978f2b0bba6a9980f10d942e9f24e422b3.webp",
+        "firstPrint": "BT4-057-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-058",
+        "name": {
+            "en": "Orochimon",
+            "es": "Orochimon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-058"
+    },
+    {
+        "id": "BT4-058-F",
+        "name": {
+            "en": "Orochimon",
+            "es": "Orochimon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805801-c496050b40545d9132aea694fc1f6a1b77d1f84f65e15bcb37b9a1400e4ca847.webp",
+        "firstPrint": "BT4-058-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-059",
+        "name": {
+            "en": "Lilamon",
+            "es": "Lilamon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-059"
+    },
+    {
+        "id": "BT4-059-F",
+        "name": {
+            "en": "Lilamon",
+            "es": "Lilamon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11805901-ce00cd398e4195c640d9a900678ba6a9689eb31a698a2a0c9c791eb062b52ef3.webp",
+        "firstPrint": "BT4-059-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-059-A1",
+        "name": {
+            "en": "Lilamon",
+            "es": "Lilamon"
+        },
+        "rarity": "ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184059-7fcb6ded8f4a8c0476db7fd103c3e0343eee7f8f81ecef6b1b216bf603dc713c.webp",
+        "firstPrint": "BT4-059-A1"
+    },
+    {
+        "id": "BT4-060",
+        "name": {
+            "en": "Lotosmon",
+            "es": "Lotosmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-060"
+    },
+    {
+        "id": "BT4-060-F",
+        "name": {
+            "en": "Lotosmon",
+            "es": "Lotosmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806001-e9fbcad951dd9ae07791c72f347de86565ec0e5d747310b9d98a83306d5265db.webp",
+        "firstPrint": "BT4-060-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-061",
+        "name": {
+            "en": "BanchoLeomon",
+            "es": "BanchoLeomon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-061"
+    },
+    {
+        "id": "BT4-061-F",
+        "name": {
+            "en": "BanchoLeomon",
+            "es": "BanchoLeomon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806101-edceaa718a3b2480ca36fc7ca420cdc2bd9d7b8e950c13c6cd9378e09455d486.webp",
+        "firstPrint": "BT4-061-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-062",
+        "name": {
+            "en": "Nidhoggmon",
+            "es": "Nidhoggmon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-062"
+    },
+    {
+        "id": "BT4-062-F",
+        "name": {
+            "en": "Nidhoggmon",
+            "es": "Nidhoggmon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806201-9fbc335089ec74e03c0a8190990a0c7bbd6c2632102e401b59c15ef685c52d0f.webp",
+        "firstPrint": "BT4-062-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-062-A1",
+        "name": {
+            "en": "Nidhoggmon",
+            "es": "Nidhoggmon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184062-3a0e3676c31710ad25b1c8c5fb1dde3c22c4901efdc1e4eac515a7027d762018.webp",
+        "firstPrint": "BT4-062-A1"
+    },
+    {
+        "id": "BT4-063",
+        "name": {
+            "en": "Commandramon",
+            "es": "Commandramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-063"
+    },
+    {
+        "id": "BT4-063-F",
+        "name": {
+            "en": "Commandramon",
+            "es": "Commandramon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806301-980e0352232cb5174763791f2a3233cf1e743ea58dd0f2722acce4a2b0e2c7f1.webp",
+        "firstPrint": "BT4-063-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-063-AF1",
+        "name": {
+            "en": "Commandramon",
+            "es": "Commandramon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806302-e0d6d0d366c1cacecba3d791ee6b884c10d742b6ba405910b872399b24061817.webp",
+        "firstPrint": "BT4-063-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-064",
+        "name": {
+            "en": "Sunarizamon",
+            "es": "Sunarizamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-064"
+    },
+    {
+        "id": "BT4-064-F",
+        "name": {
+            "en": "Sunarizamon",
+            "es": "Sunarizamon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806401-db3eb662e9640c78c1995da712e905883304879f4b82f94a5c0995c5f9bf8ed1.webp",
+        "firstPrint": "BT4-064-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-065",
+        "name": {
+            "en": "Gotsumon",
+            "es": "Gotsumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-065"
+    },
+    {
+        "id": "BT4-065-F",
+        "name": {
+            "en": "Gotsumon",
+            "es": "Gotsumon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806501-73d77fcbbe9d460e757c3967db83dcc2a70eed33b13e299f41af0a43ed5234a7.webp",
+        "firstPrint": "BT4-065-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-066",
+        "name": {
+            "en": "Golemon",
+            "es": "Golemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-066"
+    },
+    {
+        "id": "BT4-066-F",
+        "name": {
+            "en": "Golemon",
+            "es": "Golemon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806601-eee7158fab82a1f8bd7d6b5a36956c1802f10dd657695f989433cbdb4c90c67f.webp",
+        "firstPrint": "BT4-066-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-067",
+        "name": {
+            "en": "Sealsdramon",
+            "es": "Sealsdramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-067"
+    },
+    {
+        "id": "BT4-067-F",
+        "name": {
+            "en": "Sealsdramon",
+            "es": "Sealsdramon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806701-ac55af976db3b4eb4db445913e58d160c194cb7671b00b3b85a3dcaab0675676.webp",
+        "firstPrint": "BT4-067-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-068",
+        "name": {
+            "en": "Baboongamon",
+            "es": "Baboongamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-068"
+    },
+    {
+        "id": "BT4-068-F",
+        "name": {
+            "en": "Baboongamon",
+            "es": "Baboongamon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806801-61d09b5f028530d20ba05daddf4dc6c547271f716b37dc7a975673497dc42710.webp",
+        "firstPrint": "BT4-068-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-069",
+        "name": {
+            "en": "Blimpmon",
+            "es": "Blimpmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-069"
+    },
+    {
+        "id": "BT4-069-F",
+        "name": {
+            "en": "Blimpmon",
+            "es": "Blimpmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11806901-ea45d8b36dfd5319f5fd7673b5f40a25f2605487195d9b823dcb8605d1291666.webp",
+        "firstPrint": "BT4-069-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-070",
+        "name": {
+            "en": "Meteormon",
+            "es": "Meteormon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-070"
+    },
+    {
+        "id": "BT4-070-F",
+        "name": {
+            "en": "Meteormon",
+            "es": "Meteormon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807001-715176d68386782be91b71da4307edd452f9a08d3ea106bb7e11e11354ce929f.webp",
+        "firstPrint": "BT4-070-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-071",
+        "name": {
+            "en": "Tankdramon",
+            "es": "Tankdramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-071"
+    },
+    {
+        "id": "BT4-071-F",
+        "name": {
+            "en": "Tankdramon",
+            "es": "Tankdramon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807101-97457734b6255f14449cb186e5c32436cc424ab956e54bd33debbcb089993ff2.webp",
+        "firstPrint": "BT4-071-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-072",
+        "name": {
+            "en": "Gogmamon",
+            "es": "Gogmamon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-072"
+    },
+    {
+        "id": "BT4-072-F",
+        "name": {
+            "en": "Gogmamon",
+            "es": "Gogmamon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807201-4a6273bfef4bd5d5245884c23a6e2fd795da90066d92802f56c6df778ac064d1.webp",
+        "firstPrint": "BT4-072-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-072-AF1",
+        "name": {
+            "en": "Gogmamon",
+            "es": "Gogmamon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807202-96c051b1054215bb31aa4dea42fc974a4a4552ea4cdcf2126e9cfe2e764f7222.webp",
+        "firstPrint": "BT4-072-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-073",
+        "name": {
+            "en": "BanchoGolemon",
+            "es": "BanchoGolemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-073"
+    },
+    {
+        "id": "BT4-073-F",
+        "name": {
+            "en": "BanchoGolemon",
+            "es": "BanchoGolemon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807301-a6b2b86df240a12759f8ff5c5cebe73bb65b6853c8c31a99fdadcd3bba66cf0c.webp",
+        "firstPrint": "BT4-073-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-074",
+        "name": {
+            "en": "Darkdramon",
+            "es": "Darkdramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-074"
+    },
+    {
+        "id": "BT4-074-F",
+        "name": {
+            "en": "Darkdramon",
+            "es": "Darkdramon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807401-cd520808863850012020cad70a88b81079cabbc80c2e4b76d816c1fdeab8e688.webp",
+        "firstPrint": "BT4-074-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-074-AF1",
+        "name": {
+            "en": "Darkdramon",
+            "es": "Darkdramon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807402-bc654cf430bc2fd45ce5340280ed566ab5da97fa6e9d1b3e16ed39e75df9ea28.webp",
+        "firstPrint": "BT4-074-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-075",
+        "name": {
+            "en": "Blastmon",
+            "es": "Blastmon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-075"
+    },
+    {
+        "id": "BT4-075-F",
+        "name": {
+            "en": "Blastmon",
+            "es": "Blastmon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807501-fcdef286d53e0c87c4d09eba28055c524d5a06bf50281efbe80f961b1fc586b4.webp",
+        "firstPrint": "BT4-075-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-075-A1",
+        "name": {
+            "en": "Blastmon",
+            "es": "Blastmon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184075-05edf8e604b0d7da1fc81afd872b89493edae1b0e0e78dac2e7c3e4881e6d703.webp",
+        "firstPrint": "BT4-075-A1"
+    },
+    {
+        "id": "BT4-076",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-076"
+    },
+    {
+        "id": "BT4-076-F",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807601-a103884e633fa75aa24393054794592a2f4280d0609eb1eb01d047a41e267e50.webp",
+        "firstPrint": "BT4-076-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-077",
+        "name": {
+            "en": "Ghostmon",
+            "es": "Ghostmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-077"
+    },
+    {
+        "id": "BT4-077-F",
+        "name": {
+            "en": "Ghostmon",
+            "es": "Ghostmon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807701-875360f5dc6e239a9952a12a6b92a66c6253bf7d04aee4a60fb056e4e0d01d50.webp",
+        "firstPrint": "BT4-077-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-078",
+        "name": {
+            "en": "Soundbirdmon",
+            "es": "Soundbirdmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-078"
+    },
+    {
+        "id": "BT4-078-F",
+        "name": {
+            "en": "Soundbirdmon",
+            "es": "Soundbirdmon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807801-05262bc036a4d566642d73277cf6edb9fb58c733f8f267781f71ecac1bf1890a.webp",
+        "firstPrint": "BT4-078-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-079",
+        "name": {
+            "en": "Labramon",
+            "es": "Labramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-079"
+    },
+    {
+        "id": "BT4-079-F",
+        "name": {
+            "en": "Labramon",
+            "es": "Labramon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11807901-5378488770fcf7b0c31d85d0089b06938983aae2048674e1984c80d25137226e.webp",
+        "firstPrint": "BT4-079-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-080",
+        "name": {
+            "en": "Bakemon",
+            "es": "Bakemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-080"
+    },
+    {
+        "id": "BT4-080-F",
+        "name": {
+            "en": "Bakemon",
+            "es": "Bakemon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808001-3d89e4a803bb3e63cc57d8e48d369624bf6ed8bcff409c608628882b878226bd.webp",
+        "firstPrint": "BT4-080-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-081",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-081"
+    },
+    {
+        "id": "BT4-081-F",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808101-cfd094d372cbd47575ba0214b256b69b6885ee414d465f0d782d76f4b2fa94f4.webp",
+        "firstPrint": "BT4-081-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-082",
+        "name": {
+            "en": "Dobermon",
+            "es": "Dobermon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-082"
+    },
+    {
+        "id": "BT4-082-F",
+        "name": {
+            "en": "Dobermon",
+            "es": "Dobermon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808201-94e7238f1dac054a767e1aec1e6da470d10358e34928c888c5cd8a479c800fbd.webp",
+        "firstPrint": "BT4-082-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-083",
+        "name": {
+            "en": "Cerberusmon",
+            "es": "Cerberusmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-083"
+    },
+    {
+        "id": "BT4-083-F",
+        "name": {
+            "en": "Cerberusmon",
+            "es": "Cerberusmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808301-d07a7f01035cbe3042d58b95ab7109447254bd6ff1c41887c744e2e2d2fd9657.webp",
+        "firstPrint": "BT4-083-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-084",
+        "name": {
+            "en": "NeoDevimon",
+            "es": "NeoDevimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-084"
+    },
+    {
+        "id": "BT4-084-F",
+        "name": {
+            "en": "NeoDevimon",
+            "es": "NeoDevimon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808401-83c0af8ace1e7dc564084d3f31fa2a6ccdc53f14f7fd234e68f895a5a139fabd.webp",
+        "firstPrint": "BT4-084-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-084-AF1",
+        "name": {
+            "en": "NeoDevimon",
+            "es": "NeoDevimon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808402-ae5a3d6a8ad214727393ea722f6c45fe7d3cf5183d469e5f812b3570d2ee552a.webp",
+        "firstPrint": "BT4-084-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-085",
+        "name": {
+            "en": "Phantomon",
+            "es": "Phantomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-085"
+    },
+    {
+        "id": "BT4-085-F",
+        "name": {
+            "en": "Phantomon",
+            "es": "Phantomon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808501-a9570d0af43cbcba1405381151147d22f08bd6969497ac7a2bddf8b70796e433.webp",
+        "firstPrint": "BT4-085-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-086",
+        "name": {
+            "en": "Cerberusmon: Werewolf Mode",
+            "es": "Cerberusmon: Werewolf Mode"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-086"
+    },
+    {
+        "id": "BT4-086-F",
+        "name": {
+            "en": "Cerberusmon: Werewolf Mode",
+            "es": "Cerberusmon: Werewolf Mode"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808601-c7e43e4a226c0e784d75ecfad58fee872182f5980c393cc620559fdb34beee60.webp",
+        "firstPrint": "BT4-086-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-087",
+        "name": {
+            "en": "Anubismon",
+            "es": "Anubismon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-087"
+    },
+    {
+        "id": "BT4-087-F",
+        "name": {
+            "en": "Anubismon",
+            "es": "Anubismon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808701-a9a37a83f0a1ab28ec20fca7d2aeca0996f5214d72155fe97b6da62f78825fa7.webp",
+        "firstPrint": "BT4-087-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-087-AF1",
+        "name": {
+            "en": "Anubismon",
+            "es": "Anubismon"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808702-2cf443be8810de4f3f86422c1f42da091b1a31f997d6986501dd8757b18d4833.webp",
+        "firstPrint": "BT4-087-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-088",
+        "name": {
+            "en": "DanDevimon",
+            "es": "DanDevimon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-088"
+    },
+    {
+        "id": "BT4-088-F",
+        "name": {
+            "en": "DanDevimon",
+            "es": "DanDevimon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808801-bb1286e7e98f5c88facf026f3ddcc4843ed47a8407fb5011ce4ab4f61ed9839d.webp",
+        "firstPrint": "BT4-088-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-088-A1",
+        "name": {
+            "en": "DanDevimon",
+            "es": "DanDevimon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184088-5a080c08ffc155ee6b85c6f4e136efd88536c63c5ba8fa8e3e519cfbf730b3ea.webp",
+        "firstPrint": "BT4-088-A1"
+    },
+    {
+        "id": "BT4-088-AF1",
+        "name": {
+            "en": "DanDevimon",
+            "es": "DanDevimon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808802-c0cc22dc8b9c906cb6056baacf9257b0878bfa2e49f0c83a112612f237ac062c.webp",
+        "firstPrint": "BT4-088-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-089",
+        "name": {
+            "en": "Plutomon",
+            "es": "Plutomon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-089"
+    },
+    {
+        "id": "BT4-089-F",
+        "name": {
+            "en": "Plutomon",
+            "es": "Plutomon"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11808901-da2393448872da2c3054edafe6cc77c699bb21363015cc058699d20c4205e755.webp",
+        "firstPrint": "BT4-089-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-090",
+        "name": {
+            "en": "Chaosmon",
+            "es": "Chaosmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "v1",
+        "firstPrint": "BT4-090"
+    },
+    {
+        "id": "BT4-090-F",
+        "name": {
+            "en": "Chaosmon",
+            "es": "Chaosmon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809001-8211a88ecb828dbadae485b7d4778f3267541279fb8de0e1b02ad20a381f646e.webp",
+        "firstPrint": "BT4-090-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-090-A1",
+        "name": {
+            "en": "Chaosmon",
+            "es": "Chaosmon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184090-53f59e0acefa24c119d6e8b54c643edb61345e58234c1becdcf8ced070084425.webp",
+        "firstPrint": "BT4-090-A1"
+    },
+    {
+        "id": "BT4-090-AF1",
+        "name": {
+            "en": "Chaosmon",
+            "es": "Chaosmon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809002-ee5e2f9d196f42d02d3c77103aff3f9fa8d9d99f513e370cebdb3ab39e498eed.webp",
+        "firstPrint": "BT4-090-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-091-F",
+        "name": {
+            "en": "Chaosmon: Valdur Arm",
+            "es": "Chaosmon: Valdur Arm"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809101-7c6fbefdd5f06a754eed5d173bd18e7b2a1b8a5f9407e563e048830dca46166a.webp",
+        "firstPrint": "BT4-091-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-091-AF1",
+        "name": {
+            "en": "Chaosmon: Valdur Arm",
+            "es": "Chaosmon: Valdur Arm"
+        },
+        "rarity": "SUPER_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809102-f28db496d8857ecb0b4a4ad8e39245b9bb07095c5f4c9f86ff9301d8f46ee89a.webp",
+        "firstPrint": "BT4-091-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-091",
+        "name": {
+            "en": "Chaosmon: Valdur Arm",
+            "es": "Chaosmon: Valdur Arm"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "WHITE",
+        "image": "v1",
+        "firstPrint": "BT4-091"
+    },
+    {
+        "id": "BT4-092",
+        "name": {
+            "en": "Marcus Damon",
+            "es": "Marcus Damon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-092"
+    },
+    {
+        "id": "BT4-092-F",
+        "name": {
+            "en": "Marcus Damon",
+            "es": "Marcus Damon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809201-830f36463fdc8dbdb474a117260e06a47fd373ff38c1254d9cfd3b80278a5ec0.webp",
+        "firstPrint": "BT4-092-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-092-AF1",
+        "name": {
+            "en": "Marcus Damon",
+            "es": "Marcus Damon"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184092-566e88b631650b23466b3c235d2d30fb554327a84723230ddce1eba0d2299191.webp",
+        "firstPrint": "BT4-092-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-093",
+        "name": {
+            "en": "Thomas H. Norstein",
+            "es": "Thomas H. Norstein"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-093"
+    },
+    {
+        "id": "BT4-093-F",
+        "name": {
+            "en": "Thomas H. Norstein",
+            "es": "Thomas H. Norstein"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809301-22a623e32a256d3b433fce76ae1b393ba1c914582e66694131ada1be083e7d1d.webp",
+        "firstPrint": "BT4-093-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-093-AF1",
+        "name": {
+            "en": "Thomas H. Norstein",
+            "es": "Thomas H. Norstein"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184093-9c1ece57ccc3e17352ac3a494999db0a892941bd8420323b03fb584410fb699e.webp",
+        "firstPrint": "BT4-093-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-094",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-094"
+    },
+    {
+        "id": "BT4-094-F",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809401-1a001d0518821413578f7b6625415f7b03d6678b77c939e01acfc4666e13a95d.webp",
+        "firstPrint": "BT4-094-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-094-AF1",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184094-2da7dad03747d1f01505ddda5d237457661b97aeef3133c63285f3c7784f5521.webp",
+        "firstPrint": "BT4-094-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-095",
+        "name": {
+            "en": "Yoshino Fujieda",
+            "es": "Yoshino Fujieda"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-095"
+    },
+    {
+        "id": "BT4-095-F",
+        "name": {
+            "en": "Yoshino Fujieda",
+            "es": "Yoshino Fujieda"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809501-326ac675d822312578a9812fe849d584a6cf94a1ba86ecdd5b41a8fade850c98.webp",
+        "firstPrint": "BT4-095-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-095-AF1",
+        "name": {
+            "en": "Yoshino Fujieda",
+            "es": "Yoshino Fujieda"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184095-087877eccb2f463a22fbeff3708feb36c1b8fd73f221ded8d073842c7598528f.webp",
+        "firstPrint": "BT4-095-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-096",
+        "name": {
+            "en": "Izzy Izumi",
+            "es": "Izzy Izumi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-096"
+    },
+    {
+        "id": "BT4-096-F",
+        "name": {
+            "en": "Izzy Izumi",
+            "es": "Izzy Izumi"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809601-012447596db5e485dc3e335fd08342414be85cacc21033ff3eda8abc5c6c68c9.webp",
+        "firstPrint": "BT4-096-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-096-AF1",
+        "name": {
+            "en": "Izzy Izumi",
+            "es": "Izzy Izumi"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184096-91a1f18747e47f78c81378f002b39a5039d0775c38c72d4529ab06685b262875.webp",
+        "firstPrint": "BT4-096-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-097",
+        "name": {
+            "en": "Kari Kamiya",
+            "es": "Kari Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-097"
+    },
+    {
+        "id": "BT4-097-F",
+        "name": {
+            "en": "Kari Kamiya",
+            "es": "Kari Kamiya"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809701-6011ce133cc2c744149bfe944a248930992813ef915bf222249b186e770db026.webp",
+        "firstPrint": "BT4-097-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-097-AF1",
+        "name": {
+            "en": "Kari Kamiya",
+            "es": "Kari Kamiya"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184097-46f59d8e9fabe22a557c091dc2720d60ae22d969ebaf31b8f8f848ff98ced762.webp",
+        "firstPrint": "BT4-097-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT4-098",
+        "name": {
+            "en": "Atomic Inferno",
+            "es": "Atomic Inferno"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-098"
+    },
+    {
+        "id": "BT4-098-F",
+        "name": {
+            "en": "Atomic Inferno",
+            "es": "Atomic Inferno"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809801-a689b01efba1b1035a929f884390a74af3bde9f5aee55edd5eb447fae73e077d.webp",
+        "firstPrint": "BT4-098-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-099",
+        "name": {
+            "en": "Heir of Dragons",
+            "es": "Heir of Dragons"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-099"
+    },
+    {
+        "id": "BT4-099-F",
+        "name": {
+            "en": "Heir of Dragons",
+            "es": "Heir of Dragons"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11809901-1a291d3453ecaa8b19a27b1bad198d43136b541e56c4149c8076f0ace4b225e1.webp",
+        "firstPrint": "BT4-099-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-100",
+        "name": {
+            "en": "Trident Revolver",
+            "es": "Trident Revolver"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-100"
+    },
+    {
+        "id": "BT4-100-F",
+        "name": {
+            "en": "Trident Revolver",
+            "es": "Trident Revolver"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810001-d370f7dee49dfbf3b510560be9bc731e71985e42516c1ba9e0436aa89949bb55.webp",
+        "firstPrint": "BT4-100-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-101",
+        "name": {
+            "en": "I'll Drag You Into the Depths!",
+            "es": "I'll Drag You Into the Depths!"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-101"
+    },
+    {
+        "id": "BT4-101-F",
+        "name": {
+            "en": "I'll Drag You Into the Depths!",
+            "es": "I'll Drag You Into the Depths!"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810101-a2fadefaf0196d6306e48a380ce4740b3d20fd3d47deb17ee24bd25609b57cf7.webp",
+        "firstPrint": "BT4-101-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-102",
+        "name": {
+            "en": "Aqua Viper",
+            "es": "Aqua Viper"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-102"
+    },
+    {
+        "id": "BT4-102-F",
+        "name": {
+            "en": "Aqua Viper",
+            "es": "Aqua Viper"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810201-c0b9d0b6f4d66cc82e5c9343b9abd478cd5477c95b04016d436daa11f8cd5e95.webp",
+        "firstPrint": "BT4-102-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-103",
+        "name": {
+            "en": "Full Moon Blaster",
+            "es": "Full Moon Blaster"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-103"
+    },
+    {
+        "id": "BT4-103-F",
+        "name": {
+            "en": "Full Moon Blaster",
+            "es": "Full Moon Blaster"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810301-392a8a4928b50befe102ffd7ff2d100738c005269995de43e6f3254439459192.webp",
+        "firstPrint": "BT4-103-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-104",
+        "name": {
+            "en": "Blinding Ray",
+            "es": "Blinding Ray"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-104"
+    },
+    {
+        "id": "BT4-104-F",
+        "name": {
+            "en": "Blinding Ray",
+            "es": "Blinding Ray"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810401-5251cb1eef09eff4b0044e469c1dbef4601592206e0caaadd23771a74ac88f9e.webp",
+        "firstPrint": "BT4-104-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-105",
+        "name": {
+            "en": "Tactical Retreat!",
+            "es": "Tactical Retreat!"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-105"
+    },
+    {
+        "id": "BT4-105-F",
+        "name": {
+            "en": "Tactical Retreat!",
+            "es": "Tactical Retreat!"
+        },
+        "rarity": "UNCOMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810501-2cacc45c22a7ddb1accdb94ce73619c982b859d8b835a72b56a87ab055926e61.webp",
+        "firstPrint": "BT4-105-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-106",
+        "name": {
+            "en": "Purge Shine",
+            "es": "Purge Shine"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-106"
+    },
+    {
+        "id": "BT4-106-F",
+        "name": {
+            "en": "Purge Shine",
+            "es": "Purge Shine"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810601-5f1f0c3830f9886939746f29fc57e3ea84a05fa9b0f515c0cd1db580add6fb97.webp",
+        "firstPrint": "BT4-106-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-107",
+        "name": {
+            "en": "Pollen Spray",
+            "es": "Pollen Spray"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-107"
+    },
+    {
+        "id": "BT4-107-F",
+        "name": {
+            "en": "Pollen Spray",
+            "es": "Pollen Spray"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810701-eff3956bc4b4a7835655c8e4e3dad3f4f6837eb09efa9842989e97a90fb9e83e.webp",
+        "firstPrint": "BT4-107-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-108",
+        "name": {
+            "en": "Cyclonic Kick",
+            "es": "Cyclonic Kick"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-108"
+    },
+    {
+        "id": "BT4-108-F",
+        "name": {
+            "en": "Cyclonic Kick",
+            "es": "Cyclonic Kick"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "GREEN",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810801-0a34617a638ca428a550b0c5e4621cf6eba742b1b392238a04f1b30638a2154f.webp",
+        "firstPrint": "BT4-108-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-109",
+        "name": {
+            "en": "Final Zubagon Punch",
+            "es": "Final Zubagon Punch"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-109"
+    },
+    {
+        "id": "BT4-109-F",
+        "name": {
+            "en": "Final Zubagon Punch",
+            "es": "Final Zubagon Punch"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11810901-77622b5912ae4687a3464e04187d890491d216f95fb40d2f31e08d1681efbe24.webp",
+        "firstPrint": "BT4-109-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-110",
+        "name": {
+            "en": "Dark Roar",
+            "es": "Dark Roar"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "BT4-110"
+    },
+    {
+        "id": "BT4-110-F",
+        "name": {
+            "en": "Dark Roar",
+            "es": "Dark Roar"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLACK",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11811001-aeb3d6481ec32e19786bbbc55f5b69b6c524016600b8e79c4204c9a3f00a2a30.webp",
+        "firstPrint": "BT4-110-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-111",
+        "name": {
+            "en": "Jack Raid",
+            "es": "Jack Raid"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-111"
+    },
+    {
+        "id": "BT4-111-F",
+        "name": {
+            "en": "Jack Raid",
+            "es": "Jack Raid"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11811101-2ad1a54fce5eb652adb7653ac171517b4ad865ae04fe1ced44327e38b562dba0.webp",
+        "firstPrint": "BT4-111-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-112",
+        "name": {
+            "en": "Hell's Gate",
+            "es": "Hell's Gate"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "BT4-112"
+    },
+    {
+        "id": "BT4-112-F",
+        "name": {
+            "en": "Hell's Gate",
+            "es": "Hell's Gate"
+        },
+        "rarity": "RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "PURPLE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11811201-3492b1c820b2f54285f298019520bf77d4fe4dbde017e1324e1e82fa44b13b9d.webp",
+        "firstPrint": "BT4-112-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-113",
+        "name": {
+            "en": "AncientGreymon",
+            "es": "AncientGreymon"
+        },
+        "rarity": "SECRET_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-113"
+    },
+    {
+        "id": "BT4-113-F",
+        "name": {
+            "en": "AncientGreymon",
+            "es": "AncientGreymon"
+        },
+        "rarity": "SECRET_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11811301-fe2ee7b74684dfe87d0bf21fbbc84e76c23011ebd552c314a0c02c44c1b03b61.webp",
+        "firstPrint": "BT4-113-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-113-A1",
+        "name": {
+            "en": "AncientGreymon",
+            "es": "AncientGreymon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184113-d26788292a2cc9de2cc9fead508a8bda7addd1248696f17f1cd4998f0793e9cf.webp",
+        "firstPrint": "BT4-113-A1"
+    },
+    {
+        "id": "BT4-114",
+        "name": {
+            "en": "AncientGarurumon",
+            "es": "AncientGarurumon"
+        },
+        "rarity": "SECRET_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "BT4-114"
+    },
+    {
+        "id": "BT4-114-F",
+        "name": {
+            "en": "AncientGarurumon",
+            "es": "AncientGarurumon"
+        },
+        "rarity": "SECRET_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11811401-0e94e6f81f31634c5fef122ebfb02b412943a6fa81b59588f71fe827c87de496.webp",
+        "firstPrint": "BT4-114-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-114-A1",
+        "name": {
+            "en": "AncientGarurumon",
+            "es": "AncientGarurumon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184114-297df6d0786115602978337e16284d4710eb406484228438a0986880006198b7.webp",
+        "firstPrint": "BT4-114-A1"
+    },
+    {
+        "id": "BT4-115",
+        "name": {
+            "en": "Lucemon",
+            "es": "Lucemon"
+        },
+        "rarity": "SECRET_RARE",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "BT4-115"
+    },
+    {
+        "id": "BT4-115-F",
+        "name": {
+            "en": "Lucemon",
+            "es": "Lucemon"
+        },
+        "rarity": "SECRET_RARE_FOIL",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11811501-a62bbf2898cf0bb7ee52c6c0231b08d10e1e3a8f37d1832b1b631487ca0feaf0.webp",
+        "firstPrint": "BT4-115-F",
+        "extra": true
+    },
+    {
+        "id": "BT4-115-A1",
+        "name": {
+            "en": "Lucemon",
+            "es": "Lucemon"
+        },
+        "rarity": "DELUXE_ALT_ART",
+        "origins": [
+            "BD-04"
+        ],
+        "type": "YELLOW",
+        "image": "https://images.digimoncard.io/images/cards/alysion/184115-8ae60390fb5602da7d362e4af5ab83a78e5c2aaf3bc6ed690810fb44432965b6.webp",
+        "firstPrint": "BT4-115-A1"
+    }
+]

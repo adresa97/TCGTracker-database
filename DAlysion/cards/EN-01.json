@@ -1,0 +1,324 @@
+[
+    {
+        "id": "BT1-009",
+        "name": {
+            "en": "Monodramon",
+            "es": "Monodramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-009"
+    },
+    {
+        "id": "BT1-010",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-010"
+    },
+    {
+        "id": "BT1-012",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-012"
+    },
+    {
+        "id": "BT1-019",
+        "name": {
+            "en": "DarkTyrannomon",
+            "es": "DarkTyrannomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-019"
+    },
+    {
+        "id": "BT1-020",
+        "name": {
+            "en": "Groundramon",
+            "es": "Groundramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-020"
+    },
+    {
+        "id": "BT1-085",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-085"
+    },
+    {
+        "id": "BT2-001",
+        "name": {
+            "en": "Gigimon",
+            "es": "Gigimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-001"
+    },
+    {
+        "id": "BT2-009",
+        "name": {
+            "en": "Guilmon",
+            "es": "Guilmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-009"
+    },
+    {
+        "id": "BT2-013",
+        "name": {
+            "en": "Growlmon",
+            "es": "Growlmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-013"
+    },
+    {
+        "id": "BT2-016",
+        "name": {
+            "en": "Lavogaritamon",
+            "es": "Lavogaritamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-016"
+    },
+    {
+        "id": "BT2-017",
+        "name": {
+            "en": "WarGrowlmon",
+            "es": "WarGrowlmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-017"
+    },
+    {
+        "id": "BT2-020",
+        "name": {
+            "en": "Gallantmon",
+            "es": "Gallantmon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-020"
+    },
+    {
+        "id": "BT2-084",
+        "name": {
+            "en": "Sora Takenouchi",
+            "es": "Sora Takenouchi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-084"
+    },
+    {
+        "id": "BT2-092",
+        "name": {
+            "en": "Radiation Blade",
+            "es": "Radiation Blade"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-092"
+    },
+    {
+        "id": "BT2-093",
+        "name": {
+            "en": "Shield of the Just",
+            "es": "Shield of the Just"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-093"
+    },
+    {
+        "id": "BT4-012",
+        "name": {
+            "en": "GeoGreymon",
+            "es": "GeoGreymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-012"
+    },
+    {
+        "id": "BT4-015",
+        "name": {
+            "en": "Volcdramon",
+            "es": "Volcdramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-015"
+    },
+    {
+        "id": "BT4-019",
+        "name": {
+            "en": "VictoryGreymon",
+            "es": "VictoryGreymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT4-019"
+    },
+    {
+        "id": "ST1-03",
+        "name": {
+            "en": "Agumon",
+            "es": "Agumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-03"
+    },
+    {
+        "id": "ST1-07",
+        "name": {
+            "en": "Greymon",
+            "es": "Greymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-07"
+    },
+    {
+        "id": "ST1-10",
+        "name": {
+            "en": "Phoenixmon",
+            "es": "Phoenixmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-10"
+    },
+    {
+        "id": "ST1-12",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-12"
+    },
+    {
+        "id": "ST1-13",
+        "name": {
+            "en": "Shadow Wing",
+            "es": "Shadow Wing"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-01"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-13"
+    }
+]

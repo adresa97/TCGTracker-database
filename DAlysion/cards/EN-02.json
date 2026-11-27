@@ -1,0 +1,254 @@
+[
+    {
+        "id": "BT1-001",
+        "name": {
+            "en": "Yokomon",
+            "es": "Yokomon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-001"
+    },
+    {
+        "id": "BT1-012",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-012"
+    },
+    {
+        "id": "BT1-014",
+        "name": {
+            "en": "Kokatorimon",
+            "es": "Kokatorimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-014"
+    },
+    {
+        "id": "BT1-017",
+        "name": {
+            "en": "Birdramon",
+            "es": "Birdramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-017"
+    },
+    {
+        "id": "BT1-022",
+        "name": {
+            "en": "Garudamon",
+            "es": "Garudamon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-022"
+    },
+    {
+        "id": "BT1-085",
+        "name": {
+            "en": "Tai Kamiya",
+            "es": "Tai Kamiya"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-085"
+    },
+    {
+        "id": "BT1-094",
+        "name": {
+            "en": "Oblivion Bird",
+            "es": "Oblivion Bird"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT1-094"
+    },
+    {
+        "id": "BT2-010",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-010"
+    },
+    {
+        "id": "BT2-012",
+        "name": {
+            "en": "Birdramon",
+            "es": "Birdramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-012"
+    },
+    {
+        "id": "BT2-015",
+        "name": {
+            "en": "Garudamon",
+            "es": "Garudamon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-015"
+    },
+    {
+        "id": "BT2-019",
+        "name": {
+            "en": "Phoenixmon",
+            "es": "Phoenixmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-019"
+    },
+    {
+        "id": "BT2-084",
+        "name": {
+            "en": "Sora Takenouchi",
+            "es": "Sora Takenouchi"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "BT2-084"
+    },
+    {
+        "id": "P-002",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-002"
+    },
+    {
+        "id": "ST1-02",
+        "name": {
+            "en": "Biyomon",
+            "es": "Biyomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-02"
+    },
+    {
+        "id": "ST1-05",
+        "name": {
+            "en": "Birdramon",
+            "es": "Birdramon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-05"
+    },
+    {
+        "id": "ST1-08",
+        "name": {
+            "en": "Garudamon",
+            "es": "Garudamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-08"
+    },
+    {
+        "id": "ST1-10",
+        "name": {
+            "en": "Phoenixmon",
+            "es": "Phoenixmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-10"
+    },
+    {
+        "id": "ST1-13",
+        "name": {
+            "en": "Shadow Wing",
+            "es": "Shadow Wing"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-02"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "ST1-13"
+    }
+]

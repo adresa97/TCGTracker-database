@@ -25,7 +25,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100101-6db9abc5fa5019bf57fda5044bf6604aca4287e6dbe4a0ec657ea6a239a665b0.webp",
-        "firstPrint": "BD1-001-F"
+        "firstPrint": "BD1-001-F",
+        "extra": true
     },
     {
         "id": "BD1-002",
@@ -53,7 +54,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100201-4e93c3812149f3b11dbbb229be427f32f519b5ea4801b96521bb654894727be3.webp",
-        "firstPrint": "BD1-002-F"
+        "firstPrint": "BD1-002-F",
+        "extra": true
     },
     {
         "id": "BD1-002-A1",
@@ -95,7 +97,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100301-a77620aa37822d163148f8415c117b205c7193194951a7c86a60fe3949706a52.webp",
-        "firstPrint": "BD1-003-F"
+        "firstPrint": "BD1-003-F",
+        "extra": true
     },
     {
         "id": "BD1-004",
@@ -123,7 +126,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100401-5671b9bc1fe045254c809fc3290db64dd937a1661c335afab4d89736fbea3067.webp",
-        "firstPrint": "BD1-004-F"
+        "firstPrint": "BD1-004-F",
+        "extra": true
     },
     {
         "id": "BD1-005",
@@ -151,7 +155,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100501-036a10e16743ee59d05bc53e0fdae04167a45a27e56c500159b221cfa42d2335.webp",
-        "firstPrint": "BD1-005-F"
+        "firstPrint": "BD1-005-F",
+        "extra": true
     },
     {
         "id": "BD1-006",
@@ -179,7 +184,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100601-7021b71e101524b2309b0a5bee85a902e2ee5002f04c0efdfb6890f15d7f38b9.webp",
-        "firstPrint": "BD1-006-F"
+        "firstPrint": "BD1-006-F",
+        "extra": true
     },
     {
         "id": "BD1-006-A1",
@@ -221,7 +227,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100701-600a0f6a3ce5ef238674f568c3db6c1d535be6ea07513e0c79a020d8e5e1ad3e.webp",
-        "firstPrint": "BD1-007-F"
+        "firstPrint": "BD1-007-F",
+        "extra": true
     },
     {
         "id": "BD1-008",
@@ -249,7 +256,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100801-9a7d2ea0be21976b3105e21b18f13a2fdbb9309d85d25ff703095e9f9429d506.webp",
-        "firstPrint": "BD1-008-F"
+        "firstPrint": "BD1-008-F",
+        "extra": true
     },
     {
         "id": "BD1-009",
@@ -277,7 +285,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/15100901-f93fbe59c498a9425356ffebac9cd93af36dcc4b22946195c9aeaa181a2ccf23.webp",
-        "firstPrint": "BD1-009-F"
+        "firstPrint": "BD1-009-F",
+        "extra": true
     },
     {
         "id": "BD1-010",
@@ -305,7 +314,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/15101001-e3b4d2dbdd0390fccb46fe7a0fb0fb653ed556bf7292b73b8f466d1b0dce9cf4.webp",
-        "firstPrint": "BD1-010-F"
+        "firstPrint": "BD1-010-F",
+        "extra": true
     },
     {
         "id": "BT1-001",
@@ -333,7 +343,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500101-b5d3308ebcb31733d935c43732be3dea5259f2cb2ad6afd96ca66403ced9c4ad.webp",
-        "firstPrint": "BT1-001-F"
+        "firstPrint": "BT1-001-F",
+        "extra": true
     },
     {
         "id": "BT1-002",
@@ -361,7 +372,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500201-e911c6dbbffd766ca7e5a31a12352cb28156015c38d59a7f15d98467b1e349cf.webp",
-        "firstPrint": "BT1-002-F"
+        "firstPrint": "BT1-002-F",
+        "extra": true
     },
     {
         "id": "BT1-003-F",
@@ -375,35 +387,38 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500301-05648f3fc00e841f96fa510124af810ce3d6041c3e4ba20658d34e339abf6346.webp",
-        "firstPrint": "BT1-003-F"
+        "firstPrint": "BT1-003-F",
+        "extra": true
     },
     {
-        "id": "BT1-003-A1",
+        "id": "BT1-003-AF1",
         "name": {
             "en": "Upamon",
             "es": "Upamon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500302-abc013694033a057a87aa97e56fc0b557a3b0d66cc47c9658110e08a3b5d9bb0.webp",
-        "firstPrint": "BT1-003-A1"
+        "firstPrint": "BT1-003-AF1",
+        "extra": true
     },
     {
-        "id": "BT1-003-A2",
+        "id": "BT1-003-AF2",
         "name": {
             "en": "Upamon",
             "es": "Upamon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500303-dc1507e73226e9694004c77f0045e1d8db84228c65667cfc10682cb5ebaa1201.webp",
-        "firstPrint": "BT1-003-A2"
+        "firstPrint": "BT1-003-AF2",
+        "extra": true
     },
     {
         "id": "BT1-003",
@@ -445,7 +460,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500401-51b809bb8481ea50d1ca44e430e075e9b821864eb8596a1c39707eb47327a74c.webp",
-        "firstPrint": "BT1-004-F"
+        "firstPrint": "BT1-004-F",
+        "extra": true
     },
     {
         "id": "BT1-005",
@@ -473,7 +489,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500501-deafab9e251621ced5f54fd15d4e752ac912dfa67e509be2bce0e9313437d0bc.webp",
-        "firstPrint": "BT1-005-F"
+        "firstPrint": "BT1-005-F",
+        "extra": true
     },
     {
         "id": "BT1-006",
@@ -501,7 +518,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500601-748d555a4877cfde46d585d3042a64c62973497f0a498b71ca73832276100fe7.webp",
-        "firstPrint": "BT1-006-F"
+        "firstPrint": "BT1-006-F",
+        "extra": true
     },
     {
         "id": "BT1-007",
@@ -529,7 +547,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500701-572d9af03871f30508e453688e51b95b3516df275e73a8a895db7a6893fbdfb5.webp",
-        "firstPrint": "BT1-007-F"
+        "firstPrint": "BT1-007-F",
+        "extra": true
     },
     {
         "id": "BT1-008",
@@ -557,7 +576,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500801-295d5d1014484f570077c4850f1a88374d9341e8b9b2559741346882b9a102bc.webp",
-        "firstPrint": "BT1-008-F"
+        "firstPrint": "BT1-008-F",
+        "extra": true
     },
     {
         "id": "BT1-009",
@@ -585,7 +605,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11500901-5b09ef1e281bd5cd56eeb03efb2657ad3ba8741237c8628b02fd49d29c26345b.webp",
-        "firstPrint": "BT1-009-F"
+        "firstPrint": "BT1-009-F",
+        "extra": true
     },
     {
         "id": "BT1-010",
@@ -613,7 +634,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501001-f1152756096693363d9f9915215e69938b7a5760f8b5dc11f4aad57fca554f6c.webp",
-        "firstPrint": "BT1-010-F"
+        "firstPrint": "BT1-010-F",
+        "extra": true
     },
     {
         "id": "BT1-010-A1",
@@ -630,32 +652,34 @@
         "firstPrint": "BT1-010-A1"
     },
     {
-        "id": "BT1-010-A2",
+        "id": "BT1-010-AF1",
         "name": {
             "en": "Agumon",
             "es": "Agumon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501002-5df27a9d0fe899e810edb91b425f61051c8d620a14a55921f8dbb3de9db65d0e.webp",
-        "firstPrint": "BT1-010-A2"
+        "firstPrint": "BT1-010-AF1",
+        "extra": true
     },
     {
-        "id": "BT1-010-A3",
+        "id": "BT1-010-AF2",
         "name": {
             "en": "Agumon",
             "es": "Agumon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501003-5fdf5b45c5e282e777806ea24511ea25fb70d8fc35c868d34f2439bddbd4be3e.webp",
-        "firstPrint": "BT1-010-A3"
+        "firstPrint": "BT1-010-AF2",
+        "extra": true
     },
     {
         "id": "BT1-011",
@@ -683,7 +707,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501101-92696738f2710ed7161041b84d5341f2085c163c9d3e6d197d8c39f6055944f4.webp",
-        "firstPrint": "BT1-011-F"
+        "firstPrint": "BT1-011-F",
+        "extra": true
     },
     {
         "id": "BT1-012",
@@ -711,7 +736,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501201-6a4b690a5397a547c7b05a8beb5223c5f05db9873ce5b64adb4ee729a2d7b2c4.webp",
-        "firstPrint": "BT1-012-F"
+        "firstPrint": "BT1-012-F",
+        "extra": true
     },
     {
         "id": "BT1-013",
@@ -739,7 +765,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501301-0700704ceac79aedf3d60101137d59737a19ac3f964a0eab839a53d728411fa4.webp",
-        "firstPrint": "BT1-013-F"
+        "firstPrint": "BT1-013-F",
+        "extra": true
     },
     {
         "id": "BT1-014",
@@ -767,7 +794,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501401-ec67210d34821efde0b27ca6b687dd988d1ed52125017bdd428b4bda5ab6c9db.webp",
-        "firstPrint": "BT1-014-F"
+        "firstPrint": "BT1-014-F",
+        "extra": true
     },
     {
         "id": "BT1-015",
@@ -795,21 +823,23 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501501-992dc7cd2563865c471502b3a55ba7080db11f449befe58cb0a72b905cfcd318.webp",
-        "firstPrint": "BT1-015-F"
+        "firstPrint": "BT1-015-F",
+        "extra": true
     },
     {
-        "id": "BT1-015-A1",
+        "id": "BT1-015-AF1",
         "name": {
             "en": "Greymon",
             "es": "Greymon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501502-7779e2b21e6af399da09a5c1b77a029c17b829caafe975096858cf6ca1a00058.webp",
-        "firstPrint": "BT1-015-A1"
+        "firstPrint": "BT1-015-AF1",
+        "extra": true
     },
     {
         "id": "BT1-016",
@@ -837,7 +867,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501601-75df125ca9eaa5f37dc92a42415a01aa77939b17a653d78e06c5447a7cc7f8f7.webp",
-        "firstPrint": "BT1-016-F"
+        "firstPrint": "BT1-016-F",
+        "extra": true
     },
     {
         "id": "BT1-017",
@@ -865,7 +896,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501701-484a94459ea36c4542644f8e3bac81e9439d93b0266179e97eecf994e6c8ac08.webp",
-        "firstPrint": "BT1-017-F"
+        "firstPrint": "BT1-017-F",
+        "extra": true
     },
     {
         "id": "BT1-018",
@@ -893,7 +925,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501801-40fd4028a769fe69c5b403ff89eb2e0990c3360dce8ded91b6d8158b30b17e99.webp",
-        "firstPrint": "BT1-018-F"
+        "firstPrint": "BT1-018-F",
+        "extra": true
     },
     {
         "id": "BT1-019",
@@ -921,7 +954,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501901-bf2315829b98553c097a1afa6dc5f52e398032e9c91930a1c3dedfe169b04302.webp",
-        "firstPrint": "BT1-019-F"
+        "firstPrint": "BT1-019-F",
+        "extra": true
     },
     {
         "id": "BT1-020",
@@ -949,7 +983,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502001-f42cbbac8aaa712a86d8a96acbed7ca3807aeda62fb63c995b49e9dc08dd4b01.webp",
-        "firstPrint": "BT1-020-F"
+        "firstPrint": "BT1-020-F",
+        "extra": true
     },
     {
         "id": "BT1-021",
@@ -977,7 +1012,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502101-0fef5c069e27e27991200cefe17c1db75cc4aa6d2b8835273ec3fa227dada2e6.webp",
-        "firstPrint": "BT1-021-F"
+        "firstPrint": "BT1-021-F",
+        "extra": true
     },
     {
         "id": "BT1-022",
@@ -1005,7 +1041,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502201-ef082450511988ef44ce5b748b415c522c57595821bd926857301e64592c9c3c.webp",
-        "firstPrint": "BT1-022-F"
+        "firstPrint": "BT1-022-F",
+        "extra": true
     },
     {
         "id": "BT1-023",
@@ -1033,7 +1070,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502301-91a5042ea64a100f3582bb7bed5548b7bcdd5a3e59255a82d04f85bf84728372.webp",
-        "firstPrint": "BT1-023-F"
+        "firstPrint": "BT1-023-F",
+        "extra": true
     },
     {
         "id": "BT1-024",
@@ -1061,7 +1099,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502401-36e789d3edc65939789fcd98e56757531081e5954b32eb08aa1dd444e0df8c92.webp",
-        "firstPrint": "BT1-024-F"
+        "firstPrint": "BT1-024-F",
+        "extra": true
     },
     {
         "id": "BT1-025",
@@ -1089,7 +1128,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502501-73ff91139b36a0e0774fded1734634ba5757934fd66b24c0538489ab8bd8c785.webp",
-        "firstPrint": "BT1-025-F"
+        "firstPrint": "BT1-025-F",
+        "extra": true
     },
     {
         "id": "BT1-025-A1",
@@ -1131,7 +1171,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502601-ca37581c803bceebd551b69aa79ab9d84f9161e7c8667c68e70aac58557d673b.webp",
-        "firstPrint": "BT1-026-F"
+        "firstPrint": "BT1-026-F",
+        "extra": true
     },
     {
         "id": "BT1-027",
@@ -1159,7 +1200,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502701-d1a54c3856f410074d750de74e64578cb2ae7a017af8493843fc9b3afbbd7ae0.webp",
-        "firstPrint": "BT1-027-F"
+        "firstPrint": "BT1-027-F",
+        "extra": true
     },
     {
         "id": "BT1-028",
@@ -1187,7 +1229,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502801-6d872a087890fc7799e2c940b61c0110caa0877f4493b0c27f4d67a88345a6d0.webp",
-        "firstPrint": "BT1-028-F"
+        "firstPrint": "BT1-028-F",
+        "extra": true
     },
     {
         "id": "BT1-029",
@@ -1215,7 +1258,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502901-02a522aec2f94bc559a095b8283196e290b2e96b2a4f073deb96d6587f902928.webp",
-        "firstPrint": "BT1-029-F"
+        "firstPrint": "BT1-029-F",
+        "extra": true
     },
     {
         "id": "BT1-029-A1",
@@ -1232,46 +1276,49 @@
         "firstPrint": "BT1-029-A1"
     },
     {
-        "id": "BT1-029-A2",
+        "id": "BT1-029-AF1",
         "name": {
             "en": "Gabumon",
             "es": "Gabumon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502902-4d009b42ee154a3a4e8984fa69de9d551dc0e58c0a3696226f3e9012bfe3954e.webp",
-        "firstPrint": "BT1-029-A2"
+        "firstPrint": "BT1-029-AF1",
+        "extra": true
     },
     {
-        "id": "BT1-029-A3",
+        "id": "BT1-029-AF2",
         "name": {
             "en": "Gabumon",
             "es": "Gabumon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502903-f351ab8bc76bf5cee165c20dca4bf646e2844c819bf33874b2780ac991d8e989.webp",
-        "firstPrint": "BT1-029-A3"
+        "firstPrint": "BT1-029-AF2",
+        "extra": true
     },
     {
-        "id": "BT1-029-A4",
+        "id": "BT1-029-AF3",
         "name": {
             "en": "Gabumon",
             "es": "Gabumon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502904-80a05e639ec954fe16da987b45bf1e5d6518953b64bc74a93a7b5936ca7745fa.webp",
-        "firstPrint": "BT1-029-A4"
+        "firstPrint": "BT1-029-AF3",
+        "extra": true
     },
     {
         "id": "BT1-030",
@@ -1299,7 +1346,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503001-bfccbaeaf19092e5e04d26956c1f885c4c01f49d21f6f53b92d7d2bda3e27ef0.webp",
-        "firstPrint": "BT1-030-F"
+        "firstPrint": "BT1-030-F",
+        "extra": true
     },
     {
         "id": "BT1-031",
@@ -1327,7 +1375,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503101-3d4eaee7a3572c7fd693c8d6afe9eb7089acb8eba011f461cc535bef6df66aa4.webp",
-        "firstPrint": "BT1-031-F"
+        "firstPrint": "BT1-031-F",
+        "extra": true
     },
     {
         "id": "BT1-032",
@@ -1355,7 +1404,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503201-2166edd408e5349bc058ea96b31776a65e3ddc314d1e4eccd941580d053f1ec2.webp",
-        "firstPrint": "BT1-032-F"
+        "firstPrint": "BT1-032-F",
+        "extra": true
     },
     {
         "id": "BT1-033",
@@ -1383,7 +1433,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503301-af2aaef331cc201b551589782d00e8990f599e3fda999f14cabcabe2b65a67dd.webp",
-        "firstPrint": "BT1-033-F"
+        "firstPrint": "BT1-033-F",
+        "extra": true
     },
     {
         "id": "BT1-034",
@@ -1411,7 +1462,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503401-b1b5f808fffd64eff629caaf1e50073fc9120c14190bb7359b7ff369282ec96d.webp",
-        "firstPrint": "BT1-034-F"
+        "firstPrint": "BT1-034-F",
+        "extra": true
     },
     {
         "id": "BT1-035",
@@ -1439,21 +1491,23 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503501-d6543e56cb0bbaa9dd65ec0ce5fde6d57ac1cbde5796c81f05733362b69e2886.webp",
-        "firstPrint": "BT1-035-F"
+        "firstPrint": "BT1-035-F",
+        "extra": true
     },
     {
-        "id": "BT1-035-A1",
+        "id": "BT1-035-AF1",
         "name": {
             "en": "Leomon",
             "es": "Leomon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503502-8f5da898df0f763b4caa72eefc0ee92fea2f1b2fc553100c1b969e8ad7a5f1f4.webp",
-        "firstPrint": "BT1-035-A1"
+        "firstPrint": "BT1-035-AF1",
+        "extra": true
     },
     {
         "id": "BT1-036",
@@ -1481,7 +1535,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503601-0b46d50eb1dec3933b28cb721de3fdca067cdcd3826a51f35f0c216b78cbe708.webp",
-        "firstPrint": "BT1-036-F"
+        "firstPrint": "BT1-036-F",
+        "extra": true
     },
     {
         "id": "BT1-037",
@@ -1509,7 +1564,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503701-ba9f797490c8183ac8cd9083a0655c531cc13d93a0d8c683ff54c39492962868.webp",
-        "firstPrint": "BT1-037-F"
+        "firstPrint": "BT1-037-F",
+        "extra": true
     },
     {
         "id": "BT1-038",
@@ -1537,35 +1593,38 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503801-f7a1fab7e2083cf8cf0e30f3c8ec3ae127e087fd586745fb72aa7e9c4cefadd6.webp",
-        "firstPrint": "BT1-038-F"
+        "firstPrint": "BT1-038-F",
+        "extra": true
     },
     {
-        "id": "BT1-038-A1",
+        "id": "BT1-038-AF1",
         "name": {
             "en": "Monzaemon",
             "es": "Monzaemon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503802-e65bd0fbf06115fc1992603246ab33cfbe5b1f6c4f82a14cd0fadf16c7f5ea76.webp",
-        "firstPrint": "BT1-038-A1"
+        "firstPrint": "BT1-038-AF1",
+        "extra": true
     },
     {
-        "id": "BT1-038-A2",
+        "id": "BT1-038-AF2",
         "name": {
             "en": "Monzaemon",
             "es": "Monzaemon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503803-9e01e9c3a6ac05d5fe5d8ec9c501dfc9048a36d5b78ff50b288b863973021f3e.webp",
-        "firstPrint": "BT1-038-A2"
+        "firstPrint": "BT1-038-AF2",
+        "extra": true
     },
     {
         "id": "BT1-039",
@@ -1593,7 +1652,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503901-f8c4f925002ac6b6c6cfaecbbff906eef29ba8ce494b9573627e287be574107e.webp",
-        "firstPrint": "BT1-039-F"
+        "firstPrint": "BT1-039-F",
+        "extra": true
     },
     {
         "id": "BT1-040",
@@ -1621,7 +1681,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504001-ccca889853f8416b30377f31370d5ac914908a1283507587bef604871b847cbc.webp",
-        "firstPrint": "BT1-040-F"
+        "firstPrint": "BT1-040-F",
+        "extra": true
     },
     {
         "id": "BT1-041",
@@ -1649,7 +1710,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504101-03a94a9bbd5bba8917416b595116a923ee7c819972db2ec5337782b5994921c2.webp",
-        "firstPrint": "BT1-041-F"
+        "firstPrint": "BT1-041-F",
+        "extra": true
     },
     {
         "id": "BT1-042",
@@ -1677,7 +1739,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504201-79926291583acfaa2d0ba474ea48db718f2e1146f432c6276304b46d511ec753.webp",
-        "firstPrint": "BT1-042-F"
+        "firstPrint": "BT1-042-F",
+        "extra": true
     },
     {
         "id": "BT1-043",
@@ -1705,7 +1768,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504301-dec33df4d0adf36e508e2ade3c77c3ad2793b2d3fd829e466c14cafc3279999b.webp",
-        "firstPrint": "BT1-043-F"
+        "firstPrint": "BT1-043-F",
+        "extra": true
     },
     {
         "id": "BT1-044",
@@ -1733,7 +1797,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504401-fc8c5942ae043a98f4c27bb6bf851f06091f78560f39155a19a5ee731c0dcfb1.webp",
-        "firstPrint": "BT1-044-F"
+        "firstPrint": "BT1-044-F",
+        "extra": true
     },
     {
         "id": "BT1-044-A1",
@@ -1775,21 +1840,23 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504501-b3f96efd65a45bce3a1f104fa1735df2454a71725c5dea4830d659268eaf22cf.webp",
-        "firstPrint": "BT1-045-F"
+        "firstPrint": "BT1-045-F",
+        "extra": true
     },
     {
-        "id": "BT1-045-A1",
+        "id": "BT1-045-AF1",
         "name": {
             "en": "Tsukaimon",
             "es": "Tsukaimon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504502-567b48ed0b7f2a101ff95d45ecc5728743e8811a0c17c9b4cf720bb23bd00acf.webp",
-        "firstPrint": "BT1-045-A1"
+        "firstPrint": "BT1-045-AF1",
+        "extra": true
     },
     {
         "id": "BT1-046",
@@ -1817,7 +1884,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504601-752ff37a90375d7b330b0d194f7d104741d5bb6ca3d745279fd53b22b85ddc52.webp",
-        "firstPrint": "BT1-046-F"
+        "firstPrint": "BT1-046-F",
+        "extra": true
     },
     {
         "id": "BT1-047",
@@ -1845,7 +1913,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504701-2a711e068630e131d5f2973553040927a112bf963dadb42b474b0200338c345c.webp",
-        "firstPrint": "BT1-047-F"
+        "firstPrint": "BT1-047-F",
+        "extra": true
     },
     {
         "id": "BT1-048",
@@ -1873,21 +1942,23 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504801-a63940b8c568b388ac133f7f1bc5e76c092d931982a3cdcc73f87135a1998b5c.webp",
-        "firstPrint": "BT1-048-F"
+        "firstPrint": "BT1-048-F",
+        "extra": true
     },
     {
-        "id": "BT1-048-A1",
+        "id": "BT1-048-AF1",
         "name": {
             "en": "Patamon",
             "es": "Patamon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504802-b79b95ef226393e0772b594153c9a287a49bee16068a5a820dd1578027979630.webp",
-        "firstPrint": "BT1-048-A1"
+        "firstPrint": "BT1-048-AF1",
+        "extra": true
     },
     {
         "id": "BT1-049",
@@ -1915,7 +1986,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11504901-148faef9d20f621a061b3014097ce29343c58dbfbe0d2328d2dc71720ee01bcc.webp",
-        "firstPrint": "BT1-049-F"
+        "firstPrint": "BT1-049-F",
+        "extra": true
     },
     {
         "id": "BT1-050",
@@ -1943,7 +2015,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505001-27ba2240bcac508207051ef9cbffa75d21ba782e99d5efb69ea798fcf1b7fa91.webp",
-        "firstPrint": "BT1-050-F"
+        "firstPrint": "BT1-050-F",
+        "extra": true
     },
     {
         "id": "BT1-051",
@@ -1971,7 +2044,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505101-c948f4de0f8829a326c45349c7c737f6c05bd12a72b79dcd1edd82b1ddd34058.webp",
-        "firstPrint": "BT1-051-F"
+        "firstPrint": "BT1-051-F",
+        "extra": true
     },
     {
         "id": "BT1-052",
@@ -1999,7 +2073,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505201-8963db786823bed2d38ffca3ff85f1a4b3923c09ea6010681c2442f8ada79b86.webp",
-        "firstPrint": "BT1-052-F"
+        "firstPrint": "BT1-052-F",
+        "extra": true
     },
     {
         "id": "BT1-053",
@@ -2027,7 +2102,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505301-d3d794f7028786add38e1050c24ee04c9ac4410d4d90081a9d1c2a714bc85eb9.webp",
-        "firstPrint": "BT1-053-F"
+        "firstPrint": "BT1-053-F",
+        "extra": true
     },
     {
         "id": "BT1-054",
@@ -2055,7 +2131,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505401-2b52a92054d1aea3f16d2dad36652ba4474f3800c7214022674005c9313a0e42.webp",
-        "firstPrint": "BT1-054-F"
+        "firstPrint": "BT1-054-F",
+        "extra": true
     },
     {
         "id": "BT1-055",
@@ -2083,7 +2160,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505501-ae767cd0b735e8d3d9bbc10f1a2d154198a7a787f6891b24b174bf90487c284c.webp",
-        "firstPrint": "BT1-055-F"
+        "firstPrint": "BT1-055-F",
+        "extra": true
     },
     {
         "id": "BT1-056",
@@ -2111,7 +2189,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505601-d9af8f455953f80ec344e6042eca012ee47c7439f628834bf382f3c9e8d322cd.webp",
-        "firstPrint": "BT1-056-F"
+        "firstPrint": "BT1-056-F",
+        "extra": true
     },
     {
         "id": "BT1-057",
@@ -2139,21 +2218,23 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505701-756e4778d5c288a77a9bf3f44deb766aafa58eeb344256ea124528f5c3227cf7.webp",
-        "firstPrint": "BT1-057-F"
+        "firstPrint": "BT1-057-F",
+        "extra": true
     },
     {
-        "id": "BT1-057-A1",
+        "id": "BT1-057-AF1",
         "name": {
             "en": "Sirenmon",
             "es": "Sirenmon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505702-4cc5ba6a4596e4fadcc0cd4d80ffdf4ceffe67d567eb05529510655fc01cd5a9.webp",
-        "firstPrint": "BT1-057-A1"
+        "firstPrint": "BT1-057-AF1",
+        "extra": true
     },
     {
         "id": "BT1-058",
@@ -2181,7 +2262,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505801-ee089b20a48f65bc4ded41f49b6825f96aeab2bf2c4273a7d1c2557ad3ccc43c.webp",
-        "firstPrint": "BT1-058-F"
+        "firstPrint": "BT1-058-F",
+        "extra": true
     },
     {
         "id": "BT1-059",
@@ -2209,7 +2291,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11505901-d48d464bb0001a263ec04646d9fe5d16604452ea0a7ef98de4c8da88c0fb64ae.webp",
-        "firstPrint": "BT1-059-F"
+        "firstPrint": "BT1-059-F",
+        "extra": true
     },
     {
         "id": "BT1-060",
@@ -2237,7 +2320,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506001-48a79ae428a9a385b8f32253ca5c855da9c67750d2a2e50dd2dcd5914bebdefd.webp",
-        "firstPrint": "BT1-060-F"
+        "firstPrint": "BT1-060-F",
+        "extra": true
     },
     {
         "id": "BT1-060-A1",
@@ -2279,7 +2363,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506101-dec8af55c62ad7d3885118d26e8d80053c62475a78746c9265e5323f98949926.webp",
-        "firstPrint": "BT1-061-F"
+        "firstPrint": "BT1-061-F",
+        "extra": true
     },
     {
         "id": "BT1-062",
@@ -2307,21 +2392,23 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506201-b71ae6da98ea07a96f5cf08b834c303e0e0e79f2d4ad0bc3497331ca9359f3ce.webp",
-        "firstPrint": "BT1-062-F"
+        "firstPrint": "BT1-062-F",
+        "extra": true
     },
     {
-        "id": "BT1-062-A1",
+        "id": "BT1-062-AF1",
         "name": {
             "en": "SlashAngemon",
             "es": "SlashAngemon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506202-f887ca77cbaa0a5a14d406056c7c8892a90b3709ef5af58cc78a6029cd3e90a3.webp",
-        "firstPrint": "BT1-062-A1"
+        "firstPrint": "BT1-062-AF1",
+        "extra": true
     },
     {
         "id": "BT1-063",
@@ -2349,21 +2436,23 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506301-f0b4d109802d8d2abf17e4e772cc961d7b6c61f3ada6289efa510eab39b6b05f.webp",
-        "firstPrint": "BT1-063-F"
+        "firstPrint": "BT1-063-F",
+        "extra": true
     },
     {
-        "id": "BT1-063-A1",
+        "id": "BT1-063-AF1",
         "name": {
             "en": "Seraphimon",
             "es": "Seraphimon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "SUPER_RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506302-4632b54fe5726c16a08360edabdd4249a8bf77932e91cad1db7a054462284edc.webp",
-        "firstPrint": "BT1-063-A1"
+        "firstPrint": "BT1-063-AF1",
+        "extra": true
     },
     {
         "id": "BT1-064",
@@ -2391,21 +2480,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506401-d53ddeb5003ee728eaeba05f161f1652459b45e706945be43924efc4d33b173b.webp",
-        "firstPrint": "BT1-064-F"
+        "firstPrint": "BT1-064-F",
+        "extra": true
     },
     {
-        "id": "BT1-064-A1",
+        "id": "BT1-064-AF1",
         "name": {
             "en": "Goblimon",
             "es": "Goblimon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506402-e7d0c4796aa0f70d6e7594d1e2e155b662082f2bbe150765915b4deb2d85f601.webp",
-        "firstPrint": "BT1-064-A1"
+        "firstPrint": "BT1-064-AF1",
+        "extra": true
     },
     {
         "id": "BT1-065",
@@ -2433,7 +2524,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506501-a85b5bf7653710bca4e5f3cefdae1c7d64ac71971dd541becd16889af31150aa.webp",
-        "firstPrint": "BT1-065-F"
+        "firstPrint": "BT1-065-F",
+        "extra": true
     },
     {
         "id": "BT1-066",
@@ -2461,21 +2553,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506601-f712d024b3db2f1cf0c487432c90de105ba4230103233b2908e227d56b5b30f9.webp",
-        "firstPrint": "BT1-066-F"
+        "firstPrint": "BT1-066-F",
+        "extra": true
     },
     {
-        "id": "BT1-066-A1",
+        "id": "BT1-066-AF1",
         "name": {
             "en": "Tentomon",
             "es": "Tentomon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506602-50180365da53acf221ced6e7b02b69e90cbb4c775fb7e6a9328f70adbf9997f1.webp",
-        "firstPrint": "BT1-066-A1"
+        "firstPrint": "BT1-066-AF1",
+        "extra": true
     },
     {
         "id": "BT1-067",
@@ -2503,21 +2597,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506701-e69bbe18c789350d5e68f660d806795dfa680d6aa6754ad082284c9d26806781.webp",
-        "firstPrint": "BT1-067-F"
+        "firstPrint": "BT1-067-F",
+        "extra": true
     },
     {
-        "id": "BT1-067-A1",
+        "id": "BT1-067-AF1",
         "name": {
             "en": "Palmon",
             "es": "Palmon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506702-038179e80afee18f162539273ca24f93d2f753ff96665fd2cb7b67f8cf4eb995.webp",
-        "firstPrint": "BT1-067-A1"
+        "firstPrint": "BT1-067-AF1",
+        "extra": true
     },
     {
         "id": "BT1-068",
@@ -2545,7 +2641,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506801-a8b5cc104eb21372c9ec0f3ead04a59b0c9cb453f8e0f4f1821a048126c36586.webp",
-        "firstPrint": "BT1-068-F"
+        "firstPrint": "BT1-068-F",
+        "extra": true
     },
     {
         "id": "BT1-069",
@@ -2573,7 +2670,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11506901-f72713eb18332dee3e8bfc9ade19a3e83ba215613131c3befcf3cebeaf4ff11e.webp",
-        "firstPrint": "BT1-069-F"
+        "firstPrint": "BT1-069-F",
+        "extra": true
     },
     {
         "id": "BT1-070",
@@ -2601,7 +2699,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507001-c4ff9bc88c26380c755ce87cfd218e839402632b585bbf0f983a15e989c64178.webp",
-        "firstPrint": "BT1-070-F"
+        "firstPrint": "BT1-070-F",
+        "extra": true
     },
     {
         "id": "BT1-071",
@@ -2629,7 +2728,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507101-3330b8cf1ff3a6e208c3285f8ce021a1765195ff1df5d0a584d01b9b5c2ac978.webp",
-        "firstPrint": "BT1-071-F"
+        "firstPrint": "BT1-071-F",
+        "extra": true
     },
     {
         "id": "BT1-072",
@@ -2657,21 +2757,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507201-612e213fa0d77b21258ab8c02900cdf3842e25734d010da0bf7e8e63327351c7.webp",
-        "firstPrint": "BT1-072-F"
+        "firstPrint": "BT1-072-F",
+        "extra": true
     },
     {
-        "id": "BT1-072-A1",
+        "id": "BT1-072-AF1",
         "name": {
             "en": "Woodmon",
             "es": "Woodmon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507202-24c4bd2fa9a648617079a51c59a2d300bd490e026e9c109ce2027beb1d53982b.webp",
-        "firstPrint": "BT1-072-A1"
+        "firstPrint": "BT1-072-AF1",
+        "extra": true
     },
     {
         "id": "BT1-073",
@@ -2699,21 +2801,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507301-772729cc53385b8f1873c9a8cbca5a7cc60902ad8dba51b2df6bffef805a8fbb.webp",
-        "firstPrint": "BT1-073-F"
+        "firstPrint": "BT1-073-F",
+        "extra": true
     },
     {
-        "id": "BT1-073-A1",
+        "id": "BT1-073-AF1",
         "name": {
             "en": "Kabuterimon",
             "es": "Kabuterimon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507302-3db120a7947c1aba92838db662f26cc3a9f190478d6f131b7bee5b770f855a27.webp",
-        "firstPrint": "BT1-073-A1"
+        "firstPrint": "BT1-073-AF1",
+        "extra": true
     },
     {
         "id": "BT1-074",
@@ -2741,21 +2845,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507401-9ab7fb8d9071f2214d1c1d0eba09b97f58f109d7b69ab252b81d5052265ea77a.webp",
-        "firstPrint": "BT1-074-F"
+        "firstPrint": "BT1-074-F",
+        "extra": true
     },
     {
-        "id": "BT1-074-A1",
+        "id": "BT1-074-AF1",
         "name": {
             "en": "Togemon",
             "es": "Togemon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507402-5f530676eda8586abdde86fdf41a6ffdead38f6b216c0113ce1bdf33a01190a3.webp",
-        "firstPrint": "BT1-074-A1"
+        "firstPrint": "BT1-074-AF1",
+        "extra": true
     },
     {
         "id": "BT1-075",
@@ -2783,7 +2889,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507501-7610a2cbb99c48cdd53929561afb276a6f7b9cac4b9eccffd1cf2dec546bbe9e.webp",
-        "firstPrint": "BT1-075-F"
+        "firstPrint": "BT1-075-F",
+        "extra": true
     },
     {
         "id": "BT1-076",
@@ -2811,35 +2918,38 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507601-8717986e0d254c1053ee44bd2ba685d40329300d53e1ea3156ff0fb7c6b560fe.webp",
-        "firstPrint": "BT1-076-F"
+        "firstPrint": "BT1-076-F",
+        "extra": true
     },
     {
-        "id": "BT1-076-A1",
+        "id": "BT1-076-AF1",
         "name": {
             "en": "MegaKabuterimon",
             "es": "MegaKabuterimon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507602-286de51e8e6275a6d57b09c6cee2726e62b39ee91eae600e99ebf6fa828037d8.webp",
-        "firstPrint": "BT1-076-A1"
+        "firstPrint": "BT1-076-AF1",
+        "extra": true
     },
     {
-        "id": "BT1-076-A2",
+        "id": "BT1-076-AF2",
         "name": {
             "en": "MegaKabuterimon",
             "es": "MegaKabuterimon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507603-21b1c6c19044db01d722de4fffb46161b41a36236cf1daf3c33cf7c325078a9e.webp",
-        "firstPrint": "BT1-076-A2"
+        "firstPrint": "BT1-076-AF2",
+        "extra": true
     },
     {
         "id": "BT1-077",
@@ -2867,21 +2977,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507701-bd4c64e5828365897e2db7d0ea5e0f4dd278cc513533134f5aa2c8cb26aee25f.webp",
-        "firstPrint": "BT1-077-F"
+        "firstPrint": "BT1-077-F",
+        "extra": true
     },
     {
-        "id": "BT1-077-A1",
+        "id": "BT1-077-AF1",
         "name": {
             "en": "Okuwamon",
             "es": "Okuwamon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507702-af54775878c9ec6bf01589ba431283595f11a2235798c83fd574617940c365b4.webp",
-        "firstPrint": "BT1-077-A1"
+        "firstPrint": "BT1-077-AF1",
+        "extra": true
     },
     {
         "id": "BT1-078",
@@ -2909,21 +3021,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507801-c258474a3d0a08eb0e09282935bf6be3b360a109078f73b380685f68d5205874.webp",
-        "firstPrint": "BT1-078-F"
+        "firstPrint": "BT1-078-F",
+        "extra": true
     },
     {
-        "id": "BT1-078-A1",
+        "id": "BT1-078-AF1",
         "name": {
             "en": "Jagamon",
             "es": "Jagamon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "UNCOMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507802-9f2d1b07b6614f6e281e5fc2fa898159587246aa27f428026fddf5e263f59397.webp",
-        "firstPrint": "BT1-078-A1"
+        "firstPrint": "BT1-078-AF1",
+        "extra": true
     },
     {
         "id": "BT1-079",
@@ -2951,21 +3065,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507901-d15ce701406d75d3adf39e32bab2763b5ed960bed7bfd6e12fb5cd79be50db48.webp",
-        "firstPrint": "BT1-079-F"
+        "firstPrint": "BT1-079-F",
+        "extra": true
     },
     {
-        "id": "BT1-079-A1",
+        "id": "BT1-079-AF1",
         "name": {
             "en": "Lillymon",
             "es": "Lillymon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11507902-f3a6664eeb571c1a6d2520392389be287f5e963b5018dac168b82b898ebccbf0.webp",
-        "firstPrint": "BT1-079-A1"
+        "firstPrint": "BT1-079-AF1",
+        "extra": true
     },
     {
         "id": "BT1-080",
@@ -2993,7 +3109,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508001-28ba5ce5cf327c97f7d9487183e01409685e8100664c54f9823d3e3805524763.webp",
-        "firstPrint": "BT1-080-F"
+        "firstPrint": "BT1-080-F",
+        "extra": true
     },
     {
         "id": "BT1-081",
@@ -3021,7 +3138,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508101-dd100f0433e9e43a084e2663ea63cdad1495a288ff9b44aec05c910edf64eaa1.webp",
-        "firstPrint": "BT1-081-F"
+        "firstPrint": "BT1-081-F",
+        "extra": true
     },
     {
         "id": "BT1-082",
@@ -3049,7 +3167,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508201-bb36bcd69ad3efa09eacf8962082bfaef65793714b793a0cf476ff9b96707ca5.webp",
-        "firstPrint": "BT1-082-F"
+        "firstPrint": "BT1-082-F",
+        "extra": true
     },
     {
         "id": "BT1-082-A1",
@@ -3091,7 +3210,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508301-8f3b12aac98cdd9528aba9a771ec05e9f06c0c9669b3251cbf4158c6ecc758c1.webp",
-        "firstPrint": "BT1-083-F"
+        "firstPrint": "BT1-083-F",
+        "extra": true
     },
     {
         "id": "BT1-083-A1",
@@ -3133,7 +3253,8 @@
         ],
         "type": "WHITE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508401-c94f42057ee61c7c1089093a9cb5b1f522810f4cd7a756ab4fa102a20fca142b.webp",
-        "firstPrint": "BT1-084-F"
+        "firstPrint": "BT1-084-F",
+        "extra": true
     },
     {
         "id": "BT1-084-A1",
@@ -3175,35 +3296,38 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508501-83f13d596a02c5493ed7ef744ff9aa0b945a6b780f1d57fea97ade24c6e6ad97.webp",
-        "firstPrint": "BT1-085-F"
+        "firstPrint": "BT1-085-F",
+        "extra": true
     },
     {
-        "id": "BT1-085-A1",
+        "id": "BT1-085-AF1",
         "name": {
             "en": "Tai Kamiya",
             "es": "Tai Kamiya"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/181085-b20219d99c9452533cfc9f7d28a6b02a2d7f670aa39ebf585f8d1d5ff296c071.webp",
-        "firstPrint": "BT1-085-A1"
+        "firstPrint": "BT1-085-AF1",
+        "extra": true
     },
     {
-        "id": "BT1-085-A2",
+        "id": "BT1-085-AF2",
         "name": {
             "en": "Tai Kamiya",
             "es": "Tai Kamiya"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508502-f2e346ed4f4c96c971a4211600f19d9df87710e881df8a5887833871c690e918.webp",
-        "firstPrint": "BT1-085-A2"
+        "firstPrint": "BT1-085-AF2",
+        "extra": true
     },
     {
         "id": "BT1-086",
@@ -3231,21 +3355,23 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508601-52939a89e3eaa922acf6da4165c9edcd34f1149207f68e7f5262abae7891e237.webp",
-        "firstPrint": "BT1-086-F"
+        "firstPrint": "BT1-086-F",
+        "extra": true
     },
     {
-        "id": "BT1-086-A1",
+        "id": "BT1-086-AF1",
         "name": {
             "en": "Matt Ishida",
             "es": "Matt Ishida"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/181086-cb4a73d91a5ceaab0ca0cc50fb760d3af179a2d76813ceb4b8e9e32d8ebc4342.webp",
-        "firstPrint": "BT1-086-A1"
+        "firstPrint": "BT1-086-AF1",
+        "extra": true
     },
     {
         "id": "BT1-087",
@@ -3273,21 +3399,23 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508701-ef8c47c2445bdb1be1ca5443dea24cd366b427ef72030dc8ae4dd0ae2c5c2135.webp",
-        "firstPrint": "BT1-087-F"
+        "firstPrint": "BT1-087-F",
+        "extra": true
     },
     {
-        "id": "BT1-087-A1",
+        "id": "BT1-087-AF1",
         "name": {
             "en": "T.K. Takaishi",
             "es": "T.K. Takaishi"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/181087-6a2f4d58024bd8b866f03d270aa551c44ed527fcee00cdf9def366002c9f5648.webp",
-        "firstPrint": "BT1-087-A1"
+        "firstPrint": "BT1-087-AF1",
+        "extra": true
     },
     {
         "id": "BT1-088",
@@ -3315,21 +3443,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508801-0f647d26c7c017c2647d7ab7e511892c85ffdcad7431b6262fbea092f11b3d1b.webp",
-        "firstPrint": "BT1-088-F"
+        "firstPrint": "BT1-088-F",
+        "extra": true
     },
     {
-        "id": "BT1-088-A1",
+        "id": "BT1-088-AF1",
         "name": {
             "en": "Izzy Izumi",
             "es": "Izzy Izumi"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/181088-883e4d1e03f217b4c7bb3e10d851ec5dbc35e1a3adde32f0f97e30ba7dfbf0eb.webp",
-        "firstPrint": "BT1-088-A1"
+        "firstPrint": "BT1-088-AF1",
+        "extra": true
     },
     {
         "id": "BT1-089",
@@ -3357,21 +3487,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11508901-7f84264fe5430f7f56b2ec7779c86feb405f6cc49c51ec69500c7701dbd46313.webp",
-        "firstPrint": "BT1-089-F"
+        "firstPrint": "BT1-089-F",
+        "extra": true
     },
     {
-        "id": "BT1-089-A1",
+        "id": "BT1-089-AF1",
         "name": {
             "en": "Mimi Tachikawa",
             "es": "Mimi Tachikawa"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/181089-42fc9a37388f3c254358ace34285509fd6061797d45524cea023ec2722233a89.webp",
-        "firstPrint": "BT1-089-A1"
+        "firstPrint": "BT1-089-AF1",
+        "extra": true
     },
     {
         "id": "BT1-090",
@@ -3399,7 +3531,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509001-97a129bbac7866ca28280b54172909d63040dcfef0b6f95db87818e2cd447a32.webp",
-        "firstPrint": "BT1-090-F"
+        "firstPrint": "BT1-090-F",
+        "extra": true
     },
     {
         "id": "BT1-091",
@@ -3427,7 +3560,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509101-a1f3d9795d07c78a4c42e0b81cc2ab4ceec84078863b470255321ab09954862f.webp",
-        "firstPrint": "BT1-091-F"
+        "firstPrint": "BT1-091-F",
+        "extra": true
     },
     {
         "id": "BT1-092",
@@ -3455,7 +3589,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509201-20c74623ca54f218ab5b97fd71a068e0153e1a62c18edfc94f1ac714f172c284.webp",
-        "firstPrint": "BT1-092-F"
+        "firstPrint": "BT1-092-F",
+        "extra": true
     },
     {
         "id": "BT1-093",
@@ -3483,7 +3618,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509301-9f30d02543f432965b0ceec5b2e4dd5581302cd583beeabacc658d21a640eede.webp",
-        "firstPrint": "BT1-093-F"
+        "firstPrint": "BT1-093-F",
+        "extra": true
     },
     {
         "id": "BT1-094",
@@ -3511,7 +3647,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509401-38730faeea13da7c8e31705230bd7c704cd8d5ce6b7893bd19288eaebf597170.webp",
-        "firstPrint": "BT1-094-F"
+        "firstPrint": "BT1-094-F",
+        "extra": true
     },
     {
         "id": "BT1-095",
@@ -3539,7 +3676,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509501-2e442dedf0065abc832bdcf68b3aee3e0f551adf5b06b1601f05ecb941a4ef69.webp",
-        "firstPrint": "BT1-095-F"
+        "firstPrint": "BT1-095-F",
+        "extra": true
     },
     {
         "id": "BT1-095-A1",
@@ -3581,7 +3719,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509601-1a65454d212f96788427faf4afe1eb73fd8318994972fd1bb96d517ac1d30d0b.webp",
-        "firstPrint": "BT1-096-F"
+        "firstPrint": "BT1-096-F",
+        "extra": true
     },
     {
         "id": "BT1-097",
@@ -3609,7 +3748,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509701-099cdd9bb7b68bd9967614362c968d0a63d5006b0b296359981e39757c90a71e.webp",
-        "firstPrint": "BT1-097-F"
+        "firstPrint": "BT1-097-F",
+        "extra": true
     },
     {
         "id": "BT1-098",
@@ -3637,7 +3777,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509801-c6603d3eb0ae24b88d1803a05d41b9ace700718d5e687eaf41ad25c2856dae8c.webp",
-        "firstPrint": "BT1-098-F"
+        "firstPrint": "BT1-098-F",
+        "extra": true
     },
     {
         "id": "BT1-099",
@@ -3665,7 +3806,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11509901-9813f677d5fe8105840e24ead96c5d5ce766cd5bf710e88e6c79377affb407cf.webp",
-        "firstPrint": "BT1-099-F"
+        "firstPrint": "BT1-099-F",
+        "extra": true
     },
     {
         "id": "BT1-100",
@@ -3693,7 +3835,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510001-a97eccd03f16d0594fb082501d6f8470967e41ddaab3f65a1b7b49c06e0f11d5.webp",
-        "firstPrint": "BT1-100-F"
+        "firstPrint": "BT1-100-F",
+        "extra": true
     },
     {
         "id": "BT1-101",
@@ -3721,7 +3864,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510101-0cbf55c2765d55ff401a8817aa4f8f36760e5470765f9e1edd034a269f240438.webp",
-        "firstPrint": "BT1-101-F"
+        "firstPrint": "BT1-101-F",
+        "extra": true
     },
     {
         "id": "BT1-101-A1",
@@ -3763,7 +3907,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510201-5e27d7e8fcc466bb8838dc6bed15932e3e9e5567d1a3fac16916c16c94bf5a48.webp",
-        "firstPrint": "BT1-102-F"
+        "firstPrint": "BT1-102-F",
+        "extra": true
     },
     {
         "id": "BT1-103",
@@ -3791,7 +3936,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510301-a4b7329bae2a571dbc3dd897d59bc137c236027ba43bdce3dc08b2c4114eead5.webp",
-        "firstPrint": "BT1-103-F"
+        "firstPrint": "BT1-103-F",
+        "extra": true
     },
     {
         "id": "BT1-104",
@@ -3819,7 +3965,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510401-b8dd50ca1ad54436a37f10bddc4eb72ac693096bd224597a8a48ed1e68e7a4f1.webp",
-        "firstPrint": "BT1-104-F"
+        "firstPrint": "BT1-104-F",
+        "extra": true
     },
     {
         "id": "BT1-105",
@@ -3847,7 +3994,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510501-39b1c8e873ef660b2baa4a0ecb00900ec332e28c5aa02fd363b2ad481af0c7f9.webp",
-        "firstPrint": "BT1-105-F"
+        "firstPrint": "BT1-105-F",
+        "extra": true
     },
     {
         "id": "BT1-106",
@@ -3875,7 +4023,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510601-413d6428265fba94a21e43d344996ce3015a612078b906c8e33856266a04c9e8.webp",
-        "firstPrint": "BT1-106-F"
+        "firstPrint": "BT1-106-F",
+        "extra": true
     },
     {
         "id": "BT1-107",
@@ -3903,7 +4052,8 @@
         ],
         "type": "YELLOW",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510701-bbd22dbd38bf0b50fde24d308cfd29a5771705857aba5a5a07e105bca5132ddf.webp",
-        "firstPrint": "BT1-107-F"
+        "firstPrint": "BT1-107-F",
+        "extra": true
     },
     {
         "id": "BT1-107-A1",
@@ -3945,21 +4095,23 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510801-e42dc0a64c6ac3d58734dc36bc1eb11ad750ab3ef537e36419f5e0af55556da2.webp",
-        "firstPrint": "BT1-108-F"
+        "firstPrint": "BT1-108-F",
+        "extra": true
     },
     {
-        "id": "BT1-108-A1",
+        "id": "BT1-108-AF1",
         "name": {
             "en": "Horn Buster",
             "es": "Horn Buster"
         },
-        "rarity": "ALT_ART",
+        "rarity": "COMMON_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510802-a927b9903c112158d45197996189d5ac39ab884ac6a076bdb3c74dfeef00f6ae.webp",
-        "firstPrint": "BT1-108-A1"
+        "firstPrint": "BT1-108-AF1",
+        "extra": true
     },
     {
         "id": "BT1-109",
@@ -3987,7 +4139,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11510901-0b9e964816df9315ae88a6d5e85ce147b5a24f5220a65a2741545c4416ba792c.webp",
-        "firstPrint": "BT1-109-F"
+        "firstPrint": "BT1-109-F",
+        "extra": true
     },
     {
         "id": "BT1-110",
@@ -4015,7 +4168,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511001-34174a8749d80e5e8ce68e5f501a775dd78379741344a2c89fe0905491228674.webp",
-        "firstPrint": "BT1-110-F"
+        "firstPrint": "BT1-110-F",
+        "extra": true
     },
     {
         "id": "BT1-110-A1",
@@ -4032,18 +4186,19 @@
         "firstPrint": "BT1-110-A1"
     },
     {
-        "id": "BT1-110-A2",
+        "id": "BT1-110-AF1",
         "name": {
             "en": "Flower Cannon",
             "es": "Flower Cannon"
         },
-        "rarity": "ALT_ART",
+        "rarity": "RARE_FOIL",
         "origins": [
             "BD-01"
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511002-fd4c959b69f4857446e4270358d544bd92926a08c6c156bad9140ebac24c907f.webp",
-        "firstPrint": "BT1-110-A2"
+        "firstPrint": "BT1-110-AF1",
+        "extra": true
     },
     {
         "id": "BT1-111",
@@ -4071,7 +4226,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511101-b307982db509067487fb3c90d3de02c10afa7620ff3259d3ee174b83c3af307a.webp",
-        "firstPrint": "BT1-111-F"
+        "firstPrint": "BT1-111-F",
+        "extra": true
     },
     {
         "id": "BT1-112",
@@ -4099,7 +4255,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511201-4fcfb0de11ed928756abe66ebe76f2406e5335971c9a9dba0ee54027b5cf3201.webp",
-        "firstPrint": "BT1-112-F"
+        "firstPrint": "BT1-112-F",
+        "extra": true
     },
     {
         "id": "BT1-113",
@@ -4127,7 +4284,8 @@
         ],
         "type": "GREEN",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511301-6ff9fa74ead79fa177fb272bd7f962d65b840b0c3b4bf39ac8ddbde595e63555.webp",
-        "firstPrint": "BT1-113-F"
+        "firstPrint": "BT1-113-F",
+        "extra": true
     },
     {
         "id": "BT1-114",
@@ -4155,7 +4313,8 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511401-b292be0674db953780207d782205d9a59e4245b9cce64c115951c0faa0030df8.webp",
-        "firstPrint": "BT1-114-F"
+        "firstPrint": "BT1-114-F",
+        "extra": true
     },
     {
         "id": "BT1-114-A1",
@@ -4197,7 +4356,8 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11511501-f322be1c29ffe7dd30ee7a6c20c1773ef85a098b025febf71df484d471af2191.webp",
-        "firstPrint": "BT1-115-F"
+        "firstPrint": "BT1-115-F",
+        "extra": true
     },
     {
         "id": "BT1-115-A1",

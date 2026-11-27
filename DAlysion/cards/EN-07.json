@@ -1,0 +1,282 @@
+[
+    {
+        "id": "BD1-009",
+        "name": {
+            "en": "Lillymon",
+            "es": "Lillymon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BD1-009"
+    },
+    {
+        "id": "BT1-007",
+        "name": {
+            "en": "Tanemon",
+            "es": "Tanemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-007"
+    },
+    {
+        "id": "BT1-066",
+        "name": {
+            "en": "Tentomon",
+            "es": "Tentomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-066"
+    },
+    {
+        "id": "BT1-067",
+        "name": {
+            "en": "Palmon",
+            "es": "Palmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-067"
+    },
+    {
+        "id": "BT1-071",
+        "name": {
+            "en": "Vegiemon",
+            "es": "Vegiemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-071"
+    },
+    {
+        "id": "BT1-079",
+        "name": {
+            "en": "Lillymon",
+            "es": "Lillymon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-079"
+    },
+    {
+        "id": "BT1-082",
+        "name": {
+            "en": "Rosemon",
+            "es": "Rosemon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-082"
+    },
+    {
+        "id": "BT1-089",
+        "name": {
+            "en": "Mimi Tachikawa",
+            "es": "Mimi Tachikawa"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-089"
+    },
+    {
+        "id": "BT1-110",
+        "name": {
+            "en": "Flower Cannon",
+            "es": "Flower Cannon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT1-110"
+    },
+    {
+        "id": "BT2-049",
+        "name": {
+            "en": "Puppetmon",
+            "es": "Puppetmon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT2-049"
+    },
+    {
+        "id": "BT4-052",
+        "name": {
+            "en": "Lalamon",
+            "es": "Lalamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-052"
+    },
+    {
+        "id": "BT4-054",
+        "name": {
+            "en": "Sunflowmon",
+            "es": "Sunflowmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-054"
+    },
+    {
+        "id": "BT4-060",
+        "name": {
+            "en": "Lotosmon",
+            "es": "Lotosmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-060"
+    },
+    {
+        "id": "BT4-095",
+        "name": {
+            "en": "Yoshino Fujieda",
+            "es": "Yoshino Fujieda"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "BT4-095"
+    },
+    {
+        "id": "P-021",
+        "name": {
+            "en": "A New World",
+            "es": "A New World"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "P-021"
+    },
+    {
+        "id": "ST4-03",
+        "name": {
+            "en": "Tentomon",
+            "es": "Tentomon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-03"
+    },
+    {
+        "id": "ST4-04",
+        "name": {
+            "en": "Palmon",
+            "es": "Palmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-04"
+    },
+    {
+        "id": "ST4-06",
+        "name": {
+            "en": "Togemon",
+            "es": "Togemon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-06"
+    },
+    {
+        "id": "ST4-10",
+        "name": {
+            "en": "Lillymon",
+            "es": "Lillymon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-10"
+    },
+    {
+        "id": "ST4-12",
+        "name": {
+            "en": "Rosemon",
+            "es": "Rosemon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EN-07"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "ST4-12"
+    }
+]

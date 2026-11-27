@@ -1,0 +1,226 @@
+[
+    {
+        "id": "ST6-01",
+        "name": {
+            "en": "Pagumon",
+            "es": "Pagumon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-01"
+    },
+    {
+        "id": "ST6-02",
+        "name": {
+            "en": "DemiDevimon",
+            "es": "DemiDevimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-02"
+    },
+    {
+        "id": "ST6-03",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-03"
+    },
+    {
+        "id": "ST6-04",
+        "name": {
+            "en": "Dracmon",
+            "es": "Dracmon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-04"
+    },
+    {
+        "id": "ST6-05",
+        "name": {
+            "en": "Elecmon",
+            "es": "Elecmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-05"
+    },
+    {
+        "id": "ST6-06",
+        "name": {
+            "en": "Garurumon",
+            "es": "Garurumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-06"
+    },
+    {
+        "id": "ST6-07",
+        "name": {
+            "en": "Youkomon",
+            "es": "Youkomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-07"
+    },
+    {
+        "id": "ST6-08",
+        "name": {
+            "en": "Devimon",
+            "es": "Devimon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-08"
+    },
+    {
+        "id": "ST6-09",
+        "name": {
+            "en": "Kyukimon",
+            "es": "Kyukimon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-09"
+    },
+    {
+        "id": "ST6-10",
+        "name": {
+            "en": "SkullSatamon",
+            "es": "SkullSatamon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-10"
+    },
+    {
+        "id": "ST6-11",
+        "name": {
+            "en": "WereGarurumon",
+            "es": "WereGarurumon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-11"
+    },
+    {
+        "id": "ST6-12",
+        "name": {
+            "en": "VenomMyotismon",
+            "es": "VenomMyotismon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-12"
+    },
+    {
+        "id": "ST6-13",
+        "name": {
+            "en": "CresGarurumon",
+            "es": "CresGarurumon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-13"
+    },
+    {
+        "id": "ST6-14",
+        "name": {
+            "en": "Matt Ishida",
+            "es": "Matt Ishida"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-14"
+    },
+    {
+        "id": "ST6-15",
+        "name": {
+            "en": "Death Claw",
+            "es": "Death Claw"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-15"
+    },
+    {
+        "id": "ST6-16",
+        "name": {
+            "en": "Nail Bone",
+            "es": "Nail Bone"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-06"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "ST6-16"
+    }
+]
