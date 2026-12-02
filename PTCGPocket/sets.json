@@ -338,6 +338,19 @@
     "origins": ["MEGA_MEWTWO_X", "PIKACHU_2026"]
   },
   {
+    "set": "C2",
+    "expansion": "C2",
+    "series": "C",
+    "name": {
+      "en": "Legend of the Silver Ocean",
+      "es": "La Leyenda del Mar Plateado"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/PTCGPocket/covers/c2_legend_silver_ocean_en.png",
+    "color": [255.0, 255.0, 255.0],
+    "cardCount": 233,
+    "origins": ["LUGIA_2026"]
+  },
+  {
     "set": "SP1",
     "expansion": "C1",
     "series": "C",
