@@ -1,0 +1,1600 @@
+[
+    {
+        "id": "C2-001",
+        "name": {
+            "en": "Oddish",
+            "es": "Oddish"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-001"
+    },
+    {
+        "id": "C2-002",
+        "name": {
+            "en": "Gloom",
+            "es": "Gloom"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-002"
+    },
+    {
+        "id": "C2-003",
+        "name": {
+            "en": "Bellossom",
+            "es": "Bellossom"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-003"
+    },
+    {
+        "id": "C2-004",
+        "name": {
+            "en": "Venonat",
+            "es": "Venonat"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-004"
+    },
+    {
+        "id": "C2-005",
+        "name": {
+            "en": "Venomoth",
+            "es": "Venomoth"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-005"
+    },
+    {
+        "id": "C2-006",
+        "name": {
+            "en": "Shuckle",
+            "es": "Shuckle"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-006"
+    },
+    {
+        "id": "C2-007",
+        "name": {
+            "en": "Wimpod",
+            "es": "Wimpod"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-007"
+    },
+    {
+        "id": "C2-008",
+        "name": {
+            "en": "Golisopod",
+            "es": "Golisopod"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-008"
+    },
+    {
+        "id": "C2-009",
+        "name": {
+            "en": "Dhelmise",
+            "es": "Dhelmise"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-009"
+    },
+    {
+        "id": "C2-010",
+        "name": {
+            "en": "Larvesta",
+            "es": "Larvesta"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-010"
+    },
+    {
+        "id": "C2-011",
+        "name": {
+            "en": "Volcarona",
+            "es": "Volcarona"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-011"
+    },
+    {
+        "id": "C2-012",
+        "name": {
+            "en": "Fennekin",
+            "es": "Fennekin"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-012"
+    },
+    {
+        "id": "C2-013",
+        "name": {
+            "en": "Braixen",
+            "es": "Braixen"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-013"
+    },
+    {
+        "id": "C2-014",
+        "name": {
+            "en": "Mega Delphox ex",
+            "es": "Mega-Delphox ex"
+        },
+        "rarity": "FOUR_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-014"
+    },
+    {
+        "id": "C2-015",
+        "name": {
+            "en": "Sizzlipede",
+            "es": "Sizzlipede"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-015"
+    },
+    {
+        "id": "C2-016",
+        "name": {
+            "en": "Centiskorch",
+            "es": "Centiskorch"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-016"
+    },
+    {
+        "id": "C2-017",
+        "name": {
+            "en": "Horsea",
+            "es": "Horsea"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-017"
+    },
+    {
+        "id": "C2-018",
+        "name": {
+            "en": "Seadra",
+            "es": "Seadra"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-018"
+    },
+    {
+        "id": "C2-019",
+        "name": {
+            "en": "Kingdra",
+            "es": "Kingdra"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-019"
+    },
+    {
+        "id": "C2-020",
+        "name": {
+            "en": "Staryu",
+            "es": "Staryu"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-020"
+    },
+    {
+        "id": "C2-021",
+        "name": {
+            "en": "Mega Starmie ex",
+            "es": "Mega-Starmie ex"
+        },
+        "rarity": "FOUR_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-021"
+    },
+    {
+        "id": "C2-022",
+        "name": {
+            "en": "Lapras",
+            "es": "Lapras"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-022"
+    },
+    {
+        "id": "C2-023",
+        "name": {
+            "en": "Wailmer",
+            "es": "Wailmer"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-023"
+    },
+    {
+        "id": "C2-024",
+        "name": {
+            "en": "Wailord",
+            "es": "Wailord"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-024"
+    },
+    {
+        "id": "C2-025",
+        "name": {
+            "en": "Piplup ex",
+            "es": "Piplup ex"
+        },
+        "rarity": "FOUR_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-025"
+    },
+    {
+        "id": "C2-026",
+        "name": {
+            "en": "Wishiwashi",
+            "es": "Wishiwashi"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-026"
+    },
+    {
+        "id": "C2-027",
+        "name": {
+            "en": "Mareanie",
+            "es": "Mareanie"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-027"
+    },
+    {
+        "id": "C2-028",
+        "name": {
+            "en": "Toxapex",
+            "es": "Toxapex"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-028"
+    },
+    {
+        "id": "C2-029",
+        "name": {
+            "en": "Pikachu",
+            "es": "Pikachu"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-029"
+    },
+    {
+        "id": "C2-030",
+        "name": {
+            "en": "Alolan Raichu",
+            "es": "Raichu de Alola"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-030"
+    },
+    {
+        "id": "C2-031",
+        "name": {
+            "en": "Chinchou",
+            "es": "Chinchou"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-031"
+    },
+    {
+        "id": "C2-032",
+        "name": {
+            "en": "Lanturn",
+            "es": "Lanturn"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-032"
+    },
+    {
+        "id": "C2-033",
+        "name": {
+            "en": "Rotom",
+            "es": "Rotom"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-033"
+    },
+    {
+        "id": "C2-034",
+        "name": {
+            "en": "Tynamo",
+            "es": "Tynamo"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-034"
+    },
+    {
+        "id": "C2-035",
+        "name": {
+            "en": "Eelektrik",
+            "es": "Eelektrik"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-035"
+    },
+    {
+        "id": "C2-036",
+        "name": {
+            "en": "Mega Eelektross ex",
+            "es": "Mega-Eelektross ex"
+        },
+        "rarity": "FOUR_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-036"
+    },
+    {
+        "id": "C2-037",
+        "name": {
+            "en": "Stunfisk",
+            "es": "Stunfisk"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-037"
+    },
+    {
+        "id": "C2-038",
+        "name": {
+            "en": "Morpeko",
+            "es": "Morpeko"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-038"
+    },
+    {
+        "id": "C2-039",
+        "name": {
+            "en": "Togepi",
+            "es": "Togepi"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-039"
+    },
+    {
+        "id": "C2-040",
+        "name": {
+            "en": "Togetic",
+            "es": "Togetic"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-040"
+    },
+    {
+        "id": "C2-041",
+        "name": {
+            "en": "Togekiss",
+            "es": "Togekiss"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-041"
+    },
+    {
+        "id": "C2-042",
+        "name": {
+            "en": "Natu",
+            "es": "Natu"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-042"
+    },
+    {
+        "id": "C2-043",
+        "name": {
+            "en": "Xatu",
+            "es": "Xatu"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-043"
+    },
+    {
+        "id": "C2-044",
+        "name": {
+            "en": "Sigilyph",
+            "es": "Sigilyph"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-044"
+    },
+    {
+        "id": "C2-045",
+        "name": {
+            "en": "Frillish",
+            "es": "Frillish"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-045"
+    },
+    {
+        "id": "C2-046",
+        "name": {
+            "en": "Jellicent",
+            "es": "Jellicent"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-046"
+    },
+    {
+        "id": "C2-047",
+        "name": {
+            "en": "Hoopa",
+            "es": "Hoopa"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-047"
+    },
+    {
+        "id": "C2-048",
+        "name": {
+            "en": "Sinistea",
+            "es": "Sinistea"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-048"
+    },
+    {
+        "id": "C2-049",
+        "name": {
+            "en": "Polteageist",
+            "es": "Polteageist"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-049"
+    },
+    {
+        "id": "C2-050",
+        "name": {
+            "en": "Machop",
+            "es": "Machop"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-050"
+    },
+    {
+        "id": "C2-051",
+        "name": {
+            "en": "Machoke",
+            "es": "Machoke"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-051"
+    },
+    {
+        "id": "C2-052",
+        "name": {
+            "en": "Machamp",
+            "es": "Machamp"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-052"
+    },
+    {
+        "id": "C2-053",
+        "name": {
+            "en": "Barboach",
+            "es": "Barboach"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-053"
+    },
+    {
+        "id": "C2-054",
+        "name": {
+            "en": "Whiscash",
+            "es": "Whiscash"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-054"
+    },
+    {
+        "id": "C2-055",
+        "name": {
+            "en": "Baltoy",
+            "es": "Baltoy"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-055"
+    },
+    {
+        "id": "C2-056",
+        "name": {
+            "en": "Claydol",
+            "es": "Claydol"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-056"
+    },
+    {
+        "id": "C2-057",
+        "name": {
+            "en": "Relicanth",
+            "es": "Relicanth"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-057"
+    },
+    {
+        "id": "C2-058",
+        "name": {
+            "en": "Sandygast",
+            "es": "Sandygast"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-058"
+    },
+    {
+        "id": "C2-059",
+        "name": {
+            "en": "Palossand",
+            "es": "Palossand"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-059"
+    },
+    {
+        "id": "C2-060",
+        "name": {
+            "en": "Carvanha",
+            "es": "Carvanha"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-060"
+    },
+    {
+        "id": "C2-061",
+        "name": {
+            "en": "Sharpedo",
+            "es": "Sharpedo"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-061"
+    },
+    {
+        "id": "C2-062",
+        "name": {
+            "en": "Purrloin",
+            "es": "Purrloin"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-062"
+    },
+    {
+        "id": "C2-063",
+        "name": {
+            "en": "Liepard",
+            "es": "Liepard"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-063"
+    },
+    {
+        "id": "C2-064",
+        "name": {
+            "en": "Pawniard",
+            "es": "Pawniard"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-064"
+    },
+    {
+        "id": "C2-065",
+        "name": {
+            "en": "Bisharp",
+            "es": "Bisharp"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-065"
+    },
+    {
+        "id": "C2-066",
+        "name": {
+            "en": "Kingambit",
+            "es": "Kingambit"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-066"
+    },
+    {
+        "id": "C2-067",
+        "name": {
+            "en": "Skrelp",
+            "es": "Skrelp"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-067"
+    },
+    {
+        "id": "C2-068",
+        "name": {
+            "en": "Dragalge",
+            "es": "Dragalge"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-068"
+    },
+    {
+        "id": "C2-069",
+        "name": {
+            "en": "Galarian Meowth",
+            "es": "Meowth de Galar"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-069"
+    },
+    {
+        "id": "C2-070",
+        "name": {
+            "en": "Galarian Perrserker ex",
+            "es": "Perrserker de Galar ex"
+        },
+        "rarity": "FOUR_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-070"
+    },
+    {
+        "id": "C2-071",
+        "name": {
+            "en": "Mawile",
+            "es": "Mawile"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-071"
+    },
+    {
+        "id": "C2-072",
+        "name": {
+            "en": "Jirachi",
+            "es": "Jirachi"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-072"
+    },
+    {
+        "id": "C2-073",
+        "name": {
+            "en": "Dreepy",
+            "es": "Dreepy"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DRAGON",
+        "image": "v3",
+        "firstPrint": "C2-073"
+    },
+    {
+        "id": "C2-074",
+        "name": {
+            "en": "Drakloak",
+            "es": "Drakloak"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DRAGON",
+        "image": "v3",
+        "firstPrint": "C2-074"
+    },
+    {
+        "id": "C2-075",
+        "name": {
+            "en": "Dragapult",
+            "es": "Dragapult"
+        },
+        "rarity": "THREE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "DRAGON",
+        "image": "v3",
+        "firstPrint": "C2-075"
+    },
+    {
+        "id": "C2-076",
+        "name": {
+            "en": "Pidgey",
+            "es": "Pidgey"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-076"
+    },
+    {
+        "id": "C2-077",
+        "name": {
+            "en": "Pidgeotto",
+            "es": "Pidgeotto"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-077"
+    },
+    {
+        "id": "C2-078",
+        "name": {
+            "en": "Pidgeot",
+            "es": "Pidgeot"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-078"
+    },
+    {
+        "id": "C2-079",
+        "name": {
+            "en": "Lugia ex",
+            "es": "Lugia ex"
+        },
+        "rarity": "FOUR_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-079"
+    },
+    {
+        "id": "C2-080",
+        "name": {
+            "en": "Oranguru",
+            "es": "Oranguru"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-080"
+    },
+    {
+        "id": "C2-081",
+        "name": {
+            "en": "Shroodle",
+            "es": "Shroodle"
+        },
+        "rarity": "ONE_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-081"
+    },
+    {
+        "id": "C2-082",
+        "name": {
+            "en": "Grafaiai",
+            "es": "Grafaiai"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-082"
+    },
+    {
+        "id": "C2-083",
+        "name": {
+            "en": "Silver Feather",
+            "es": "Pluma Plateada"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-083"
+    },
+    {
+        "id": "C2-084",
+        "name": {
+            "en": "Giant Bomb",
+            "es": "Bomba Gigante"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-084"
+    },
+    {
+        "id": "C2-085",
+        "name": {
+            "en": "Canari",
+            "es": "Naria"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-085"
+    },
+    {
+        "id": "C2-086",
+        "name": {
+            "en": "Grimsley",
+            "es": "Aza"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-086"
+    },
+    {
+        "id": "C2-087",
+        "name": {
+            "en": "Young Expeditioner",
+            "es": "Joven Explorador"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-087"
+    },
+    {
+        "id": "C2-088",
+        "name": {
+            "en": "Sunken Temple",
+            "es": "Templo Sumergido"
+        },
+        "rarity": "TWO_DIAMOND",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-088"
+    },
+    {
+        "id": "C2-089",
+        "name": {
+            "en": "Bellossom",
+            "es": "Bellossom"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "C2-089"
+    },
+    {
+        "id": "C2-090",
+        "name": {
+            "en": "Fennekin",
+            "es": "Fennekin"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-090"
+    },
+    {
+        "id": "C2-091",
+        "name": {
+            "en": "Braixen",
+            "es": "Braixen"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "C2-091"
+    },
+    {
+        "id": "C2-092",
+        "name": {
+            "en": "Wishiwashi",
+            "es": "Wishiwashi"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-092"
+    },
+    {
+        "id": "C2-093",
+        "name": {
+            "en": "Togekiss",
+            "es": "Togekiss"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-093"
+    },
+    {
+        "id": "C2-094",
+        "name": {
+            "en": "Polteageist",
+            "es": "Polteageist"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-094"
+    },
+    {
+        "id": "C2-095",
+        "name": {
+            "en": "Machamp",
+            "es": "Machamp"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "FIGHTING",
+        "image": "v3",
+        "firstPrint": "C2-095"
+    },
+    {
+        "id": "C2-096",
+        "name": {
+            "en": "Liepard",
+            "es": "Liepard"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "DARKNESS",
+        "image": "v3",
+        "firstPrint": "C2-096"
+    },
+    {
+        "id": "C2-097",
+        "name": {
+            "en": "Dragapult",
+            "es": "Dragapult"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "DRAGON",
+        "image": "v3",
+        "firstPrint": "C2-097"
+    },
+    {
+        "id": "C2-098",
+        "name": {
+            "en": "Shroodle",
+            "es": "Shroodle"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-098"
+    },
+    {
+        "id": "C2-099",
+        "name": {
+            "en": "Silver Feather",
+            "es": "Pluma Plateada"
+        },
+        "rarity": "ONE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-099"
+    },
+    {
+        "id": "C2-100",
+        "name": {
+            "en": "Mega Delphox ex",
+            "es": "Mega-Delphox ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "FIRE PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-100"
+    },
+    {
+        "id": "C2-101",
+        "name": {
+            "en": "Mega Starmie ex",
+            "es": "Mega-Starmie ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-101"
+    },
+    {
+        "id": "C2-102",
+        "name": {
+            "en": "Piplup ex",
+            "es": "Piplup ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-102"
+    },
+    {
+        "id": "C2-103",
+        "name": {
+            "en": "Mega Eelektross ex",
+            "es": "Mega-Eelektross ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-103"
+    },
+    {
+        "id": "C2-104",
+        "name": {
+            "en": "Galarian Perrserker ex",
+            "es": "Perrserker de Galar ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-104"
+    },
+    {
+        "id": "C2-105",
+        "name": {
+            "en": "Lugia ex",
+            "es": "Lugia ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-105"
+    },
+    {
+        "id": "C2-106",
+        "name": {
+            "en": "Canari",
+            "es": "Naria"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-106"
+    },
+    {
+        "id": "C2-107",
+        "name": {
+            "en": "Grimsley",
+            "es": "Aza"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-107"
+    },
+    {
+        "id": "C2-108",
+        "name": {
+            "en": "Young Expeditioner",
+            "es": "Joven Explorador"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "C2-108"
+    },
+    {
+        "id": "C2-109",
+        "name": {
+            "en": "Mega Delphox ex",
+            "es": "Mega-Delphox ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "FIRE PSYCHIC",
+        "image": "v3",
+        "firstPrint": "C2-109"
+    },
+    {
+        "id": "C2-110",
+        "name": {
+            "en": "Mega Starmie ex",
+            "es": "Mega-Starmie ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-110"
+    },
+    {
+        "id": "C2-111",
+        "name": {
+            "en": "Piplup ex",
+            "es": "Piplup ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-111"
+    },
+    {
+        "id": "C2-112",
+        "name": {
+            "en": "Mega Eelektross ex",
+            "es": "Mega-Eelektross ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-112"
+    },
+    {
+        "id": "C2-113",
+        "name": {
+            "en": "Galarian Perrserker ex",
+            "es": "Perrserker de Galar ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-113"
+    },
+    {
+        "id": "C2-114",
+        "name": {
+            "en": "Lugia ex",
+            "es": "Lugia ex"
+        },
+        "rarity": "TWO_STAR",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-114"
+    },
+    {
+        "id": "C2-115",
+        "name": {
+            "en": "Alolan Raichu",
+            "es": "Raichu de Alola"
+        },
+        "rarity": "THREE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "C2-115"
+    },
+    {
+        "id": "C2-116",
+        "name": {
+            "en": "Lugia ex",
+            "es": "Lugia ex"
+        },
+        "rarity": "THREE_STAR",
+        "origins": "LUGIA_2026",
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "C2-116"
+    },
+    {
+        "id": "C2-117",
+        "name": {
+            "en": "Venonat",
+            "es": "Venonat"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-117"
+    },
+    {
+        "id": "C2-118",
+        "name": {
+            "en": "Venomoth",
+            "es": "Venomoth"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-118"
+    },
+    {
+        "id": "C2-119",
+        "name": {
+            "en": "Wimpod",
+            "es": "Wimpod"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-119"
+    },
+    {
+        "id": "C2-120",
+        "name": {
+            "en": "Golisopod",
+            "es": "Golisopod"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-120"
+    },
+    {
+        "id": "C2-121",
+        "name": {
+            "en": "Kingdra",
+            "es": "Kingdra"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-121"
+    },
+    {
+        "id": "C2-122",
+        "name": {
+            "en": "Wailmer",
+            "es": "Wailmer"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-122"
+    },
+    {
+        "id": "C2-123",
+        "name": {
+            "en": "Tynamo",
+            "es": "Tynamo"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-123"
+    },
+    {
+        "id": "C2-124",
+        "name": {
+            "en": "Eelektrik",
+            "es": "Eelektrik"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-124"
+    },
+    {
+        "id": "C2-125",
+        "name": {
+            "en": "Morpeko",
+            "es": "Morpeko"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-125"
+    },
+    {
+        "id": "C2-126",
+        "name": {
+            "en": "Sigilyph",
+            "es": "Sigilyph"
+        },
+        "rarity": "ONE_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "PSYCHIC",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-126"
+    },
+    {
+        "id": "C2-127",
+        "name": {
+            "en": "Alolan Exeggutor ex",
+            "es": "Exeggutor de Alola ex"
+        },
+        "rarity": "TWO_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "GRASS",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-127"
+    },
+    {
+        "id": "C2-128",
+        "name": {
+            "en": "Wailord ex",
+            "es": "Wailord ex"
+        },
+        "rarity": "TWO_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-128"
+    },
+    {
+        "id": "C2-129",
+        "name": {
+            "en": "Rotom ex",
+            "es": "Rotom ex"
+        },
+        "rarity": "TWO_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-129"
+    },
+    {
+        "id": "C2-130",
+        "name": {
+            "en": "Mega Eelektross ex",
+            "es": "Mega-Eelektross ex"
+        },
+        "rarity": "TWO_SHINY",
+        "origins": "LUGIA_2026",
+        "type": "LIGHTNING",
+        "extra": true,
+        "image": "v3",
+        "firstPrint": "C2-130"
+    },
+    {
+        "id": "C2-131",
+        "name": {
+            "en": "Piplup ex",
+            "es": "Piplup ex"
+        },
+        "rarity": "CROWN",
+        "origins": "LUGIA_2026",
+        "type": "WATER",
+        "image": "v3",
+        "firstPrint": "C2-131"
+    },
+    {
+        "id": "C2-132",
+        "name": {
+            "en": "Jirachi",
+            "es": "Jirachi"
+        },
+        "rarity": "CROWN",
+        "origins": "LUGIA_2026",
+        "type": "METAL",
+        "image": "v3",
+        "firstPrint": "C2-132"
+    }
+]

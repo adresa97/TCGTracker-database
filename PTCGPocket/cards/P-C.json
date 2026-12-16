@@ -180,5 +180,202 @@
         "type": "DRAGON",
         "image": "v3",
         "firstPrint": "P-C-013"
+    },
+    {
+        "id": "P-C-014",
+        "name": {
+            "en": "Venomoth",
+            "es": "Venomoth"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "P-C-014"
+    },
+    {
+        "id": "P-C-015",
+        "name": {
+            "en": "Bellsprout",
+            "es": "Bellsprout"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "P-C-015"
+    },
+    {
+        "id": "P-C-016",
+        "name": {
+            "en": "Weepinbell",
+            "es": "Weepinbell"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "P-C-016"
+    },
+    {
+        "id": "P-C-017",
+        "name": {
+            "en": "Mega Victreebel ex",
+            "es": "Mega-Victreebel ex"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "P-C-017"
+    },
+    {
+        "id": "P-C-018",
+        "name": {
+            "en": "Heracross",
+            "es": "Heracross"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "GRASS",
+        "image": "v3",
+        "firstPrint": "P-C-018"
+    },
+    {
+        "id": "P-C-019",
+        "name": {
+            "en": "Volcarona",
+            "es": "Volcarona"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "P-C-019"
+    },
+    {
+        "id": "P-C-020",
+        "name": {
+            "en": "Fennekin",
+            "es": "Fennekin"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "FIRE",
+        "image": "v3",
+        "firstPrint": "P-C-020"
+    },
+    {
+        "id": "P-C-021",
+        "name": {
+            "en": "Bouffalant",
+            "es": "Bouffalant"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "P-C-021"
+    },
+    {
+        "id": "P-C-022",
+        "name": {
+            "en": "Lechonk",
+            "es": "Lechonk"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "COLORLESS",
+        "image": "v3",
+        "firstPrint": "P-C-022"
+    },
+    {
+        "id": "P-C-023",
+        "name": {
+            "en": "Mirto",
+            "es": "Mirto"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "DROP_EVENT"
+        ],
+        "type": "TRAINER",
+        "image": "v3",
+        "firstPrint": "P-C-023"
+    },
+    {
+        "id": "P-C-024",
+        "name": {
+            "en": "Togepi",
+            "es": "Togepi"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "PREMIUM"
+        ],
+        "type": "PSYCHIC",
+        "image": "v3",
+        "firstPrint": "P-C-024"
+    },
+    {
+        "id": "P-C-025",
+        "name": {
+            "en": "Mareep",
+            "es": "Mareep"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "MISSION_EVENT"
+        ],
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "P-C-025"
+    },
+    
+    {
+        "id": "P-C-026",
+        "name": {
+            "en": "Flaaffy",
+            "es": "Flaaffy"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "MISSION_EVENT"
+        ],
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "P-C-026"
+    },
+    {
+        "id": "P-C-027",
+        "name": {
+            "en": "Ampharos",
+            "es": "Ampharos"
+        },
+        "rarity": "NONE",
+        "origins": [
+            "MISSION_EVENT"
+        ],
+        "type": "LIGHTNING",
+        "image": "v3",
+        "firstPrint": "P-C-027"
     }
 ]
