@@ -284,5 +284,18 @@
     "color": [170.0, 88.0, 125.0],
     "cardCount": 117,
     "origins": ["BD-04"]
+  },
+  {
+    "set": "BD-05",
+    "expansion": "BD-04-06",
+    "series": "BD",
+    "name": {
+      "en": "Battle of Omni",
+      "es": "Battle of Omni"
+    },
+    "cover": "https://raw.githubusercontent.com/adresa97/TCGTracker-database/refs/heads/main/DAlysion/covers/bd5_battle_omni_en.png",
+    "color": [243.0, 243.0, 243.0],
+    "cardCount": 117,
+    "origins": ["BD-05"]
   }
 ]
