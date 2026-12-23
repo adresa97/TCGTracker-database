@@ -1,0 +1,30 @@
+[
+    {
+        "id": "SD1-02-AF1",
+        "name": {
+            "en": "Gemmon",
+            "es": "Gemmon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "EVENT"
+        ],
+        "type": "RED",
+        "image": "https://images.digimoncard.io/images/cards/alysion/14000302-2f141229b9bb1c01dfdc44c5759eb8028f9f52554987ef1f4ae8fed1d1f8932f.webp",
+        "firstPrint": "SD1-02-AF1"
+    },
+    {
+        "id": "SD2-06-AF1",
+        "name": {
+            "en": "Valner Dragnogh",
+            "es": "Valner Dragnogh"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "EVENT"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/14001702-08c2c901b92a784d1d1dad0b4d1a18f936a1131b13172c03cf844047117b4de5.webp",
+        "firstPrint": "SD2-06-AF1"
+    }
+]

@@ -1,0 +1,230 @@
+[
+    {
+        "id": "BT1-028-AF1",
+        "name": {
+            "en": "Elecmon",
+            "es": "Elecmon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11502802-bbbf3c96ca630c054d376ef6520cfafedd47fec8871cc8aeb16783b1743ccf11.webp",
+        "firstPrint": "BT1-028-AF1",
+        "extra": true
+    },
+    {
+        "id": "BT1-037-AF2",
+        "name": {
+            "en": "Gorillamon",
+            "es": "Gorillamon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11503702-d7c459ccfb23eddee924b316773588cf8d2564f3dfd87b36c3e006562bee812a.webp",
+        "firstPrint": "BT1-037-AF2",
+        "extra": true
+    },
+    {
+        "id": "BT1-038-AF3",
+        "name": {
+            "en": "Monzaemon",
+            "es": "Monzaemon"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/11503804-b2b589fef171ebea95e8eef082eae921a2ae9d15bc33fe14d7cd4285e77e94d6.webp",
+        "firstPrint": "BT1-038-AF3",
+        "extra": true
+    },
+    {
+        "id": "ST2-13-AF4",
+        "name": {
+            "en": "Hammer Spark",
+            "es": "Hammer Spark"
+        },
+        "rarity": "COMMON_FOIL",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "https://images.digimoncard.io/images/cards/alysion/10201303-4cc29576ea1e8fe7dafa9ada63226dd3ff7d5730762839667631170836adec18.webp",
+        "firstPrint": "ST2-13-AF4",
+        "extra": true
+    },
+    {
+        "id": "ST8-01",
+        "name": {
+            "en": "DemiVeemon",
+            "es": "DemiVeemon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-01"
+    },
+    {
+        "id": "ST8-02",
+        "name": {
+            "en": "Gabumon",
+            "es": "Gabumon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-02"
+    },
+    {
+        "id": "ST8-03",
+        "name": {
+            "en": "Dracomon",
+            "es": "Dracomon"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-03"
+    },
+    {
+        "id": "ST8-04",
+        "name": {
+            "en": "Veemon",
+            "es": "Veemon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-04"
+    },
+    {
+        "id": "ST8-05",
+        "name": {
+            "en": "Veedramon",
+            "es": "Veedramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-05"
+    },
+    {
+        "id": "ST8-06",
+        "name": {
+            "en": "Coredramon",
+            "es": "Coredramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-06"
+    },
+    {
+        "id": "ST8-07",
+        "name": {
+            "en": "Wingdramon",
+            "es": "Wingdramon"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-07"
+    },
+    {
+        "id": "ST8-08",
+        "name": {
+            "en": "AeroVeedramon",
+            "es": "AeroVeedramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-08"
+    },
+    {
+        "id": "ST8-09",
+        "name": {
+            "en": "Slayerdramon",
+            "es": "Slayerdramon"
+        },
+        "rarity": "RARE",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-09"
+    },
+    {
+        "id": "ST8-10",
+        "name": {
+            "en": "UlforceVeedramon",
+            "es": "UlforceVeedramon"
+        },
+        "rarity": "SUPER_RARE",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-10"
+    },
+    {
+        "id": "ST8-11",
+        "name": {
+            "en": "Victory Sword",
+            "es": "Victory Sword"
+        },
+        "rarity": "UNCOMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-11"
+    },
+    {
+        "id": "ST8-12",
+        "name": {
+            "en": "V-Wing Blade",
+            "es": "V-Wing Blade"
+        },
+        "rarity": "COMMON",
+        "origins": [
+            "ST-08"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "ST8-12"
+    }
+]

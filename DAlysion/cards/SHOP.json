@@ -378,6 +378,188 @@
         "firstPrint": "P-027"
     },
     {
+        "id": "P-028",
+        "name": {
+            "en": "Pulsemon",
+            "es": "Pulsemon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "P-028"
+    },
+    {
+        "id": "P-029",
+        "name": {
+            "en": "Agunimon",
+            "es": "Agunimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-029"
+    },
+    {
+        "id": "P-030",
+        "name": {
+            "en": "Lobomon",
+            "es": "Lobomon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-030"
+    },
+    {
+        "id": "P-031",
+        "name": {
+            "en": "Gatomon",
+            "es": "Gatomon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "P-031"
+    },
+    {
+        "id": "P-032",
+        "name": {
+            "en": "Palmon",
+            "es": "Palmon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "P-032"
+    },
+    {
+        "id": "P-033",
+        "name": {
+            "en": "Sunarizamon",
+            "es": "Sunarizamon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-033"
+    },
+    {
+        "id": "P-034",
+        "name": {
+            "en": "DemiDevimon",
+            "es": "DemiDevimon"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-034"
+    },
+    {
+        "id": "P-035",
+        "name": {
+            "en": "Red Memory Boost!",
+            "es": "Red Memory Boost!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "RED",
+        "image": "v1",
+        "firstPrint": "P-035"
+    },
+    {
+        "id": "P-036",
+        "name": {
+            "en": "Blue Memory Boost!",
+            "es": "Blue Memory Boost!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLUE",
+        "image": "v1",
+        "firstPrint": "P-036"
+    },
+    {
+        "id": "P-037",
+        "name": {
+            "en": "Yellow Memory Boost!",
+            "es": "Yellow Memory Boost!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "YELLOW",
+        "image": "v1",
+        "firstPrint": "P-037"
+    },
+    {
+        "id": "P-038",
+        "name": {
+            "en": "Green Memory Boost!",
+            "es": "Green Memory Boost!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "GREEN",
+        "image": "v1",
+        "firstPrint": "P-038"
+    },
+    {
+        "id": "P-039",
+        "name": {
+            "en": "Black Memory Boost!",
+            "es": "Black Memory Boost!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "BLACK",
+        "image": "v1",
+        "firstPrint": "P-039"
+    },
+    {
+        "id": "P-040",
+        "name": {
+            "en": "Purple Memory Boost!",
+            "es": "Purple Memory Boost!"
+        },
+        "rarity": "PROMO",
+        "origins": [
+            "SHOP"
+        ],
+        "type": "PURPLE",
+        "image": "v1",
+        "firstPrint": "P-040"
+    },
+    {
         "id": "BT2-047",
         "name": {
             "en": "Argomon",
