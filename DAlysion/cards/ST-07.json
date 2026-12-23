@@ -15,7 +15,7 @@
         "extra": true
     },
     {
-        "id": "BT1-019-AF2",
+        "id": "BT1-019-AF1",
         "name": {
             "en": "DarkTyrannomon",
             "es": "DarkTyrannomon"
@@ -26,11 +26,11 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11501902-5eb9e3178e5cba25803913a6003fcc7b9dd6e438bd2f3ae140ade189173ddafc.webp",
-        "firstPrint": "BT1-019-AF2",
+        "firstPrint": "BT1-019-AF1",
         "extra": true
     },
     {
-        "id": "BT1-020-AF3",
+        "id": "BT1-020-AF1",
         "name": {
             "en": "Groundramon",
             "es": "Groundramon"
@@ -41,11 +41,11 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/11502002-9d294a59dcb759e08f7c2a4aee866c4fc9ae5947711d9612732eab94416baacc.webp",
-        "firstPrint": "BT1-020-AF3",
+        "firstPrint": "BT1-020-AF1",
         "extra": true
     },
     {
-        "id": "ST1-16-AF4",
+        "id": "ST1-16-AF1",
         "name": {
             "en": "Gaia Force",
             "es": "Gaia Force"
@@ -56,7 +56,7 @@
         ],
         "type": "RED",
         "image": "https://images.digimoncard.io/images/cards/alysion/10101603-c5e545724322c1e66b2b6611eb1cadcdd9f313904a7488a50bd0928ee49195af.webp",
-        "firstPrint": "ST1-16-AF4",
+        "firstPrint": "ST1-16-AF1",
         "extra": true
     },
     {
