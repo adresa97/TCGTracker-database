@@ -15,7 +15,7 @@
         "extra": true
     },
     {
-        "id": "BT1-037-AF2",
+        "id": "BT1-037-AF1",
         "name": {
             "en": "Gorillamon",
             "es": "Gorillamon"
@@ -26,11 +26,11 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503702-d7c459ccfb23eddee924b316773588cf8d2564f3dfd87b36c3e006562bee812a.webp",
-        "firstPrint": "BT1-037-AF2",
+        "firstPrint": "BT1-037-AF1",
         "extra": true
     },
     {
-        "id": "BT1-038-AF3",
+        "id": "BT1-038-AF1",
         "name": {
             "en": "Monzaemon",
             "es": "Monzaemon"
@@ -41,11 +41,11 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503804-b2b589fef171ebea95e8eef082eae921a2ae9d15bc33fe14d7cd4285e77e94d6.webp",
-        "firstPrint": "BT1-038-AF3",
+        "firstPrint": "BT1-038-AF1",
         "extra": true
     },
     {
-        "id": "ST2-13-AF4",
+        "id": "ST2-13-AF1",
         "name": {
             "en": "Hammer Spark",
             "es": "Hammer Spark"
@@ -56,7 +56,7 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/10201303-4cc29576ea1e8fe7dafa9ada63226dd3ff7d5730762839667631170836adec18.webp",
-        "firstPrint": "ST2-13-AF4",
+        "firstPrint": "ST2-13-AF1",
         "extra": true
     },
     {
