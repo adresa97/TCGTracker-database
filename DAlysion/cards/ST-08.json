@@ -30,7 +30,7 @@
         "extra": true
     },
     {
-        "id": "BT1-038-AF1",
+        "id": "BT1-038-AF3",
         "name": {
             "en": "Monzaemon",
             "es": "Monzaemon"
@@ -41,7 +41,7 @@
         ],
         "type": "BLUE",
         "image": "https://images.digimoncard.io/images/cards/alysion/11503804-b2b589fef171ebea95e8eef082eae921a2ae9d15bc33fe14d7cd4285e77e94d6.webp",
-        "firstPrint": "BT1-038-AF1",
+        "firstPrint": "BT1-038-AF3",
         "extra": true
     },
     {
